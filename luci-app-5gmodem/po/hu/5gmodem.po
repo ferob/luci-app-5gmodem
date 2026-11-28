@@ -7869,3 +7869,6 @@ msgstr "Tovább"
 
 msgid "Previous"
 msgstr "Vissza"
+
+msgid "Could not read GPS data."
+msgstr "Nem sikerült beolvasni a GPS-adatokat."
