@@ -7872,3 +7872,27 @@ msgstr "Vissza"
 
 msgid "Could not read GPS data."
 msgstr "Nem sikerült beolvasni a GPS-adatokat."
+
+msgid "Connect the signed 5gmodem package feed using the README instructions, then try again."
+msgstr "Csatlakoztassa az aláírt 5gmodem csomagtárolót a README útmutatója alapján, majd próbálja újra."
+
+msgid "The update signature could not be verified."
+msgstr "A frissítés aláírását nem sikerült ellenőrizni."
+
+msgid "Install the package from the signed 5gmodem feed, then refresh this page."
+msgstr "Telepítse a csomagot az aláírt 5gmodem csomagtárolóból, majd frissítse ezt az oldalt."
+
+msgid "Installation guide"
+msgstr "Telepítési útmutató"
+
+msgid "Interface cards"
+msgstr "Interfészkártyák"
+
+msgid "Active interface is hidden: %s"
+msgstr "Az aktív interfész rejtve van: %s"
+
+msgid "Could not load the settings."
+msgstr "Nem sikerült betölteni a beállításokat."
+
+msgid "Could not switch to the selected interface."
+msgstr "Nem sikerült átváltani a kiválasztott interfészre."
