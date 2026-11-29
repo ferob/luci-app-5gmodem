@@ -68,7 +68,7 @@ msgid ""
 "Select the appropriate settings. <br /> <br />Traditional modem. <br /> "
 "Select one of the available ttyUSBX ports.<br /> <br />HiLink modem. <br /> "
 "Enter the IP address 192.168.X.X under which the modem is available."
-msgstr "Válaszd ki a megfelelő beállításokat. <br /> <br />Hagyományos modem. <br /> Válassz egyet az elérhető ttyUSBX portok közül.<br /> <br />HiLink modem. <br /> Add meg azt a 192.168.X.X IP-címet, amelyen a modem elérhető."
+msgstr "Válassza ki a megfelelő beállításokat. <br /> <br />Hagyományos modem. <br /> Válasszon egyet az elérhető ttyUSBX portok közül.<br /> <br />HiLink modem. <br /> Adja meg azt a 192.168.X.X IP-címet, amelyen a modem elérhető."
 
 msgid "Very good"
 msgstr "Nagyon jó"
@@ -110,7 +110,7 @@ msgid "Registered (roaming), only SMS"
 msgstr "Regisztrálva (barangolás), csak SMS"
 
 msgid "Searching.."
-msgstr "Keresés.."
+msgstr "Keresés..."
 
 msgid "Registering denied"
 msgstr "A hálózati regisztráció elutasítva"
@@ -133,7 +133,7 @@ msgstr "BTS keresése Cell ID alapján"
 msgid ""
 "Hint: To set up a BTS search engine, all you have to do is select the "
 "dedicated website for your location."
-msgstr "Tipp: A BTS-kereső beállításához csak ki kell választanod a tartózkodási helyedhez megfelelő weboldalt."
+msgstr "Tipp: A BTS-kereső beállításához csak ki kell választania a tartózkodási helyéhez megfelelő weboldalt."
 
 msgid "BTS search settings"
 msgstr "BTS-keresési beállítások"
@@ -142,13 +142,13 @@ msgid "Website to search for BTS"
 msgstr "Weboldal BTS kereséséhez"
 
 msgid "Select a website for searching"
-msgstr "Válassz keresőweboldalt"
+msgstr "Válasszon keresőweboldalt"
 
 msgid "SIM Slot"
 msgstr "SIM-foglalat"
 
 msgid "Problem with registering to the network, check the SIM card"
-msgstr "Probléma történt a hálózati regisztrációval, ellenőrizd a SIM-kártyát"
+msgstr "Probléma történt a hálózati regisztrációval, ellenőrizze a SIM-kártyát"
 
 msgid "SIM PIN required"
 msgstr "SIM PIN-kód szükséges"
@@ -176,7 +176,7 @@ msgid ""
 "</b> <ul><li>1. Modem availability in the system.</li><li>2. The correct "
 "installation of the SIM card in the modem.</li><li> 3. Port for "
 "communication with the modem.</li><li><ul>"
-msgstr "Probléma történt a modem adatainak beolvasásakor. <br /><br /><b>Ellenőrizd a következőket:</b> <ul><li>1. A modem elérhető-e a rendszerben.</li><li>2. Megfelelően van-e behelyezve a SIM-kártya a modembe.</li><li> 3. A modemmel való kommunikációhoz használt portot.</li><li><ul>"
+msgstr "Probléma történt a modem adatainak beolvasásakor. <br /><br /><b>Ellenőrizze a következőket:</b> <ul><li>1. A modem elérhető-e a rendszerben.</li><li>2. Megfelelően van-e behelyezve a SIM-kártya a modembe.</li><li> 3. A modemmel való kommunikációhoz használt portot.</li><li><ul>"
 
 msgid ""
 "There is a problem reading connection data. <br /><br /><b>Please check:</b> "
@@ -185,7 +185,7 @@ msgid ""
 "commands to connect to internet.</li><li> 2. Check that the correct "
 "interface assigned to the modem is selected. The default name of the "
 "interface in the package is wan.</li><li><ul>"
-msgstr "Probléma történt a kapcsolati adatok beolvasásakor. <br /><br /><b>Ellenőrizd a következőket:</b> <ul><li>1. A modem csatlakozik-e az internethez, és helyes-e a megadott APN. Egyes modemeknél az internetkapcsolathoz AT-parancsokkal kell beállítani az APN-t a modemen.</li><li> 2. Ellenőrizd, hogy a modemhez rendelt megfelelő interfész van-e kiválasztva. A csomagban az interfész alapértelmezett neve: wan.</li><li><ul>"
+msgstr "Probléma történt a kapcsolati adatok beolvasásakor. <br /><br /><b>Ellenőrizze a következőket:</b> <ul><li>1. A modem csatlakozik-e az internethez, és helyes-e a megadott APN. Egyes modemeknél az internetkapcsolathoz AT-parancsokkal kell beállítani az APN-t a modemen.</li><li> 2. Ellenőrizze, hogy a modemhez rendelt megfelelő interfész van-e kiválasztva. A csomagban az interfész alapértelmezett neve: wan.</li><li><ul>"
 
 msgid "Defined modems"
 msgstr "Beállított modemek"
@@ -206,7 +206,7 @@ msgid "Hint"
 msgstr "Tipp"
 
 msgid "CLICK ME TO SEE NEW MENU"
-msgstr "KATTINTS IDE AZ ÚJ MENÜ MEGTEKINTÉSÉHEZ"
+msgstr "KATTINTSON IDE AZ ÚJ MENÜ MEGTEKINTÉSÉHEZ"
 
 msgid ""
 "Execution of various commands to check the availability of the modem and "
@@ -304,7 +304,7 @@ msgid "Network interface for Internet access"
 msgstr "Interneteléréshez használt hálózati interfész"
 
 msgid "Please select a port"
-msgstr "Válassz portot"
+msgstr "Válasszon portot"
 
 msgid "Primary band (PCC) | PCI & EARFCN"
 msgstr "Elsődleges sáv (PCC) | PCI és EARFCN"
@@ -379,7 +379,7 @@ msgid "Failed to set bands"
 msgstr "Nem sikerült beállítani a sávokat"
 
 msgid "Select at least one band"
-msgstr "Válassz ki legalább egy sávot"
+msgstr "Válasszon ki legalább egy sávot"
 
 msgid "Messages"
 msgstr "Üzenetek"
@@ -403,16 +403,16 @@ msgid "AT"
 msgstr "AT"
 
 msgid "Please enter phone number"
-msgstr "Add meg a telefonszámot"
+msgstr "Adja meg a telefonszámot"
 
 msgid "Please enter a message text"
-msgstr "Add meg az üzenet szövegét"
+msgstr "Adja meg az üzenet szövegét"
 
 msgid "Reply"
 msgstr "Válasz"
 
 msgid "Please enter a USSD code"
-msgstr "Add meg a USSD-kódot"
+msgstr "Adja meg az USSD-kódot"
 
 msgid "Send to"
 msgstr "Címzett"
@@ -478,7 +478,7 @@ msgstr "Üzenet fogadása PDU-dekódolás nélkül"
 
 msgid ""
 "Send the USSD code in plain text. Command is not being coded to the PDU."
-msgstr "A USSD-kód egyszerű szövegként való elküldése. A parancs nem kerül PDU-formátumra kódolásra."
+msgstr "Az USSD-kód egyszerű szövegként való elküldése. A parancs nem kerül PDU-formátumra kódolásra."
 
 msgid "Display the message without decoding it as a PDU."
 msgstr "Az üzenet megjelenítése PDU-dekódolás nélkül."
@@ -507,13 +507,13 @@ msgid "Prefix number"
 msgstr "Előhívószám"
 
 msgid "Please specify the command to send"
-msgstr "Add meg az elküldendő parancsot"
+msgstr "Adja meg az elküldendő parancsot"
 
 msgid "Please specify the code to send"
-msgstr "Add meg az elküldendő kódot"
+msgstr "Adja meg az elküldendő kódot"
 
 msgid "Please set the port for communication with the modem"
-msgstr "Állítsd be a modemmel való kommunikáció portját"
+msgstr "Állítsa be a modemmel való kommunikáció portját"
 
 msgid "AT templates"
 msgstr "AT-sablonok"
@@ -558,13 +558,13 @@ msgid "Refresh"
 msgstr "Frissítés"
 
 msgid "Please select the message(s) to be deleted"
-msgstr "Válaszd ki a törlendő üzenet(ek)et"
+msgstr "Válassza ki a törlendő üzenet(ek)et"
 
 msgid "Delete selected message(s)?"
-msgstr "Törlöd a kijelölt üzenet(ek)et?"
+msgstr "Törli a kijelölt üzenet(ek)et?"
 
 msgid "Delete all the messages?"
-msgstr "Törlöd az összes üzenetet?"
+msgstr "Törli az összes üzenetet?"
 
 msgid "Configuration sms-tool"
 msgstr "sms-tool konfigurációja"
@@ -576,7 +576,7 @@ msgid "Port for communication with the modem"
 msgstr "A modemmel való kommunikáció portja"
 
 msgid "Select one of the available ttyUSBX ports."
-msgstr "Válassz egyet az elérhető ttyUSBX portok közül."
+msgstr "Válasszon egyet az elérhető ttyUSBX portok közül."
 
 msgid "User contacts"
 msgstr "Felhasználói névjegyek"
@@ -587,7 +587,7 @@ msgstr "Csoportos üzenetküldés engedélyezése"
 msgid ""
 "This option allows you to send one message to all contacts in the user's "
 "contact list."
-msgstr "Ezzel az opcióval egyetlen üzenetet küldhetsz a felhasználó névjegyzékében szereplő összes kapcsolatnak."
+msgstr "Ezzel az opcióval egyetlen üzenetet küldhet a felhasználó névjegyzékében szereplő összes kapcsolatnak."
 
 msgid "Message sending delay"
 msgstr "Üzenetküldési késleltetés"
@@ -657,16 +657,16 @@ msgid "Mark as unread"
 msgstr "Megjelölés olvasatlanként"
 
 msgid "Please select the message(s) to be marked as read"
-msgstr "Válaszd ki az olvasottként megjelölendő üzenet(ek)et"
+msgstr "Válassza ki az olvasottként megjelölendő üzenet(ek)et"
 
 msgid "Please select the message(s) to be marked as unread"
-msgstr "Válaszd ki az olvasatlanként megjelölendő üzenet(ek)et"
+msgstr "Válassza ki az olvasatlanként megjelölendő üzenet(ek)et"
 
 msgid "Mark selected message(s) as read?"
-msgstr "Olvasottként jelölöd meg a kijelölt üzenet(ek)et?"
+msgstr "Olvasottként jelöli meg a kijelölt üzenet(ek)et?"
 
 msgid "Mark selected message(s) as unread?"
-msgstr "Olvasatlanként jelölöd meg a kijelölt üzenet(ek)et?"
+msgstr "Olvasatlanként jelöli meg a kijelölt üzenet(ek)et?"
 
 msgid "Message marked as read"
 msgstr "Az üzenet olvasottként megjelölve"
@@ -703,7 +703,7 @@ msgstr "Kiválasztott LED"
 msgid ""
 "Select an LED diode for new message notification. The selection is made from "
 "the available LEDs in the system."
-msgstr "Válaszd ki az új üzenetek jelzésére szolgáló LED-et. A rendszerben elérhető LED-ek közül választhatsz."
+msgstr "Válassza ki az új üzenetek jelzésére szolgáló LED-et. A rendszerben elérhető LED-ek közül választhat."
 
 msgid "Automatically select LED"
 msgstr "LED automatikus kiválasztása"
@@ -726,10 +726,10 @@ msgstr "Villogás időtartama (másodpercben)"
 msgid ""
 "Set the flashing duration (in seconds). Set to 0 for infinite duration (LED "
 "will flash until messages are marked as read)."
-msgstr "A villogás időtartamának beállítása (másodpercben). A 0 végtelen időtartamot jelent (a LED addig villog, amíg az üzeneteket olvasottként nem jelölöd meg)."
+msgstr "A villogás időtartamának beállítása (másodpercben). A 0 végtelen időtartamot jelent (a LED addig villog, amíg az üzeneteket olvasottként nem jelöli meg)."
 
 msgid "Please wait... Saving SMS messages to a text file."
-msgstr "Kérlek, várj... Az SMS-ek mentése szövegfájlba."
+msgstr "Kérem, várjon... Az SMS-ek mentése szövegfájlba."
 
 msgid ""
 "This option allows to backup SMS messages or, for example, save messages "
@@ -745,7 +745,7 @@ msgid ""
 msgstr "Ezzel az opcióval az összes SMS törölhető, ha azok nem láthatók a 'Fogadott üzenetek' lapon."
 
 msgid "Saving SMS messages to a file failed. Please try again."
-msgstr "Nem sikerült az SMS-ek fájlba mentése. Próbáld újra."
+msgstr "Nem sikerült az SMS-ek fájlba mentése. Próbálja újra."
 
 msgid "PDU decoding scheme"
 msgstr "PDU-dekódolási séma"
@@ -757,7 +757,7 @@ msgid "Keep the previous reply when sending a new USSD"
 msgstr "Az előző válasz megtartása új USSD küldésekor"
 
 msgid "Check this option if you need to use the menu built on USSD codes"
-msgstr "Jelöld be ezt az opciót, ha USSD-kódokra épülő menüt szeretnél használni"
+msgstr "Jelölje be ezt az opciót, ha USSD-kódokra épülő menüt szeretne használni"
 
 msgid "Newest replies first"
 msgstr "A legújabb válaszok elöl"
@@ -766,7 +766,7 @@ msgid "View new reply from top"
 msgstr "Az új válasz megjelenítése felül"
 
 msgid "Please wait... deleted"
-msgstr "Kérlek, várj... törlés folyamatban"
+msgstr "Kérem, várjon... törlés folyamatban"
 
 msgid "of"
 msgstr "/"
@@ -812,7 +812,7 @@ msgid "Report a bug"
 msgstr "Hiba jelentése"
 
 msgid "Write in the topic of the package on the forum eko.one.pl"
-msgstr "Írj a csomag témájába az eko.one.pl fórumon"
+msgstr "Írjon a csomag témájába az eko.one.pl fórumon"
 
 msgid "Write on forum"
 msgstr "Írás a fórumra"
@@ -829,7 +829,7 @@ msgstr "Vita megnyitása"
 msgid ""
 "Buy a coffee if you want to support the development of the project and the "
 "author"
-msgstr "Vásárolj egy kávét, ha szeretnéd támogatni a projekt fejlesztését és a szerzőt"
+msgstr "Vásároljon egy kávét, ha szeretné támogatni a projekt fejlesztését és a szerzőt"
 
 msgid "Buy a coffee"
 msgstr "Kávé vásárlása"
@@ -837,7 +837,7 @@ msgstr "Kávé vásárlása"
 msgid ""
 "Become a sponsor if you want to support the development of the project and "
 "the author"
-msgstr "Legyél támogató, ha szeretnéd támogatni a projekt fejlesztését és a szerzőt"
+msgstr "Legyen támogató, ha szeretné támogatni a projekt fejlesztését és a szerzőt"
 
 msgid "Become a sponsor"
 msgstr "Támogató leszek"
@@ -864,7 +864,7 @@ msgid "E-mail settings"
 msgstr "E-mail-beállítások"
 
 msgid "Select a predefined e-mail settings or enter settings manually."
-msgstr "Válassz egy előre definiált e-mail-beállítást, vagy add meg kézzel a beállításokat."
+msgstr "Válasszon egy előre definiált e-mail-beállítást, vagy adja meg kézzel a beállításokat."
 
 msgid "Recipient"
 msgstr "Címzett"
@@ -931,10 +931,10 @@ msgid "Install…"
 msgstr "Telepítés…"
 
 msgid "Please select exactly one message to forward"
-msgstr "Pontosan egy továbbítandó üzenetet válassz ki"
+msgstr "Pontosan egy továbbítandó üzenetet válasszon ki"
 
 msgid "Forward selected message to e-mail?"
-msgstr "Továbbítod a kijelölt üzenetet e-mailben?"
+msgstr "Továbbítja a kijelölt üzenetet e-mailben?"
 
 msgid "Sending e-mail..."
 msgstr "E-mail küldése..."
@@ -955,10 +955,10 @@ msgid "Forward"
 msgstr "Továbbítás"
 
 msgid "Please select the message(s) to be forwarded"
-msgstr "Válaszd ki a továbbítandó üzenet(ek)et"
+msgstr "Válassza ki a továbbítandó üzenet(ek)et"
 
 msgid "SMS forwarding function is not enabled. Please configure it first"
-msgstr "Az SMS-továbbítás nincs engedélyezve. Először állítsd be."
+msgstr "Az SMS-továbbítás nincs engedélyezve. Először állítsa be."
 
 msgid "My Router"
 msgstr "Saját router"
@@ -978,7 +978,7 @@ msgstr "A tárgy és az üzenettörzs nem lehet üres"
 msgid ""
 "Package mailsend is not installed. Please install it first using the "
 "Install... button below"
-msgstr "A mailsend csomag nincs telepítve. Először telepítsd az alábbi Telepítés... gombbal."
+msgstr "A mailsend csomag nincs telepítve. Először telepítse az alábbi Telepítés... gombbal."
 
 msgid "Select modem"
 msgstr "Modem kiválasztása"
@@ -1008,10 +1008,10 @@ msgid "filename.user"
 msgstr "fájlnév.user"
 
 msgid "Select or create a file to edit..."
-msgstr "Válassz ki vagy hozz létre egy szerkesztendő fájlt..."
+msgstr "Válasszon ki vagy hozzon létre egy szerkesztendő fájlt..."
 
 msgid "Please enter a file name"
-msgstr "Add meg a fájl nevét"
+msgstr "Adja meg a fájl nevét"
 
 msgid "File created successfully"
 msgstr "A fájl sikeresen létrejött"
@@ -1020,10 +1020,10 @@ msgid "Unable to create file"
 msgstr "Nem sikerült létrehozni a fájlt"
 
 msgid "Please select a file to delete"
-msgstr "Válaszd ki a törlendő fájlt"
+msgstr "Válassza ki a törlendő fájlt"
 
 msgid "Are you sure you want to delete this file?"
-msgstr "Biztosan törölni szeretnéd ezt a fájlt?"
+msgstr "Biztosan törölni szeretné ezt a fájlt?"
 
 msgid "File deleted successfully"
 msgstr "A fájl sikeresen törölve"
@@ -1032,7 +1032,7 @@ msgid "Unable to delete file"
 msgstr "Nem sikerült törölni a fájlt"
 
 msgid "Please select or create a file first"
-msgstr "Először válassz ki vagy hozz létre egy fájlt"
+msgstr "Először válasszon ki vagy hozzon létre egy fájlt"
 
 msgid "File saved successfully"
 msgstr "A fájl sikeresen mentve"
@@ -1077,7 +1077,7 @@ msgid "Delete selected file"
 msgstr "Kijelölt fájl törlése"
 
 msgid "Select file with AT commands to load"
-msgstr "Válaszd ki a betöltendő AT-parancsokat tartalmazó fájlt"
+msgstr "Válassza ki a betöltendő AT-parancsokat tartalmazó fájlt"
 
 msgid "Error loading AT commands file:"
 msgstr "Hiba az AT-parancsfájl betöltésekor:"
@@ -1095,7 +1095,7 @@ msgid "Error loading initial USSD file:"
 msgstr "Hiba az alapértelmezett USSD-fájl betöltésekor:"
 
 msgid "Select file with USSD codes to load"
-msgstr "Válaszd ki a betöltendő USSD-kódokat tartalmazó fájlt"
+msgstr "Válassza ki a betöltendő USSD-kódokat tartalmazó fájlt"
 
 msgid "No USSD codes available"
 msgstr "Nincsenek elérhető USSD-kódok"
@@ -1170,7 +1170,7 @@ msgid "Failed to read archive"
 msgstr "Nem sikerült beolvasni az archívumot"
 
 msgid "Are you sure you want to delete all files in the folder?"
-msgstr "Biztosan törölni szeretnéd a mappa összes fájlját?"
+msgstr "Biztosan törölni szeretné a mappa összes fájlját?"
 
 msgid "All files deleted successfully"
 msgstr "Az összes fájl sikeresen törölve"
@@ -1179,7 +1179,7 @@ msgid "Call Log"
 msgstr "Hívásnapló"
 
 msgid "Clear all call log entries?"
-msgstr "Törlöd a hívásnapló összes bejegyzését?"
+msgstr "Törli a hívásnapló összes bejegyzését?"
 
 msgid "No call log entries found"
 msgstr "Nem találhatók hívásnapló-bejegyzések"
@@ -1195,7 +1195,7 @@ msgstr "Felhasználói felület a hívásnaplók megtekintéséhez. A naplót eg
 msgid ""
 "Call log daemon is disabled. Please enable it in the configuration to start "
 "collecting logs."
-msgstr "A hívásnapló-démon le van tiltva. A naplózás megkezdéséhez engedélyezd a konfigurációban."
+msgstr "A hívásnapló-démon le van tiltva. A naplózás megkezdéséhez engedélyezze a konfigurációban."
 
 msgid "Filter call type"
 msgstr "Hívástípus szűrése"
@@ -1252,19 +1252,19 @@ msgid ""
 "The LED informs about a new message. Before activating this function, please "
 "config and save the SMS reading port, time to check SMS inbox and select the "
 "notification LED."
-msgstr "A LED új üzenet érkezését jelzi. A funkció aktiválása előtt állítsd be és mentsd az SMS-olvasási portot és az SMS-postafiók ellenőrzési időközét, valamint válaszd ki az értesítési LED-et."
+msgstr "A LED új üzenet érkezését jelzi. A funkció aktiválása előtt állítsa be és mentse az SMS-olvasási portot és az SMS-postafiók ellenőrzési időközét, valamint válassza ki az értesítési LED-et."
 
 msgid "Check inbox every minute(s)"
 msgstr "Postafiók ellenőrzése (percenként)"
 
 msgid "Specify how many minutes you want your inbox to be checked."
-msgstr "Add meg, hány percenként ellenőrizze a postafiókot."
+msgstr "Adja meg, hány percenként ellenőrizze a postafiókot."
 
 msgid "Notification LED"
 msgstr "Értesítési LED"
 
 msgid "Select the notification LED"
-msgstr "Válaszd ki az értesítési LED-et"
+msgstr "Válassza ki az értesítési LED-et"
 
 msgid "Notify new messages"
 msgstr "Értesítés új üzenetekről"
@@ -1297,7 +1297,7 @@ msgid ""
 "tasking. <br /><br /><b>Important</b> <br />This option requires LED to be "
 "defined in the system (if possible) to work properly. This requirement "
 "applies when the diode supports multiple tasks."
-msgstr "Válaszd a 'Nem' lehetőséget, ha a routeren csak egy LED van, vagy ha a LED több feladatot is ellát. <br /><br /><b>Fontos</b> <br />A funkció megfelelő működéséhez szükséges, hogy a LED definiálva legyen a rendszerben (ha ez lehetséges). Ez a követelmény akkor érvényes, ha a LED több feladatot is támogat."
+msgstr "Válassza a 'Nem' lehetőséget, ha a routeren csak egy LED van, vagy ha a LED több feladatot is ellát. <br /><br /><b>Fontos</b> <br />A funkció megfelelő működéséhez szükséges, hogy a LED definiálva legyen a rendszerben (ha ez lehetséges). Ez a követelmény akkor érvényes, ha a LED több feladatot is támogat."
 
 msgid "Call Log Settings"
 msgstr "Hívásnapló beállításai"
@@ -1308,7 +1308,7 @@ msgid ""
 "internal call history memory and do not support the standard AT+CPBR "
 "command. Enabling this option adds a new tab. If dedicated tab does not "
 "appear, clear your browser cache and restart the router."
-msgstr "A bejövő és nem fogadott hívásokat naplózó háttérfolyamat. <br /><br /><b>Fontos</b> <br />Ez az opció olyan Qualcomm modemekhez készült, amelyek nem rendelkeznek belső híváselőzmény-memóriával, és nem támogatják a szabványos AT+CPBR parancsot. Az opció engedélyezése új lapot ad hozzá. Ha a lap nem jelenik meg, töröld a böngésző gyorsítótárát, majd indítsd újra a routert."
+msgstr "A bejövő és nem fogadott hívásokat naplózó háttérfolyamat. <br /><br /><b>Fontos</b> <br />Ez az opció olyan Qualcomm modemekhez készült, amelyek nem rendelkeznek belső híváselőzmény-memóriával, és nem támogatják a szabványos AT+CPBR parancsot. Az opció engedélyezése új lapot ad hozzá. Ha a lap nem jelenik meg, törölje a böngésző gyorsítótárát, majd indítsa újra a routert."
 
 msgid "/"
 msgstr "/"
@@ -1495,26 +1495,26 @@ msgid "Phone/Modem is busy"
 msgstr "A telefon/modem foglalt"
 
 msgid "Please configure SMS reading port first"
-msgstr "Először állítsd be az SMS-olvasási portot"
+msgstr "Először állítsa be az SMS-olvasási portot"
 
 msgid "Please wait, and retry your selection later (Specific Modem Sierra)"
-msgstr "Várj, majd próbáld meg később újra a kiválasztást (Sierra modemekre jellemző)"
+msgstr "Várjon, majd próbálja meg később újra a kiválasztást (Sierra modemekre jellemző)"
 
 msgid ""
 "Please wait.. Process of saving SMS message to a text file is in progress."
-msgstr "Kérlek, várj.. Az SMS szövegfájlba mentése folyamatban van."
+msgstr "Kérem, várjon... Az SMS szövegfájlba mentése folyamatban van."
 
 msgid "Press [Delete] to delete the content of the message"
-msgstr "Az üzenet tartalmának törléséhez nyomd meg a [Delete] billentyűt"
+msgstr "Az üzenet tartalmának törléséhez nyomja meg a [Delete] billentyűt"
 
 msgid "Press [Delete] to delete the phone number"
-msgstr "A telefonszám törléséhez nyomd meg a [Delete] billentyűt"
+msgstr "A telefonszám törléséhez nyomja meg a [Delete] billentyűt"
 
 msgid "Press [Enter] to send the code, press [Delete] to delete the code"
-msgstr "A kód elküldéséhez nyomd meg az [Enter], törléséhez a [Delete] billentyűt"
+msgstr "A kód elküldéséhez nyomja meg az [Enter], törléséhez a [Delete] billentyűt"
 
 msgid "Press [Enter] to send the command, press [Delete] to delete the command"
-msgstr "A parancs elküldéséhez nyomd meg az [Enter], törléséhez a [Delete] billentyűt"
+msgstr "A parancs elküldéséhez nyomja meg az [Enter], törléséhez a [Delete] billentyűt"
 
 msgid "Previous modem"
 msgstr "Előző modem"
@@ -1635,7 +1635,7 @@ msgid "Auto-detect port and interface"
 msgstr "Port és interfész automatikus felismerése"
 
 msgid "Automatically find the modem AT port and its network interface (via ModemManager when available). Turn this off to select them manually below."
-msgstr "A modem AT-portjának és hálózati interfészének automatikus megkeresése (ha elérhető, a ModemManager segítségével). Kapcsold ki, ha azokat alább kézzel szeretnéd kiválasztani."
+msgstr "A modem AT-portjának és hálózati interfészének automatikus megkeresése (ha elérhető, a ModemManager segítségével). Kapcsolja ki, ha azokat alább kézzel szeretné kiválasztani."
 
 msgid "Modem Settings"
 msgstr "Modembeállítások"
@@ -1689,19 +1689,19 @@ msgid "Advanced (merge with sorting)"
 msgstr "Speciális (összevonás rendezéssel)"
 
 msgid "Please wait, saving the SMS messages to a text file"
-msgstr "Kérlek, várj, az SMS-ek mentése szövegfájlba folyamatban van"
+msgstr "Kérem, várjon, az SMS-ek mentése szövegfájlba folyamatban van"
 
 msgid "Saving the SMS messages to a file failed. Please try again."
-msgstr "Nem sikerült az SMS-ek fájlba mentése. Próbáld újra."
+msgstr "Nem sikerült az SMS-ek fájlba mentése. Próbálja újra."
 
 msgid "Notify about new messages"
 msgstr "Értesítés új üzenetekről"
 
 msgid "The LED signals a new message. Before enabling this, configure and save the SMS reading port, the inbox check interval and the notification LED."
-msgstr "A LED új üzenetet jelez. A funkció engedélyezése előtt állítsd be és mentsd az SMS-olvasási portot, a beérkező üzenetek ellenőrzési időközét és az értesítési LED-et."
+msgstr "A LED új üzenetet jelez. A funkció engedélyezése előtt állítsa be és mentse az SMS-olvasási portot, a beérkező üzenetek ellenőrzési időközét és az értesítési LED-et."
 
 msgid "Please configure the SMS reading port first"
-msgstr "Először állítsd be az SMS-olvasási portot"
+msgstr "Először állítsa be az SMS-olvasási portot"
 
 msgid "Show the new-message notification icon on the status overview page"
 msgstr "Új üzenet értesítési ikonjának megjelenítése az állapotáttekintő oldalon"
@@ -1713,7 +1713,7 @@ msgid "How often (in minutes) the inbox is checked"
 msgstr "A beérkező üzenetek ellenőrzésének gyakorisága (percben)"
 
 msgid "Enter a number between 5 and 59"
-msgstr "Adj meg egy 5 és 59 közötti számot"
+msgstr "Adjon meg egy 5 és 59 közötti számot"
 
 msgid "Restart the inbox-checking process every"
 msgstr "A beérkező üzenetek ellenőrzési folyamatának újraindítása ennyi időnként:"
@@ -1728,10 +1728,10 @@ msgid "<abbr title=\"Light Emitting Diode\">LED</abbr> name"
 msgstr "<abbr title=\"Light Emitting Diode\">LED</abbr> neve"
 
 msgid "The mailsend package is not installed. Install it first using the Install… button below."
-msgstr "A mailsend csomag nincs telepítve. Először telepítsd az alábbi Telepítés… gombbal."
+msgstr "A mailsend csomag nincs telepítve. Először telepítse az alábbi Telepítés… gombbal."
 
 msgid "Pick a predefined e-mail provider or enter the settings manually"
-msgstr "Válassz egy előre beállított e-mail-szolgáltatót, vagy add meg kézzel a beállításokat"
+msgstr "Válasszon egy előre beállított e-mail-szolgáltatót, vagy adja meg kézzel a beállításokat"
 
 msgid "App password / password for SMTP authentication"
 msgstr "Alkalmazásjelszó / jelszó az SMTP-hitelesítéshez"
@@ -1740,7 +1740,7 @@ msgid "Hostname or IP address of the SMTP server"
 msgstr "Az SMTP-kiszolgáló állomásneve vagy IP-címe"
 
 msgid "Enter a decimal value"
-msgstr "Adj meg egy decimális értéket"
+msgstr "Adjon meg egy decimális értéket"
 
 msgid "Add prefix to the phone number"
 msgstr "Előhívó hozzáadása a telefonszámhoz"
@@ -1758,7 +1758,7 @@ msgid "3–59 seconds. Important: messages are sent without delivery verificatio
 msgstr "3–59 másodperc. Fontos: az üzenetek kézbesítés-ellenőrzés és visszaigazolás nélkül kerülnek elküldésre, ezért előfordulhat, hogy nem érkeznek meg."
 
 msgid "Enter a number between 3 and 59"
-msgstr "Adj meg egy 3 és 59 közötti számot"
+msgstr "Adjon meg egy 3 és 59 közötti számot"
 
 msgid "Show number and prefix hints"
 msgstr "Telefonszám- és előhívótippek megjelenítése"
@@ -1806,7 +1806,7 @@ msgid "This option deletes all SMS messages, including ones not visible on the S
 msgstr "Ez az opció az összes SMS-t törli, beleértve azokat is, amelyek nem láthatók az SMS lapon"
 
 msgid "Select 'No' if the router has a single LED or the LED serves several purposes. This option needs an LED defined in the system to work reliably when the LED is shared."
-msgstr "Válaszd a 'Nem' lehetőséget, ha a routeren csak egy LED van, vagy ha a LED több feladatot is ellát. Megosztott LED esetén a megbízható működéshez a LED-nek definiálva kell lennie a rendszerben."
+msgstr "Válassza a 'Nem' lehetőséget, ha a routeren csak egy LED van, vagy ha a LED több feladatot is ellát. Megosztott LED esetén a megbízható működéshez a LED-nek definiálva kell lennie a rendszerben."
 
 msgid "The phone number should start with the country prefix (for example 7 for Russia, without the '+'). Numbers of 3, 4 or 5 digits are treated as 'short' and must not get a country prefix."
 msgstr "A telefonszámnak az ország hívószámával kell kezdődnie (például Magyarország esetén 36, a '+' jel nélkül). A 3, 4 vagy 5 számjegyű számok rövidnek minősülnek, ezért nem szabad eléjük ország-előhívót tenni."
@@ -1839,7 +1839,7 @@ msgid "Restart the modem (AT+CFUN=1,1)"
 msgstr "Modem újraindítása (AT+CFUN=1,1)"
 
 msgid "Restart the modem now? The connection will drop for a while."
-msgstr "Újraindítod most a modemet? A kapcsolat egy időre megszakad."
+msgstr "Újraindítja most a modemet? A kapcsolat egy időre megszakad."
 
 msgid "Restarting the modem..."
 msgstr "Modem újraindítása..."
@@ -1911,16 +1911,16 @@ msgid "Failed to install the update"
 msgstr "Nem sikerült telepíteni a frissítést"
 
 msgid "Update installed. Reload the page to see the changes."
-msgstr "A frissítés telepítve. A módosítások megtekintéséhez töltsd újra az oldalt."
+msgstr "A frissítés telepítve. A módosítások megtekintéséhez töltse újra az oldalt."
 
 msgid "Restart the modem radio (re-register on the network)"
 msgstr "Modemrádió újraindítása (újraregisztrálás a hálózaton)"
 
 msgid "Update is taking too long. Check the connection and try again."
-msgstr "A frissítés túl sokáig tart. Ellenőrizd a kapcsolatot, és próbáld újra."
+msgstr "A frissítés túl sokáig tart. Ellenőrizze a kapcsolatot, és próbálja újra."
 
 msgid "USSD session is active — type your reply and press Send"
-msgstr "Az USSD-munkamenet aktív — írd be a választ, majd nyomd meg a Küldés gombot"
+msgstr "Az USSD-munkamenet aktív — írja be a választ, majd nyomja meg a Küldés gombot"
 
 msgid "Interface protocol"
 msgstr "Interfészprotokoll"
@@ -1935,10 +1935,10 @@ msgid "Create (or switch) the modem network interface using the protocol chosen 
 msgstr "A modem hálózati interfészének létrehozása (vagy átváltása) a fent kiválasztott protokollal. MBIM-re váltáskor a ModemManager letiltásra kerül; ModemManagerre váltáskor engedélyezésre kerül (a két megoldás nem használhatja közösen a modemet)."
 
 msgid "Band and network-mode switching is unavailable for this modem in the current interface mode. Switch the interface to ModemManager (in the modem settings) to manage bands."
-msgstr "Ebben az interfészmódban ennél a modemnél nem érhető el a sávok és a hálózati mód váltása. A sávok kezeléséhez válts ModemManager interfészre (a modem beállításainál)."
+msgstr "Ebben az interfészmódban ennél a modemnél nem érhető el a sávok és a hálózati mód váltása. A sávok kezeléséhez váltson ModemManager interfészre (a modem beállításainál)."
 
 msgid "Band and network-mode management is not available in %s mode. Switch the interface to ModemManager (in the modem settings) to manage bands."
-msgstr "A sávok és a hálózati mód kezelése %s módban nem érhető el. A sávok kezeléséhez válts ModemManager interfészre (a modem beállításainál)."
+msgstr "A sávok és a hálózati mód kezelése %s módban nem érhető el. A sávok kezeléséhez váltson ModemManager interfészre (a modem beállításainál)."
 
 msgid "Bands set, restarting the modem radio to apply them..."
 msgstr "A sávok beállítva, a modem rádiójának újraindítása az alkalmazásukhoz..."
@@ -1950,16 +1950,16 @@ msgid "Full restart"
 msgstr "Teljes újraindítás"
 
 msgid "Radio restart (CFUN=4→1): quickly re-registers on the network without re-enumerating USB. Try this first."
-msgstr "Rádió-újraindítás (CFUN=4→1): gyorsan újraregisztrál a hálózaton az USB újrafelismerése nélkül. Először ezt próbáld."
+msgstr "Rádió-újraindítás (CFUN=4→1): gyorsan újraregisztrál a hálózaton az USB újrafelismerése nélkül. Először ezt próbálja."
 
 msgid "Full restart (CFUN=1,1): the modem reboots and re-enumerates on USB. Slower, connection drops ~1 min; use when the radio restart did not help."
-msgstr "Teljes újraindítás (CFUN=1,1): a modem újraindul, és az USB újra felismeri. Lassabb, a kapcsolat kb. 1 percre megszakad; akkor használd, ha a rádió újraindítása nem segített."
+msgstr "Teljes újraindítás (CFUN=1,1): a modem újraindul, és az USB újra felismeri. Lassabb, a kapcsolat kb. 1 percre megszakad; akkor használja, ha a rádió újraindítása nem segített."
 
 msgid "Fully restart the modem (CFUN=1,1)? It will reboot and re-enumerate on USB - this takes longer and the connection will drop for about a minute."
-msgstr "Teljesen újraindítod a modemet (CFUN=1,1)? Újraindul, és az USB újra felismeri - ez tovább tart, a kapcsolat körülbelül egy percre megszakad."
+msgstr "Teljesen újraindítja a modemet (CFUN=1,1)? Újraindul, és az USB újra felismeri - ez tovább tart, a kapcsolat körülbelül egy percre megszakad."
 
 msgid "Restart the modem radio now? The connection will drop for a while."
-msgstr "Újraindítod most a modem rádióját? A kapcsolat egy időre megszakad."
+msgstr "Újraindítja most a modem rádióját? A kapcsolat egy időre megszakad."
 
 msgid "Protocol for the \"Create modem interface\" button. \"Auto\" picks it from the modem driver (recommended). Only the protocols whose handler is installed on the router are shown. Any non-ModemManager protocol disables ModemManager (they cannot share the modem)."
 msgstr "A \"Modeminterfész létrehozása\" gomb protokollja. Az \"Automatikus\" a modem illesztőprogramja alapján választ (ajánlott). Csak azok a protokollok jelennek meg, amelyek kezelője telepítve van a routerre. Bármely nem ModemManager protokoll letiltja a ModemManagert (nem használhatják közösen a modemet)."
@@ -1971,7 +1971,7 @@ msgid "Modem interface settings"
 msgstr "Modeminterfész beállításai"
 
 msgid "Live settings of the current modem interface \"%s\". Edit and press Save & Apply at the bottom; use \"Recreate\" above to rebuild it with the chosen protocol."
-msgstr "A jelenlegi \"%s\" modeminterfész aktuális beállításai. Szerkeszd őket, majd alul kattints a Mentés és alkalmazás gombra; a fenti \"Újralétrehozás\" gombbal a kiválasztott protokoll szerint építheted újra."
+msgstr "A jelenlegi \"%s\" modeminterfész aktuális beállításai. Szerkessze őket, majd alul kattintson a Mentés és alkalmazás gombra; a fenti \"Újralétrehozás\" gombbal a kiválasztott protokoll szerint építheti újra."
 
 msgid "Current settings of the modem interface \"%s\". Full editing is on the Network → Interfaces page."
 msgstr "A \"%s\" modeminterfész jelenlegi beállításai. A teljes szerkesztés a Hálózat → Interfészek oldalon végezhető el."
@@ -2070,10 +2070,10 @@ msgid "Delete eSIM profile"
 msgstr "eSIM-profil törlése"
 
 msgid "Delete profile \"%s\" (%s)? This cannot be undone."
-msgstr "Törlöd a(z) \"%s\" profilt (%s)? A művelet nem vonható vissza."
+msgstr "Törli a(z) \"%s\" profilt (%s)? A művelet nem vonható vissza."
 
 msgid "Switch to the eSIM slot (SIM buttons in the header above) to manage eSIM profiles."
-msgstr "Az eSIM-profilok kezeléséhez válts az eSIM-foglalatra (a fenti fejléc SIM-gombjaival)."
+msgstr "Az eSIM-profilok kezeléséhez váltson az eSIM-foglalatra (a fenti fejléc SIM-gombjaival)."
 
 msgid "Reading eUICC..."
 msgstr "eUICC olvasása..."
@@ -2088,7 +2088,7 @@ msgid "eSIM management is unavailable: the lpac package is not installed, or the
 msgstr "Az eSIM-kezelés nem érhető el: az lpac csomag nincs telepítve, vagy az aktív modem nem AT-típusú"
 
 msgid "The physical SIM is active now. Switch to the eSIM slot to manage eSIM profiles."
-msgstr "Jelenleg a fizikai SIM aktív. Az eSIM-profilok kezeléséhez válts az eSIM-foglalatra."
+msgstr "Jelenleg a fizikai SIM aktív. Az eSIM-profilok kezeléséhez váltson az eSIM-foglalatra."
 
 msgid "Switch to eSIM slot"
 msgstr "Váltás eSIM-foglalatra"
@@ -2100,13 +2100,13 @@ msgid "Manage embedded SIM (eUICC) profiles: add by activation code, enable, dis
 msgstr "Beágyazott SIM (eUICC) profiljainak kezelése: hozzáadás aktiválókóddal, engedélyezés, letiltás vagy törlés"
 
 msgid "eUICC is not responding (%s). Try Refresh in a few seconds."
-msgstr "Az eUICC nem válaszol (%s). Néhány másodperc múlva próbáld meg a Frissítés gombbal."
+msgstr "Az eUICC nem válaszol (%s). Néhány másodperc múlva próbálja meg a Frissítés gombbal."
 
 msgid "No profiles installed"
 msgstr "Nincsenek telepített profilok"
 
 msgid "Downloading eSIM profile... This can take a minute, do not leave the page."
-msgstr "eSIM-profil letöltése... Ez akár egy percig is eltarthat, ne hagyd el az oldalt."
+msgstr "eSIM-profil letöltése... Ez akár egy percig is eltarthat, ne hagyja el az oldalt."
 
 msgid "Download failed: %s"
 msgstr "A letöltés nem sikerült: %s"
@@ -2130,7 +2130,7 @@ msgid "Slot is empty (no SIM inserted)"
 msgstr "A foglalat üres (nincs behelyezve SIM-kártya)"
 
 msgid "Please wait, reading eUICC - updating the profile list can be slow"
-msgstr "Kérlek, várj, az eUICC olvasása folyamatban van - a profilok listájának frissítése lassú lehet"
+msgstr "Kérem, várjon, az eUICC olvasása folyamatban van - a profilok listájának frissítése lassú lehet"
 
 msgid "eSIM profile downloaded. Rebooting the modem to apply it..."
 msgstr "Az eSIM-profil letöltve. A modem újraindítása az alkalmazásához..."
@@ -2172,13 +2172,13 @@ msgid "Hide from ModemManager"
 msgstr "Elrejtés a ModemManager elől"
 
 msgid "ModemManager and a kernel protocol (QMI/MBIM) cannot share one modem: MM grabs the control channel and the interface gets no IP. Enabled by default for such protocols. Turn it off to hand the modem to ModemManager (its band/mode control is richer on some modems) - then use the ModemManager protocol for it."
-msgstr "A ModemManager és egy kernelprotokoll (QMI/MBIM) nem használhat közösen egy modemet: az MM lefoglalja a vezérlőcsatornát, így az interfész nem kap IP-címet. Az ilyen protokolloknál alapértelmezés szerint engedélyezve van. Kapcsold ki, ha át akarod adni a modemet a ModemManagernek (egyes modemeken annak sáv- és módkezelése fejlettebb) - ezután a ModemManager protokollt használd hozzá."
+msgstr "A ModemManager és egy kernelprotokoll (QMI/MBIM) nem használhat közösen egy modemet: az MM lefoglalja a vezérlőcsatornát, így az interfész nem kap IP-címet. Az ilyen protokolloknál alapértelmezés szerint engedélyezve van. Kapcsolja ki, ha át akarja adni a modemet a ModemManagernek (egyes modemeken annak sáv- és módkezelése fejlettebb) - ezután a ModemManager protokollt használja hozzá."
 
 msgid "Diagnostic report"
 msgstr "Diagnosztikai jelentés"
 
 msgid "Collects settings, modem ports, AT command output, ModemManager and eSIM state, and system logs into one text file and downloads it. Attach it to a bug report. The file contains modem and SIM identifiers (IMEI, IMSI, ICCID, EID) and the operator name; it does not contain passwords or Wi-Fi keys."
-msgstr "A beállításokat, modemportokat, AT-parancsok kimenetét, a ModemManager és az eSIM állapotát, valamint a rendszer naplóit egy szövegfájlba gyűjti, majd letölti. Csatold a hibajelentéshez. A fájl tartalmazza a modem és a SIM azonosítóit (IMEI, IMSI, ICCID, EID), valamint a szolgáltató nevét; jelszavakat és Wi-Fi-kulcsokat nem tartalmaz."
+msgstr "A beállításokat, modemportokat, AT-parancsok kimenetét, a ModemManager és az eSIM állapotát, valamint a rendszer naplóit egy szövegfájlba gyűjti, majd letölti. Csatolja a hibajelentéshez. A fájl tartalmazza a modem és a SIM azonosítóit (IMEI, IMSI, ICCID, EID), valamint a szolgáltató nevét; jelszavakat és Wi-Fi-kulcsokat nem tartalmaz."
 
 msgid "Collect logs"
 msgstr "Naplók gyűjtése"
@@ -2193,13 +2193,13 @@ msgid "Timed out"
 msgstr "Időtúllépés"
 
 msgid "The report has been downloaded. Attach it to your bug report."
-msgstr "A jelentés letöltődött. Csatold a hibajelentéshez."
+msgstr "A jelentés letöltődött. Csatolja a hibajelentéshez."
 
 msgid "Interface “%s” was created for a different modem"
 msgstr "A(z) \"%s\" interfész egy másik modemhez lett létrehozva"
 
 msgid "It is bound to this modem only because the kernel reused the device node, so its settings (APN in particular) may belong to the previous modem and SIM. Create the interface anew below - the APN is filled from the operator detected right now."
-msgstr "Csak azért kapcsolódik ehhez a modemhez, mert a kernel újra felhasználta az eszközcsomópontot, ezért a beállításai (különösen az APN) az előző modemhez és SIM-hez tartozhatnak. Hozd létre újra az interfészt alább - az APN az éppen felismert szolgáltató alapján töltődik ki."
+msgstr "Csak azért kapcsolódik ehhez a modemhez, mert a kernel újra felhasználta az eszközcsomópontot, ezért a beállításai (különösen az APN) az előző modemhez és SIM-hez tartozhatnak. Hozza létre újra az interfészt alább - az APN az éppen felismert szolgáltató alapján töltődik ki."
 
 msgid "Loading messages…"
 msgstr "Üzenetek betöltése…"
@@ -2238,7 +2238,7 @@ msgid "Power restart"
 msgstr "Újraindítás tápellátás-megszakítással"
 
 msgid "Cuts power to the modem slot for a few seconds - as if you unplugged it. The modem comes back in ~1 min. Use when a full restart did not help."
-msgstr "Néhány másodpercre megszakítja a modem foglalatának tápellátását - mintha kihúznád a modemet. A modem körülbelül 1 perc múlva tér vissza. Akkor használd, ha a teljes újraindítás nem segített."
+msgstr "Néhány másodpercre megszakítja a modem foglalatának tápellátását - mintha kihúzná a modemet. A modem körülbelül 1 perc múlva tér vissza. Akkor használja, ha a teljes újraindítás nem segített."
 
 msgid "“Hide from ModemManager” has been turned off: the ModemManager protocol needs MM to manage this modem"
 msgstr "A \"Elrejtés a ModemManager elől\" beállítás ki lett kapcsolva: a ModemManager protokollhoz az MM-nek kezelnie kell ezt a modemet"
@@ -2253,10 +2253,10 @@ msgid "disabled"
 msgstr "letiltva"
 
 msgid "Profile %s. Rebooting the modem to apply it - this takes up to a minute, please wait..."
-msgstr "%s profil. A modem újraindítása az alkalmazáshoz - ez akár egy percig is eltarthat, kérlek, várj..."
+msgstr "%s profil. A modem újraindítása az alkalmazáshoz - ez akár egy percig is eltarthat, kérem, várjon..."
 
 msgid "Profile added. Rebooting the modem to apply it - this takes up to a minute, please wait..."
-msgstr "A profil hozzáadva. A modem újraindítása az alkalmazáshoz - ez akár egy percig is eltarthat, kérlek, várj..."
+msgstr "A profil hozzáadva. A modem újraindítása az alkalmazáshoz - ez akár egy percig is eltarthat, kérem, várjon..."
 
 msgid "eSIM profile added and applied"
 msgstr "Az eSIM-profil hozzáadva és alkalmazva"
@@ -2277,7 +2277,7 @@ msgid "Updating the profile list..."
 msgstr "Profilok listájának frissítése..."
 
 msgid "Could not refresh the list automatically. Press Refresh in a few seconds."
-msgstr "Nem sikerült automatikusan frissíteni a listát. Néhány másodperc múlva nyomd meg a Frissítés gombot."
+msgstr "Nem sikerült automatikusan frissíteni a listát. Néhány másodperc múlva nyomja meg a Frissítés gombot."
 
 msgid "Speed test"
 msgstr "Sebességteszt"
@@ -2301,19 +2301,19 @@ msgid "Speed test: download source"
 msgstr "Sebességteszt: letöltési forrás"
 
 msgid "Large-file URL for the download test, fetched over the modem. Pick a preset or enter your own. The default uses ~16 MB per run."
-msgstr "A letöltési teszthez használt nagy fájl URL-je, amelyet a modem tölt le. Válassz egy előre beállított címet, vagy adj meg sajátot. Az alapértelmezett beállítás futásonként ~16 MB adatforgalmat használ."
+msgstr "A letöltési teszthez használt nagy fájl URL-je, amelyet a modem tölt le. Válasszon egy előre beállított címet, vagy adjon meg sajátot. Az alapértelmezett beállítás futásonként ~16 MB adatforgalmat használ."
 
 msgid "Speed test: upload endpoint"
 msgstr "Sebességteszt: feltöltési végpont"
 
 msgid "Endpoint that accepts and discards a POST body, for the upload test. In Russia the default (Cloudflare) is often unreachable over cellular - set a reachable one or leave upload unused."
-msgstr "A feltöltési teszthez használt végpont, amely fogadja, majd eldobja a POST törzsét. Oroszországban az alapértelmezett (Cloudflare) gyakran nem érhető el mobilhálózaton - állíts be elérhetőt, vagy ne használd a feltöltési tesztet."
+msgstr "A feltöltési teszthez használt végpont, amely fogadja, majd eldobja a POST törzsét. Oroszországban az alapértelmezett (Cloudflare) gyakran nem érhető el mobilhálózaton - állítson be elérhetőt, vagy ne használja a feltöltési tesztet."
 
 msgid "Public IP service"
 msgstr "Nyilvános IP-címet lekérdező szolgáltatás"
 
 msgid "Service that returns your public IP, checked over the modem. Pick a preset or enter your own; if it fails, the modem WAN IP is shown instead."
-msgstr "A nyilvános IP-címet visszaadó szolgáltatás, amelyet a modemen keresztül kérdez le. Válassz egy előre beállítottat, vagy adj meg sajátot; hiba esetén a modem WAN IP-címe jelenik meg."
+msgstr "A nyilvános IP-címet visszaadó szolgáltatás, amelyet a modemen keresztül kérdez le. Válasszon egy előre beállítottat, vagy adjon meg sajátot; hiba esetén a modem WAN IP-címe jelenik meg."
 
 msgid "Settings for the speed-test button in the \"Internet priority\" block on the Network page. The test runs from the router over the active uplink."
 msgstr "A Hálózat oldalon található \"Internetkapcsolat prioritása\" blokk sebességteszt-gombjának beállításai. A teszt a routerről, az aktív uplinken keresztül fut."
@@ -2322,16 +2322,16 @@ msgid "Download source"
 msgstr "Letöltési forrás"
 
 msgid "Large-file URL for the download test. Pick a preset or enter your own. The default uses ~16 MB per run."
-msgstr "A letöltési teszthez használt nagy fájl URL-je. Válassz egy előre beállított címet, vagy adj meg sajátot. Az alapértelmezett beállítás futásonként ~16 MB adatforgalmat használ."
+msgstr "A letöltési teszthez használt nagy fájl URL-je. Válasszon egy előre beállított címet, vagy adjon meg sajátot. Az alapértelmezett beállítás futásonként ~16 MB adatforgalmat használ."
 
 msgid "Upload endpoint"
 msgstr "Feltöltési végpont"
 
 msgid "Service that returns your public IP. Pick a preset or enter your own; if it fails, the active uplink WAN IP is shown instead."
-msgstr "A nyilvános IP-címet visszaadó szolgáltatás. Válassz egy előre beállítottat, vagy adj meg sajátot; hiba esetén az aktív uplink WAN IP-címe jelenik meg."
+msgstr "A nyilvános IP-címet visszaadó szolgáltatás. Válasszon egy előre beállítottat, vagy adjon meg sajátot; hiba esetén az aktív uplink WAN IP-címe jelenik meg."
 
 msgid "Operator changed to \"%s\" after switching the eSIM profile. The recommended APN is \"%s\" (current: \"%s\"). Open Modem Settings to apply it."
-msgstr "Az eSIM-profil váltása után a szolgáltató \"%s\" értékre változott. Az ajánlott APN: \"%s\" (jelenlegi: \"%s\"). Az alkalmazáshoz nyisd meg a Modembeállításokat."
+msgstr "Az eSIM-profil váltása után a szolgáltató \"%s\" értékre változott. Az ajánlott APN: \"%s\" (jelenlegi: \"%s\"). Az alkalmazáshoz nyissa meg a Modembeállításokat."
 
 msgid "Open Modem Settings"
 msgstr "Modembeállítások megnyitása"
@@ -2364,10 +2364,10 @@ msgid "Country lookup"
 msgstr "Ország lekérdezése"
 
 msgid "Used only when the service above returns an IP but no country: the flag is then resolved by a second request. Use {ip} as the address placeholder."
-msgstr "Csak akkor használatos, ha a fenti szolgáltatás IP-címet ad vissza, de országot nem: ilyenkor a zászló egy második kéréssel kerül meghatározásra. A cím helyőrzőjeként használd az {ip} értéket."
+msgstr "Csak akkor használatos, ha a fenti szolgáltatás IP-címet ad vissza, de országot nem: ilyenkor a zászló egy második kéréssel kerül meghatározásra. A cím helyőrzőjeként használja az {ip} értéket."
 
 msgid "Service that returns your public IP. The default (ip-api.com) also returns the country, shown as a flag next to the IP. Pick a preset or enter your own; if it fails, a backup service is queried, and only then the local uplink address is shown (without a flag)."
-msgstr "A nyilvános IP-címet visszaadó szolgáltatás. Az alapértelmezett (ip-api.com) az országot is visszaadja, amely zászlóként jelenik meg az IP-cím mellett. Válassz egy előre beállítottat, vagy adj meg sajátot; hiba esetén a rendszer egy tartalék szolgáltatást kérdez le, és csak ezután jeleníti meg a helyi uplinkcímet (zászló nélkül)."
+msgstr "A nyilvános IP-címet visszaadó szolgáltatás. Az alapértelmezett (ip-api.com) az országot is visszaadja, amely zászlóként jelenik meg az IP-cím mellett. Válasszon egy előre beállítottat, vagy adjon meg sajátot; hiba esetén a rendszer egy tartalék szolgáltatást kérdez le, és csak ezután jeleníti meg a helyi uplinkcímet (zászló nélkül)."
 
 msgid "Profile added. The modem is restarting to apply it - up to a minute…"
 msgstr "A profil hozzáadva. A modem újraindul az alkalmazásához - ez akár egy percig is eltarthat…"
@@ -2421,10 +2421,10 @@ msgid "Could not reach the operator server: %s"
 msgstr "Nem sikerült elérni a szolgáltató szerverét: %s"
 
 msgid "The modem control channel is busy with the active connection, so the eSIM chip cannot be read right now. Disconnect the modem interface (or switch to another SIM) to manage profiles."
-msgstr "A modem vezérlőcsatornáját az aktív kapcsolat használja, ezért az eSIM-chip jelenleg nem olvasható. A profilok kezeléséhez válaszd le a modeminterfészt (vagy válts másik SIM-re)."
+msgstr "A modem vezérlőcsatornáját az aktív kapcsolat használja, ezért az eSIM-chip jelenleg nem olvasható. A profilok kezeléséhez válassza le a modeminterfészt (vagy váltson másik SIM-re)."
 
 msgid "The modem control channel is busy with the active connection, so the profile list cannot be read right now. Disconnect the modem interface (or switch to another SIM) to manage profiles."
-msgstr "A modem vezérlőcsatornáját az aktív kapcsolat használja, ezért a profillista jelenleg nem olvasható. A profilok kezeléséhez válaszd le a modeminterfészt (vagy válts másik SIM-re)."
+msgstr "A modem vezérlőcsatornáját az aktív kapcsolat használja, ezért a profillista jelenleg nem olvasható. A profilok kezeléséhez válassza le a modeminterfészt (vagy váltson másik SIM-re)."
 
 msgid "Reading the eUICC, about %ds left"
 msgstr "Az eUICC olvasása, még kb. %ds"
@@ -2433,13 +2433,13 @@ msgid "Taking longer than usual (%ds)"
 msgstr "A szokásosnál tovább tart (%ds)"
 
 msgid "This profile is already installed on the eSIM — look for it in the list below."
-msgstr "Ez a profil már telepítve van az eSIM-en — keresd az alábbi listában."
+msgstr "Ez a profil már telepítve van az eSIM-en — keresse az alábbi listában."
 
 msgid "Not enough memory on the eSIM chip for this profile. Delete an unused profile and try again."
-msgstr "Nincs elég memória az eSIM chipen ehhez a profilhoz. Törölj egy nem használt profilt, majd próbáld újra."
+msgstr "Nincs elég memória az eSIM chipen ehhez a profilhoz. Töröljön egy nem használt profilt, majd próbálja újra."
 
 msgid "The eSIM chip did not confirm the installation. This modem loses long commands from time to time, so a repeat usually helps. Check the profile list first — the profile may already be installed."
-msgstr "Az eSIM chip nem erősítette meg a telepítést. Ez a modem időnként elveszíti a hosszú parancsokat, ezért az ismételt próbálkozás általában segít. Előbb ellenőrizd a profilok listáját — lehet, hogy a profil már települt."
+msgstr "Az eSIM chip nem erősítette meg a telepítést. Ez a modem időnként elveszíti a hosszú parancsokat, ezért az ismételt próbálkozás általában segít. Előbb ellenőrizze a profilok listáját — lehet, hogy a profil már települt."
 
 msgid "Attempt %s of %s"
 msgstr "%s. próbálkozás / %s"
@@ -2478,10 +2478,10 @@ msgid "Removing the lock - the modem restarts, connection drops for a while..."
 msgstr "Zárolás feloldása - a modem újraindul, a kapcsolat egy ideig megszakad..."
 
 msgid "Multipart messages found - merging enabled automatically. You can turn it off in SMS settings."
-msgstr "Többrészes üzenetek találhatók - az összevonás automatikusan bekapcsolt. Az SMS-beállításokban kikapcsolhatod."
+msgstr "Többrészes üzenetek találhatók - az összevonás automatikusan bekapcsolt. Az SMS-beállításokban kikapcsolhatja."
 
 msgid "Serving cell is unknown yet - try again in a few seconds"
-msgstr "A kiszolgáló cella még nem ismert - próbáld újra néhány másodperc múlva"
+msgstr "A kiszolgáló cella még nem ismert - próbálja újra néhány másodperc múlva"
 
 msgid "Locking to cell EARFCN %s, PCI %s - the modem re-registers..."
 msgstr "Zárolás a(z) EARFCN %s, PCI %s cellára - a modem újra regisztrál..."
@@ -2589,13 +2589,13 @@ msgid "Thresholds match the colours used on the Network page, so three LEDs and 
 msgstr "A küszöbértékek megegyeznek a Hálózat oldalon használt színekkel, így a három LED és a zöld érték ugyanazt jelenti"
 
 msgid "Speed test needs the curl package: install it with \"apk add curl\" (or \"opkg install curl\"). It is not bundled - libcurl is noticeable on routers with 8 MB of flash."
-msgstr "A sebességteszthez szükség van a curl csomagra: telepítsd az \"apk add curl\" (vagy \"opkg install curl\") paranccsal. Nincs beépítve - a libcurl jelentős helyet foglal a 8 MB flashmemóriával rendelkező routereken."
+msgstr "A sebességteszthez szükség van a curl csomagra: telepítse az \"apk add curl\" (vagy \"opkg install curl\") paranccsal. Nincs beépítve - a libcurl jelentős helyet foglal a 8 MB flashmemóriával rendelkező routereken."
 
 msgid "A different modem is now in this USB port"
 msgstr "Most másik modem van ebben az USB-portban"
 
 msgid "Its IMEI does not match the one seen here before - the modems were probably swapped. The settings of this slot (the interface and its APN in particular) belong to the previous modem and its SIM. Check them below and create the interface anew if needed."
-msgstr "Az IMEI-je nem egyezik a korábban itt észlelttel - valószínűleg kicserélték a modemeket. Ennek a foglalatnak a beállításai (különösen a hálózati interfész és az APN) az előző modemhez és annak SIM-kártyájához tartoznak. Ellenőrizd őket alább, és szükség esetén hozd létre újra az interfészt."
+msgstr "Az IMEI-je nem egyezik a korábban itt észlelttel - valószínűleg kicserélték a modemeket. Ennek a foglalatnak a beállításai (különösen a hálózati interfész és az APN) az előző modemhez és annak SIM-kártyájához tartoznak. Ellenőrizze őket alább, és szükség esetén hozza létre újra az interfészt."
 
 msgid "Saved modem profiles"
 msgstr "Mentett modemprofilok"
@@ -2628,7 +2628,7 @@ msgid "Delete profile"
 msgstr "Profil törlése"
 
 msgid "Delete the profile of %s?"
-msgstr "Törlöd a(z) %s profilját?"
+msgstr "Törli a(z) %s profilját?"
 
 msgid "Its network interface \"%s\" will be removed too."
 msgstr "A(z) \"%s\" hálózati interfész is törlődik."
@@ -2688,7 +2688,7 @@ msgid "default"
 msgstr "alapértelmezett"
 
 msgid "The app saves the settings of every modem you connect. Plug a known modem back in and it is detected automatically and picks up its profile. Profiles that are no longer relevant are worth deleting — their network interfaces can cause confusion."
-msgstr "Az alkalmazás elmenti minden csatlakoztatott modem beállításait. Ha újra csatlakoztatsz egy már ismert modemet, automatikusan felismeri, és betölti a profilját. Érdemes törölni a már nem használt profilokat — a hozzájuk tartozó hálózati interfészek zavart okozhatnak."
+msgstr "Az alkalmazás elmenti minden csatlakoztatott modem beállításait. Ha újra csatlakoztat egy már ismert modemet, automatikusan felismeri, és betölti a profilját. Érdemes törölni a már nem használt profilokat — a hozzájuk tartozó hálózati interfészek zavart okozhatnak."
 
 msgid "locked to cell %s/%s"
 msgstr "a(z) %s/%s cellához zárolva"
@@ -2754,7 +2754,7 @@ msgid "eSIM tab"
 msgstr "eSIM lap"
 
 msgid "Detected automatically by probing the modem for an eUICC. If the probe is wrong, force the tab on or off here."
-msgstr "Automatikus felismerés a modem eUICC-t kereső lekérdezésével. Ha a felismerés téves, itt kényszerítheted a lap megjelenítését vagy elrejtését."
+msgstr "Automatikus felismerés a modem eUICC-t kereső lekérdezésével. Ha a felismerés téves, itt kényszerítheti a lap megjelenítését vagy elrejtését."
 
 msgid "Automatically"
 msgstr "Automatikusan"
@@ -2808,10 +2808,10 @@ msgid "APN"
 msgstr "APN"
 
 msgid "APN for the modem interface. Auto-filled from the detected operator; you can change it. Leave empty for the provider default."
-msgstr "A modeminterfész APN-je. A felismert szolgáltató alapján automatikusan kitöltődik, de módosítható. Hagyd üresen a szolgáltató alapértelmezett értékéhez."
+msgstr "A modeminterfész APN-je. A felismert szolgáltató alapján automatikusan kitöltődik, de módosítható. Hagyja üresen a szolgáltató alapértelmezett értékéhez."
 
 msgid "APN for the new operator may differ. Recommended: \"%s\" (current: \"%s\"). You are in manual APN mode - open Modem Settings to apply it."
-msgstr "Az új szolgáltató APN-je eltérhet. Javasolt: \"%s\" (jelenlegi: \"%s\"). Kézi APN-módban vagy - az alkalmazásához nyisd meg a Modembeállításokat."
+msgstr "Az új szolgáltató APN-je eltérhet. Javasolt: \"%s\" (jelenlegi: \"%s\"). Kézi APN-módban van - az alkalmazásához nyissa meg a Modembeállításokat."
 
 msgid "AT command port used for dialing; auto-selected when empty"
 msgstr "Tárcsázáshoz használt AT-parancsport; üresen hagyva automatikusan kiválasztódik"
@@ -2838,7 +2838,7 @@ msgid "IP Protocol"
 msgstr "IP-protokoll"
 
 msgid "IP type for the modem interface. IPv4/IPv6 is the safe default - on an IPv4-only network the modem just negotiates IPv4, while some networks (e.g. Tele2 on the FM350) will not activate the data context at all under IPv4-only. Switch to \"IPv4 only\" only if a modem has trouble with dual-stack."
-msgstr "A modeminterfész IP-típusa. Az IPv4/IPv6 a biztonságos alapértelmezés - IPv4-only hálózaton a modem egyszerűen IPv4-et egyeztet, míg egyes hálózatok (például a Tele2 az FM350 modemmel) IPv4-only módban egyáltalán nem aktiválják az adatkapcsolatot. Csak akkor válts \"Csak IPv4\" módra, ha a modemnek gondja van a kettős veremmel."
+msgstr "A modeminterfész IP-típusa. Az IPv4/IPv6 a biztonságos alapértelmezés - IPv4-only hálózaton a modem egyszerűen IPv4-et egyeztet, míg egyes hálózatok (például a Tele2 az FM350 modemmel) IPv4-only módban egyáltalán nem aktiválják az adatkapcsolatot. Csak akkor váltson \"Csak IPv4\" módra, ha a modemnek gondja van a kettős veremmel."
 
 msgid "IPv4"
 msgstr "IPv4"
@@ -2891,12 +2891,12 @@ msgstr "Roaming hálózatra regisztrálva, de a roaming le van tiltva"
 msgid ""
 "The modem is not registered on any network — check the antennas and the "
 "signal level"
-msgstr "A modem nincs regisztrálva egyetlen hálózatra sem — ellenőrizd az antennákat és a jelszintet"
+msgstr "A modem nincs regisztrálva egyetlen hálózatra sem — ellenőrizze az antennákat és a jelszintet"
 
 msgid ""
 "The network refused registration — check the SIM, the plan and whether the "
 "IMEI is blocked"
-msgstr "A hálózat elutasította a regisztrációt — ellenőrizd a SIM-kártyát, az előfizetést és azt, hogy az IMEI nincs-e letiltva"
+msgstr "A hálózat elutasította a regisztrációt — ellenőrizze a SIM-kártyát, az előfizetést és azt, hogy az IMEI nincs-e letiltva"
 
 msgid "Network device"
 msgstr "Hálózati eszköz"
@@ -2917,7 +2917,7 @@ msgid "Online, only SMS"
 msgstr "Online, csak SMS"
 
 msgid "Power-cycle the modem via the board power line? Power is cut for a few seconds and the modem re-appears in about a minute. On some boards this affects only the M.2 slot."
-msgstr "Újraindítod a modemet az alaplap tápvezetékén keresztül? A tápellátás néhány másodpercre megszűnik, a modem pedig körülbelül egy perc múlva jelenik meg újra. Egyes alaplapokon ez csak az M.2 foglalatot érinti."
+msgstr "Újraindítja a modemet az alaplap tápvezetékén keresztül? A tápellátás néhány másodpercre megszűnik, a modem pedig körülbelül egy perc múlva jelenik meg újra. Egyes alaplapokon ez csak az M.2 foglalatot érinti."
 
 msgid "Power-cycling the modem..."
 msgstr "A modem tápellátásának újraindítása..."
@@ -2974,7 +2974,7 @@ msgid "yes"
 msgstr "igen"
 
 msgid "No modem detected. Insert a modem, then reload the page."
-msgstr "Nem található modem. Helyezz be egy modemet, majd töltsd újra az oldalt."
+msgstr "Nem található modem. Csatlakoztasson egy modemet, majd töltse újra az oldalt."
 
 msgid "GB"
 msgstr "GB"
@@ -2989,7 +2989,7 @@ msgid "economical"
 msgstr "takarékos"
 
 msgid "URL for the download test. A BIGGER file lets the speed ramp up over the ~15-second test; a small one finishes early and reads low. Pick a preset (approx. size shown) or enter your own."
-msgstr "A letöltési teszthez használt URL. A NAGYOBB fájl lehetővé teszi, hogy a sebesség a körülbelül 15 másodperces teszt alatt elérje a csúcsot; a kisebb fájl hamarabb letöltődik, ezért alacsonyabb értéket ad. Válassz egy előre beállított értéket (a hozzávetőleges méret látható), vagy adj meg saját URL-t."
+msgstr "A letöltési teszthez használt URL. A NAGYOBB fájl lehetővé teszi, hogy a sebesség a körülbelül 15 másodperces teszt alatt elérje a csúcsot; a kisebb fájl hamarabb letöltődik, ezért alacsonyabb értéket ad. Válasszon egy előre beállított értéket (a hozzávetőleges méret látható), vagy adjon meg saját URL-t."
 
 msgid "stream"
 msgstr "stream"
@@ -2998,7 +2998,7 @@ msgid "URL for the download test. A BIGGER file lets the speed ramp up over the 
 msgstr "A letöltési teszthez használt URL. A NAGYOBB fájl lehetővé teszi, hogy a sebesség a körülbelül 15 másodperces teszt alatt elérje a csúcsot; a kisebb fájl hamarabb letöltődik, ezért alacsonyabb értéket ad. Az oroszországi szerverekről (Selectel/Yandex/Tele2) származó források működnek az orosz mobilhálózaton; a Cloudflare/Hetzner ott blokkolva lehet. A hozzávetőleges méret látható."
 
 msgid "Source for the download test. \"Internetometer\" asks Yandex for the nearest CDN node before each run, which is the best choice over Russian cellular; it also sets the upload endpoint unless you picked one yourself. For a plain URL, a BIGGER file lets the speed ramp up over the ~15-second test. RU-hosted sources (Selectel/Yandex/Tele2) work over Russian cellular; Cloudflare/Hetzner may be blocked there. Approx. size shown."
-msgstr "A letöltési teszt forrása. Az \"Internetmérő\" minden futtatás előtt lekérdezi a Yandextől a legközelebbi CDN-csomópontot; ez a legjobb választás az orosz mobilhálózaton. A feltöltési végpontot is ez állítja be, hacsak nem választottál sajátot. Egyszerű URL esetén a NAGYOBB fájl lehetővé teszi, hogy a sebesség a körülbelül 15 másodperces teszt alatt elérje a csúcsot. Az oroszországi szerverekről (Selectel/Yandex/Tele2) származó források működnek az orosz mobilhálózaton; a Cloudflare/Hetzner ott blokkolva lehet. A hozzávetőleges méret látható."
+msgstr "A letöltési teszt forrása. Az \"Internetmérő\" minden futtatás előtt lekérdezi a Yandextől a legközelebbi CDN-csomópontot; ez a legjobb választás az orosz mobilhálózaton. A feltöltési végpontot is ez állítja be, hacsak nem választott sajátot. Egyszerű URL esetén a NAGYOBB fájl lehetővé teszi, hogy a sebesség a körülbelül 15 másodperces teszt alatt elérje a csúcsot. Az oroszországi szerverekről (Selectel/Yandex/Tele2) származó források működnek az orosz mobilhálózaton; a Cloudflare/Hetzner ott blokkolva lehet. A hozzávetőleges méret látható."
 
 msgid "No response from modem"
 msgstr "A modem nem válaszol"
@@ -3018,7 +3018,7 @@ msgstr "Átváltás ModemManagerre"
 msgid ""
 "Bands and network mode are shown read-only: in %s mode they can be read but "
 "not changed. Switch the interface to ModemManager to manage them."
-msgstr "A frekvenciasávok és a hálózati mód csak olvasható: %s módban lekérdezhetők, de nem módosíthatók. Kezelésükhöz váltsd át az interfészt ModemManagerre."
+msgstr "A frekvenciasávok és a hálózati mód csak olvasható: %s módban lekérdezhetők, de nem módosíthatók. Kezelésükhöz váltsa át az interfészt ModemManagerre."
 
 msgid "Interface switched to ModemManager"
 msgstr "Az interfész átváltva ModemManagerre"
@@ -3074,7 +3074,7 @@ msgstr "shellparancs, például"
 msgid ""
 "Physical buttons detected on this router. Assign a shell command to a free "
 "button; it runs on a short press."
-msgstr "Az útválasztón fizikai gombok találhatók. Hozzárendelhetsz egy shellparancsot egy szabad gombhoz; rövid megnyomáskor fut le."
+msgstr "A routeren fizikai gombok találhatók. Hozzárendelhet egy shellparancsot egy szabad gombhoz; rövid megnyomáskor fut le."
 
 msgid "No physical buttons were detected on this device."
 msgstr "Az eszközön nem található fizikai gomb."
@@ -3094,7 +3094,7 @@ msgstr "(nem kötelező) parancs felengedéskor"
 msgid ""
 "Physical buttons detected on this router. Assign a shell command to a free "
 "button; it runs on press (and, optionally, on release)."
-msgstr "Az útválasztón fizikai gombok találhatók. Hozzárendelhetsz egy shellparancsot egy szabad gombhoz; megnyomáskor (és opcionálisan felengedéskor) fut le."
+msgstr "a routeren fizikai gombok találhatók. Hozzárendelhet egy shellparancsot egy szabad gombhoz; megnyomáskor (és opcionálisan felengedéskor) fut le."
 
 msgid "switch"
 msgstr "kapcsoló"
@@ -3163,7 +3163,7 @@ msgid "Show as"
 msgstr "Megjelenítés így"
 
 msgid "Physical buttons of this router model, available for assigning functions"
-msgstr "Ehhez az útválasztómodellhez tartozó, funkciókhoz rendelhető fizikai gombok"
+msgstr "Ehhez a routermodellhez tartozó, funkciókhoz rendelhető fizikai gombok"
 
 msgid "example"
 msgstr "példa"
@@ -3184,14 +3184,14 @@ msgid ""
 "Re-apply your selected bands when the modem reconnects, so a modem that "
 "resets its band selection on reboot (e.g. FM350) keeps yours. Only modems "
 "that actually lost the selection are touched."
-msgstr "A kiválasztott frekvenciasávok újbóli alkalmazása a modem újracsatlakozásakor, így az újraindításkor a sávválasztást visszaállító modemek (például az FM350) megtartják a beállításodat. Csak azokhoz a modemekhez nyúl hozzá, amelyek valóban elvesztették a kiválasztást."
+msgstr "A kiválasztott frekvenciasávok újbóli alkalmazása a modem újracsatlakozásakor, így az újraindításkor a sávválasztást visszaállító modemek (például az FM350) megtartják a beállítását. Csak azokhoz a modemekhez nyúl hozzá, amelyek valóban elvesztették a kiválasztást."
 
 msgid ""
 "IP type for the modem interface. IPv4 is the default: on most networks/modems "
 "a dual-stack (IPv4/IPv6) context registers but never gets an address, while "
 "IPv4 gets one immediately. Switch to \"IPv4 and IPv6\" only if you need IPv6 "
 "and the modem supports it."
-msgstr "A modeminterfész IP-típusa. Az alapértelmezett az IPv4: a legtöbb hálózaton/modemen a kettős veremű (IPv4/IPv6) kapcsolat regisztrál, de soha nem kap címet, míg az IPv4 azonnal kap. Csak akkor válts \"IPv4 és IPv6\" módra, ha szükséged van IPv6-ra, és a modem támogatja."
+msgstr "A modeminterfész IP-típusa. Az alapértelmezett az IPv4: a legtöbb hálózaton/modemen a kettős veremű (IPv4/IPv6) kapcsolat regisztrál, de soha nem kap címet, míg az IPv4 azonnal kap. Csak akkor váltson \"IPv4 és IPv6\" módra, ha szüksége van IPv6-ra, és a modem támogatja."
 
 msgid "Open the SSClash-Go admin panel in a new tab"
 msgstr "Az SSClash-Go adminisztrációs felületének megnyitása új lapon"
@@ -3200,7 +3200,7 @@ msgid "Switch to XMM"
 msgstr "Átváltás XMM módra"
 
 msgid "Band and network-mode management is not available in %s mode. Switch this modem to XMM mode (button below) to manage bands."
-msgstr "A frekvenciasávok és a hálózati mód kezelése %s módban nem érhető el. A sávok kezeléséhez váltsd ezt a modemet XMM módba (az alábbi gombbal)."
+msgstr "A frekvenciasávok és a hálózati mód kezelése %s módban nem érhető el. A sávok kezeléséhez váltsa ezt a modemet XMM módba (az alábbi gombbal)."
 
 msgid "Switching the modem to XMM — it is rebooting and re-enumerating (~40 s)…"
 msgstr "A modem átváltása XMM módba — újraindul és újra felismeri az USB-rendszer (kb. 40 mp)…"
@@ -3278,13 +3278,13 @@ msgid "All buttons of this device have been added"
 msgstr "Az eszköz összes gombja hozzá lett adva"
 
 msgid "Assign actions to this router’s physical buttons. Add a button below to configure it."
-msgstr "Műveletek hozzárendelése az útválasztó fizikai gombjaihoz. A beállításhoz adj hozzá egy gombot alább."
+msgstr "Műveletek hozzárendelése a router fizikai gombjaihoz. A beállításhoz adjon hozzá egy gombot alább."
 
 msgid "(click the button to switch state)"
-msgstr "(az állapotváltáshoz kattints a gombra)"
+msgstr "(az állapotváltáshoz kattintson a gombra)"
 
 msgid "Click the button to switch between its pressed and released state"
-msgstr "Kattints a gombra a lenyomott és felengedett állapot közötti váltáshoz"
+msgstr "Kattintson a gombra a lenyomott és felengedett állapot közötti váltáshoz"
 
 msgid "Each press starts the service if stopped, or stops it if running; the LEDs then reflect the result. The terminal above may hold an extra command."
 msgstr "Minden megnyomás elindítja a szolgáltatást, ha le van állítva, vagy leállítja, ha fut; a LED-ek ezután jelzik az eredményt. A fenti terminálban további parancs is megadható."
@@ -3308,10 +3308,10 @@ msgid "Add:"
 msgstr "Hozzáadás:"
 
 msgid "Assign actions to this router’s physical buttons. Click a button below to add and configure it."
-msgstr "Műveletek hozzárendelése az útválasztó fizikai gombjaihoz. Kattints egy alábbi gombra a hozzáadáshoz és beállításhoz."
+msgstr "Műveletek hozzárendelése a router fizikai gombjaihoz. Kattintson egy alábbi gombra a hozzáadáshoz és beállításhoz."
 
 msgid "Pick a service from the command menu above (▾) - it fills the toggle command. Each press flips it; the LEDs below reflect whether it ends up running or stopped."
-msgstr "Válassz egy szolgáltatást a fenti parancsmenüből (▾) - ez kitölti a be-/kikapcsoló parancsot. Minden megnyomás vált az állapotok között; az alábbi LED-ek jelzik, hogy a szolgáltatás fut-e vagy le van állítva."
+msgstr "Válasszon egy szolgáltatást a fenti parancsmenüből (▾) - ez kitölti a be-/kikapcsoló parancsot. Minden megnyomás vált az állapotok között; az alábbi LED-ek jelzik, hogy a szolgáltatás fut-e vagy le van állítva."
 
 msgid "Dismiss"
 msgstr "Bezárás"
@@ -3353,10 +3353,10 @@ msgid "click"
 msgstr "kattintás"
 
 msgid "Click to ping YouTube"
-msgstr "Kattints a YouTube pingeléséhez"
+msgstr "Kattintson a YouTube pingeléséhez"
 
 msgid "Click to measure ping to YouTube over the active uplink"
-msgstr "Kattints a YouTube felé mért ping méréséhez az aktív uplinken keresztül"
+msgstr "Kattintson a YouTube felé mért ping méréséhez az aktív uplinken keresztül"
 
 msgid "YouTube ping"
 msgstr "YouTube-ping"
@@ -3392,7 +3392,7 @@ msgid "Service to ping"
 msgstr "Pingelendő szolgáltatás"
 
 msgid "Pick a preset or type any host / domain"
-msgstr "Válassz egy előbeállítást, vagy írj be egy hosztot/domaint"
+msgstr "Válasszon egy előbeállítást, vagy írjon be egy hosztot/domaint"
 
 msgid "Ping mode"
 msgstr "Ping mód"
@@ -3401,7 +3401,7 @@ msgid "When to measure the ping"
 msgstr "Mikor mérje a pinget"
 
 msgid "Click to ping %s"
-msgstr "Kattints a(z) %s pingeléséhez"
+msgstr "Kattintson a(z) %s pingeléséhez"
 
 msgid "%s is reachable"
 msgstr "A(z) %s elérhető"
@@ -3410,25 +3410,25 @@ msgid "No connection to %s"
 msgstr "Nincs kapcsolat a következőhöz: %s"
 
 msgid "Click to measure ping to %s over the active uplink"
-msgstr "Kattints a(z) %s felé mért ping méréséhez az aktív uplinken keresztül"
+msgstr "Kattintson a(z) %s felé mért ping méréséhez az aktív uplinken keresztül"
 
 msgid "Service ping"
 msgstr "Szolgáltatás-ping"
 
 msgid "Ping cards (green/red dot with latency). Configure the hosts below"
-msgstr "Pingkártyák (zöld/piros ponttal és késleltetéssel). A hosztokat alább állíthatod be"
+msgstr "Pingkártyák (zöld/piros ponttal és késleltetéssel). A hosztokat alább állíthatja be"
 
 msgid "Services"
 msgstr "Szolgáltatások"
 
 msgid "Service status cards (running/stopped). Configure the services below"
-msgstr "Szolgáltatásállapot-kártyák (fut/leállítva). A szolgáltatásokat alább állíthatod be"
+msgstr "Szolgáltatásállapot-kártyák (fut/leállítva). A szolgáltatásokat alább állíthatja be"
 
 msgid "Ping cards"
 msgstr "Pingkártyák"
 
 msgid "Each card pings a host and shows the latency. Add as many as you like; if none, YouTube is shown by default."
-msgstr "Minden kártya pingeli a hosztot, és megjeleníti a késleltetést. Tetszőleges számú kártyát adhatsz hozzá; ha egy sincs, alapértelmezés szerint a YouTube jelenik meg."
+msgstr "Minden kártya pingeli a hosztot, és megjeleníti a késleltetést. Tetszőleges számú kártyát adhat hozzá; ha egy sincs, alapértelmezés szerint a YouTube jelenik meg."
 
 msgid "Add ping card"
 msgstr "Pingkártya hozzáadása"
@@ -3440,7 +3440,7 @@ msgid "Service cards"
 msgstr "Szolgáltatáskártyák"
 
 msgid "Each card shows whether a service is running. Add as many as you like; if none, SSClash-Go is shown when installed."
-msgstr "Minden kártya jelzi, hogy fut-e egy szolgáltatás. Tetszőleges számú kártyát adhatsz hozzá; ha egy sincs, telepített SSClash-Go esetén az jelenik meg."
+msgstr "Minden kártya jelzi, hogy fut-e egy szolgáltatás. Tetszőleges számú kártyát adhat hozzá; ha egy sincs, telepített SSClash-Go esetén az jelenik meg."
 
 msgid "Add service card"
 msgstr "Szolgáltatáskártya hozzáadása"
@@ -3461,7 +3461,7 @@ msgid "Service status cards (running/stopped)"
 msgstr "Szolgáltatásállapot-kártyák (fut/leállítva)"
 
 msgid "Speed-test card in the widgets row on the Network page. The test runs from the router over the active uplink."
-msgstr "Sebességteszt-kártya a Hálózat oldal widget-sorában. A teszt az útválasztóról, az aktív uplinken keresztül fut."
+msgstr "Sebességteszt-kártya a Hálózat oldal widget-sorában. A teszt a routerről, az aktív uplinken keresztül fut."
 
 msgid "Ping monitor"
 msgstr "Pingfigyelő"
@@ -3473,10 +3473,10 @@ msgid "Switch to Debug mode"
 msgstr "Átváltás hibakeresési módba"
 
 msgid "Band and network-mode management is not available in HiLink (web API) mode. Switch the modem to Debug mode (button below): it exposes AT ports for bands, network mode and USSD while keeping the connection."
-msgstr "A frekvenciasávok és a hálózati mód kezelése HiLink (web API) módban nem érhető el. Váltsd a modemet hibakeresési módba (az alábbi gombbal): így elérhetővé válnak az AT-portok a sávok, a hálózati mód és az USSD kezeléséhez, miközben a kapcsolat megmarad."
+msgstr "A frekvenciasávok és a hálózati mód kezelése HiLink (web API) módban nem érhető el. Váltsa a modemet hibakeresési módba (az alábbi gombbal): így elérhetővé válnak az AT-portok a sávok, a hálózati mód és az USSD kezeléséhez, miközben a kapcsolat megmarad."
 
 msgid "No modem on the bus. Insert a modem — the card fills in automatically."
-msgstr "Nincs modem a buszon. Csatlakoztass egy modemet — a kártya automatikusan kitöltődik."
+msgstr "Nincs modem a buszon. Csatlakoztasson egy modemet — a kártya automatikusan kitöltődik."
 
 msgid "ModemManager does not manage this modem"
 msgstr "A ModemManager nem kezeli ezt a modemet"
@@ -3487,19 +3487,19 @@ msgid "Downloading eSIM profile…"
 msgstr "eSIM-profil letöltése…"
 
 msgid "This can take up to a minute — please stay on this page."
-msgstr "Ez akár egy percig is eltarthat — maradj ezen az oldalon."
+msgstr "Ez akár egy percig is eltarthat — maradjon ezen az oldalon."
 
 msgid "Starting…"
 msgstr "Indítás…"
 
 msgid "Download failed"
-msgstr "A letöltés nem sikerült. Ellenőrizd az aktiválókódot, majd próbáld újra."
+msgstr "A letöltés nem sikerült. Ellenőrizze az aktiválókódot, majd próbálja újra."
 
 msgid "This eSIM profile has already been downloaded to a device and cannot be downloaded again. Ask your operator for a new activation code."
-msgstr "Ezt az eSIM-profilt már letöltötték egy eszközre, ezért nem tölthető le újra. Kérj új aktiválókódot a szolgáltatódtól."
+msgstr "Ezt az eSIM-profilt már letöltötték egy eszközre, ezért nem tölthető le újra. Kérjen új aktiválókódot a szolgáltatójától."
 
 msgid "This activation (QR) code has already been used or is no longer valid. Ask your operator for a new one."
-msgstr "Ezt az aktiváló (QR-)kódot már felhasználták, vagy már nem érvényes. Kérj újat a szolgáltatódtól."
+msgstr "Ezt az aktiváló (QR-)kódot már felhasználták, vagy már nem érvényes. Kérjen újat a szolgáltatójától."
 
 msgid "A confirmation code is required for this profile, or the one entered is wrong."
 msgstr "Ehhez a profilhoz megerősítő kód szükséges, vagy a megadott kód hibás."
@@ -3514,7 +3514,7 @@ msgid "The operator refused to release this profile."
 msgstr "A szolgáltató megtagadta a profil kiadását."
 
 msgid "Not enough free memory on the eSIM to install the profile. Delete an unused profile and try again."
-msgstr "Nincs elegendő szabad tárhely az eSIM-en a profil telepítéséhez. Törölj egy nem használt profilt, majd próbáld újra."
+msgstr "Nincs elegendő szabad tárhely az eSIM-en a profil telepítéséhez. Töröljön egy nem használt profilt, majd próbálja újra."
 
 msgid "eSIM chip"
 msgstr "eSIM-chip"
@@ -3568,7 +3568,7 @@ msgid "invalid signature"
 msgstr "érvénytelen aláírás"
 
 msgid "The eSIM chip could not install this profile. It likely does not have enough working memory for it — some profiles are too large for this modem. Try a different profile or ask the operator."
-msgstr "Az eSIM-chip nem tudta telepíteni ezt a profilt. Valószínűleg nincs elegendő működési memóriája — egyes profilok túl nagyok ehhez a modemhez. Próbálj másik profilt, vagy kérdezd meg a szolgáltatót."
+msgstr "Az eSIM-chip nem tudta telepíteni ezt a profilt. Valószínűleg nincs elegendő működési memóriája — egyes profilok túl nagyok ehhez a modemhez. Próbáljon másik profilt, vagy kérdezze meg a szolgáltatót."
 
 msgid "The download did not complete. See the log below for details."
 msgstr "A letöltés nem fejeződött be. A részleteket lásd az alábbi naplóban."
@@ -3591,7 +3591,7 @@ msgid "Could not read the image file."
 msgstr "Nem sikerült beolvasni a képfájlt."
 
 msgid "No QR code found in the image. Try a clearer picture."
-msgstr "A képen nem található QR-kód. Próbálj élesebb képet."
+msgstr "A képen nem található QR-kód. Próbáljon élesebb képet."
 
 msgid "This QR code is not an eSIM activation code."
 msgstr "Ez a QR-kód nem eSIM-aktiválókód."
@@ -3600,7 +3600,7 @@ msgid "QR code recognized"
 msgstr "QR-kód felismerve"
 
 msgid "The operator has run out of free profiles in this test pool — nothing to hand out. This is on the operator side; try another code or ask them."
-msgstr "A szolgáltató tesztkészletében elfogytak az ingyenes profilok — nincs mit kiadnia. Ez a szolgáltató oldalán jelentkező probléma; próbálj másik kódot, vagy vedd fel vele a kapcsolatot."
+msgstr "A szolgáltató tesztkészletében elfogytak az ingyenes profilok — nincs mit kiadnia. Ez a szolgáltató oldalán jelentkező probléma; próbáljon másik kódot, vagy vegye fel vele a kapcsolatot."
 
 # --- eSIM notifications section ---
 
@@ -3614,7 +3614,7 @@ msgid "Pending operator notifications"
 msgstr "Függőben lévő szolgáltatói értesítések"
 
 msgid "The operator (SM-DP+) should be told about these profile changes. Normally sent automatically; send here if one got stuck (e.g. no internet during the operation)."
-msgstr "A szolgáltatót (SM-DP+) értesíteni kell ezekről a profilváltozásokról. Az értesítések általában automatikusan elküldésre kerülnek; itt küldd el, ha valamelyik elakadt (például művelet közben nem volt internet)."
+msgstr "A szolgáltatót (SM-DP+) értesíteni kell ezekről a profilváltozásokról. Az értesítések általában automatikusan elküldésre kerülnek; itt küldje el, ha valamelyik elakadt (például művelet közben nem volt internet)."
 
 msgid "Remove"
 msgstr "Eltávolítás"
@@ -3641,13 +3641,13 @@ msgid "(chip energy to noise ratio, 3G)"
 msgstr "(chipenergia/zaj arány, 3G)"
 
 msgid "eSIM management needs the lpac package, which is not installed. Install the lpac build for your platform - see the app README."
-msgstr "Az eSIM kezeléséhez szükség van az lpac csomagra, amely nincs telepítve. Telepítsd a platformodhoz készült lpac-verziót - lásd az alkalmazás README-fájlját."
+msgstr "Az eSIM kezeléséhez szükség van az lpac csomagra, amely nincs telepítve. Telepítse a platformjához készült lpac-verziót - lásd az alkalmazás README-fájlját."
 
 msgid "This modem is on the ModemManager protocol, where eSIM over AT commands is not available. Switch the modem interface to the fibocom / MBIM / QMI protocol to manage eSIM."
-msgstr "Ez a modem ModemManager-protokollt használ, amelyben az eSIM AT-parancsokon keresztüli kezelése nem érhető el. Az eSIM kezeléséhez váltsd a modeminterfészt fibocom / MBIM / QMI protokollra."
+msgstr "Ez a modem ModemManager-protokollt használ, amelyben az eSIM AT-parancsokon keresztüli kezelése nem érhető el. Az eSIM kezeléséhez váltsa át a modeminterfészt fibocom / MBIM / QMI protokollra."
 
 msgid "No eSIM chip (eUICC) answered on this modem. If you are sure it has one, it may be in a USB composition this app does not talk to yet - please report your modem model and its USB ID (vid:pid) so we can add support."
-msgstr "A modemhez nem válaszolt eSIM-chip (eUICC). Ha biztos vagy benne, hogy van benne ilyen, előfordulhat, hogy olyan USB-összeállításban működik, amelyet az alkalmazás még nem támogat - kérjük, jelentsd a modem típusát és USB-azonosítóját (vid:pid), hogy hozzáadhassuk a támogatást."
+msgstr "A modemhez nem válaszolt eSIM-chip (eUICC). Ha biztos benne, hogy van benne ilyen, előfordulhat, hogy olyan USB-összeállításban működik, amelyet az alkalmazás még nem támogat - kérjük, jelentse a modem típusát és USB-azonosítóját (vid:pid), hogy hozzáadhassuk a támogatást."
 
 msgid "eUICC access (APDU)"
 msgstr "eUICC-hozzáférés (APDU)"
@@ -3668,10 +3668,10 @@ msgid "eUICC access saved"
 msgstr "eUICC-hozzáférés mentve"
 
 msgid "How lpac reaches the eSIM chip. \"Auto\" picks AT for serial modems (FM350) and QMI/MBIM for modems driven over cdc-wdm. Set QMI/MBIM manually for Qualcomm modems (T99W175 / MV31-W / DW5930e) whose eUICC is not reachable over AT."
-msgstr "Az lpac így éri el az eSIM-chipet. Az \"Auto\" soros modemeknél (FM350) az AT-t, a cdc-wdm-en keresztül vezérelt modemeknél pedig a QMI/MBIM protokollt választja. A QMI/MBIM módot kézzel állítsd be azoknál a Qualcomm modemeknél (T99W175 / MV31-W / DW5930e), amelyeknél az eUICC nem érhető el AT-n keresztül."
+msgstr "Az lpac így éri el az eSIM-chipet. Az \"Auto\" soros modemeknél (FM350) az AT-t, a cdc-wdm-en keresztül vezérelt modemeknél pedig a QMI/MBIM protokollt választja. A QMI/MBIM módot kézzel állítsa be azoknál a Qualcomm modemeknél (T99W175 / MV31-W / DW5930e), amelyeknél az eUICC nem érhető el AT-n keresztül."
 
 msgid "These are status reports the modem sends to your operator (SM-DP+) after a profile is enabled, disabled or deleted. They normally go out on their own. If some are stuck here (e.g. there was no internet at the time), the safe choice is Send — it is harmless and just confirms the change. Remove only discards a report without sending it. If unsure, you can leave them or press Send all."
-msgstr "Ezeket az állapotjelentéseket a modem a szolgáltatónak (SM-DP+) küldi el egy profil engedélyezése, letiltása vagy törlése után. Normál esetben automatikusan elküldésre kerülnek. Ha valamelyik itt elakadt (például akkor nem volt internet), a biztonságos választás a Küldés — ez ártalmatlan, csupán megerősíti a változtatást. Az Eltávolítás csak elküldés nélkül törli a jelentést. Ha bizonytalan vagy, hagyd őket így, vagy nyomd meg az Összes küldése gombot."
+msgstr "Ezeket az állapotjelentéseket a modem a szolgáltatónak (SM-DP+) küldi el egy profil engedélyezése, letiltása vagy törlése után. Normál esetben automatikusan elküldésre kerülnek. Ha valamelyik itt elakadt (például akkor nem volt internet), a biztonságos választás a Küldés — ez ártalmatlan, csupán megerősíti a változtatást. Az Eltávolítás csak elküldés nélkül törli a jelentést. Ha bizonytalan, hagyja őket így, vagy nyomja meg az Összes küldése gombot."
 
 msgid "Send all"
 msgstr "Összes küldése"
@@ -3710,7 +3710,7 @@ msgid "Data roaming is off"
 msgstr "Az adatroaming ki van kapcsolva"
 
 msgid "The update is still building on the server. Please wait about 15-20 minutes and try again."
-msgstr "A frissítés még készül a szerveren. Várj körülbelül 15–20 percet, majd próbáld újra."
+msgstr "A frissítés még készül a szerveren. Várjon körülbelül 15–20 percet, majd próbálja újra."
 
 msgid "Modem address, not external"
 msgstr "Modemcím, nem külső cím"
@@ -3749,7 +3749,7 @@ msgid "New"
 msgstr "Új"
 
 msgid "USSD works over the circuit-switched channel. If the modem is registered in LTE only, switch it to 3G on the frequency-management page and repeat the request."
-msgstr "Az USSD áramkörkapcsolt csatornán működik. Ha a modem csak LTE-re regisztrált, a frekvenciakezelési oldalon válts 3G-re, majd ismételd meg a kérést."
+msgstr "Az USSD áramkörkapcsolt csatornán működik. Ha a modem csak LTE-re regisztrált, a frekvenciakezelési oldalon váltson 3G-re, majd ismételje meg a kérést."
 
 msgid "The modem is registered in %s now, and USSD runs over the circuit-switched channel. The request will therefore switch the modem to 3G and switch it back on its own - the connection drops for about twenty seconds."
 msgstr "A modem jelenleg %s hálózatra regisztrált, az USSD pedig áramkörkapcsolt csatornán működik. Ezért a kérés automatikusan 3G-re váltja a modemet, majd visszaállítja - a kapcsolat körülbelül húsz másodpercre megszakad."
@@ -3773,7 +3773,7 @@ msgid "This modem does not answer USSD requests: its firmware has no SS support.
 msgstr "Ez a modem nem válaszol az USSD-kérésekre: a firmware-e nem támogatja az SS-t. Valós hardveren ellenőrizve."
 
 msgid "No reply. The request went to a modem that is not the active one, so it was not switched to 3G - and USSD needs the circuit-switched channel. Select this modem and repeat."
-msgstr "Nincs válasz. A kérés nem az aktív modemhez érkezett, ezért az nem váltott 3G-re - az USSD-hez pedig áramkörkapcsolt csatorna szükséges. Válaszd ki ezt a modemet, majd próbáld újra."
+msgstr "Nincs válasz. A kérés nem az aktív modemhez érkezett, ezért az nem váltott 3G-re - az USSD-hez pedig áramkörkapcsolt csatorna szükséges. Válassza ki ezt a modemet, majd próbálja újra."
 
 msgid "Switch the modem to 3G for USSD"
 msgstr "Modem átváltása 3G-re az USSD-hez"
@@ -3785,7 +3785,7 @@ msgid "The modem is registered in %s now, and USSD runs over the circuit-switche
 msgstr "A modem jelenleg %s hálózatra regisztrált, az USSD pedig áramkörkapcsolt csatornán működik. Ezért a kérés 3G-re váltja a modemet, majd visszaállítja - a kapcsolat körülbelül húsz másodpercre megszakad."
 
 msgid "The modem is registered in %s now, and USSD runs over the circuit-switched channel, which LTE does not have. Many modems still answer; if this one stays silent, enable \"Switch the modem to 3G for USSD\" in the settings below."
-msgstr "A modem jelenleg %s hálózatra regisztrált, az USSD pedig áramkörkapcsolt csatornán működik, amely LTE-ben nem áll rendelkezésre. Sok modem ennek ellenére válaszol; ha ez a modem néma marad, engedélyezd alább a \"Modem átváltása 3G-re az USSD-hez\" beállítást."
+msgstr "A modem jelenleg %s hálózatra regisztrált, az USSD pedig áramkörkapcsolt csatornán működik, amely LTE-ben nem áll rendelkezésre. Sok modem ennek ellenére válaszol; ha ez a modem néma marad, engedélyezze alább a \"Modem átváltása 3G-re az USSD-hez\" beállítást."
 
 msgid "Data has not been updated for %d s (shown from the last snapshot)"
 msgstr "Az adatok %d mp óta nem frissültek (az utolsó adatpillanatkép látható)"
@@ -3794,7 +3794,7 @@ msgid "Data has not been updated for %d min (shown from the last snapshot)"
 msgstr "Az adatok %d perce nem frissültek (az utolsó adatpillanatkép látható)"
 
 msgid "This modem is managed by ModemManager, and its control channel belongs to MM. Opening a second eSIM session on the same channel can crash the modem firmware (seen live on T99W175 - the modem reboots). To manage eSIM, enable \"Hide from ModemManager\" in the modem settings (or switch the interface protocol), then come back here."
-msgstr "Ezt a modemet a ModemManager kezeli, és a vezérlőcsatornája az MM tulajdonában van. Ha ugyanazon a csatornán egy második eSIM-munkamenet nyílik, a modem firmware-e összeomolhat (ezt T99W175 modellen tapasztaltuk - a modem újraindul). Az eSIM kezeléséhez engedélyezd a \"Elrejtés a ModemManager elől\" opciót a modem beállításaiban (vagy válts interfészprotokollt), majd térj vissza ide."
+msgstr "Ezt a modemet a ModemManager kezeli, és a vezérlőcsatornája az MM tulajdonában van. Ha ugyanazon a csatornán egy második eSIM-munkamenet nyílik, a modem firmware-e összeomolhat (ezt T99W175 modellen tapasztaltuk - a modem újraindul). Az eSIM kezeléséhez engedélyezze a \"Elrejtés a ModemManager elől\" opciót a modem beállításaiban (vagy váltson interfészprotokollt), majd térjen vissza ide."
 
 msgid "Internet is working (%s ms)"
 msgstr "Az internetkapcsolat működik (%s ms)"
@@ -4007,7 +4007,7 @@ msgid "Chat ID"
 msgstr "Csevegésazonosító"
 
 msgid "Numeric chat or channel ID. Write to the bot first, then take the ID from https://api.telegram.org/bot<token>/getUpdates"
-msgstr "A csevegés vagy csatorna numerikus azonosítója. Először írj a botnak, majd kérd le az azonosítót innen: https://api.telegram.org/bot<token>/getUpdates"
+msgstr "A csevegés vagy csatorna numerikus azonosítója. Először írjon a botnak, majd kérje le az azonosítót innen: https://api.telegram.org/bot<token>/getUpdates"
 
 msgid "Check for new messages every"
 msgstr "Új üzenetek keresése ilyen időközönként"
@@ -4025,7 +4025,7 @@ msgid "Test delivery"
 msgstr "Kézbesítés tesztelése"
 
 msgid "Sends a test message with the SAVED settings - save the form first."
-msgstr "Tesztüzenetet küld az ELMENTETT beállításokkal - előbb mentsd az űrlapot."
+msgstr "Tesztüzenetet küld az ELMENTETT beállításokkal - előbb mentse az űrlapot."
 
 msgid "Send test message"
 msgstr "Tesztüzenet küldése"
@@ -4037,22 +4037,22 @@ msgid "Failed to send: %s"
 msgstr "Nem sikerült elküldeni: %s"
 
 msgid "check the token, chat ID and the router internet connection"
-msgstr "ellenőrizd a tokent, a csevegésazonosítót és az útválasztó internetkapcsolatát"
+msgstr "ellenőrizze a tokent, a csevegésazonosítót és a router internetkapcsolatát"
 
 msgid "The phone number should start with the country prefix in international format, with the '+' (for example +7 for Russia). Without the '+' the network treats the number as national and may refuse to send. Numbers of 3, 4 or 5 digits are treated as 'short' and must not get a country prefix."
 msgstr "A telefonszámnak nemzetközi formátumban, az országkóddal és a '+' jellel kell kezdődnie (például Magyarország esetén +36). A '+' nélkül a hálózat belföldi számként kezeli, és megtagadhatja az elküldést. A 3, 4 vagy 5 számjegyű számok rövid számnak minősülnek, ezért nem szabad eléjük országkódot írni."
 
 msgid "Enter a country prefix, for example +7"
-msgstr "Add meg az országkódot, például: +36"
+msgstr "Adja meg az országkódot, például: +36"
 
 msgid "Numeric chat or channel ID. Write any message to the bot first, then press the button below - it will find the ID for you."
-msgstr "A csevegés vagy csatorna numerikus azonosítója. Először küldj bármilyen üzenetet a botnak, majd nyomd meg az alábbi gombot - megkeresi neked az azonosítót."
+msgstr "A csevegés vagy csatorna numerikus azonosítója. Először küldjön bármilyen üzenetet a botnak, majd nyomja meg az alábbi gombot - megkeresi Önnek az azonosítót."
 
 msgid "Find Chat ID"
 msgstr "Csevegésazonosító keresése"
 
 msgid "Uses the SAVED token: write to the bot first, then save the form and press this."
-msgstr "Az ELMENTETT tokent használja: először írj a botnak, majd mentsd az űrlapot, és nyomd meg ezt a gombot."
+msgstr "Az ELMENTETT tokent használja: először írjon a botnak, majd mentse az űrlapot, és nyomja meg ezt a gombot."
 
 msgid "Find"
 msgstr "Keresés"
@@ -4061,22 +4061,22 @@ msgid "Could not query Telegram: %s"
 msgstr "Nem sikerült lekérdezni a Telegramot: %s"
 
 msgid "check the token and the router internet connection"
-msgstr "ellenőrizd a tokent és az útválasztó internetkapcsolatát"
+msgstr "ellenőrizze a tokent és a router internetkapcsolatát"
 
 msgid "Telegram returned no chats. Write any message to the bot and press the button again."
-msgstr "A Telegram nem adott vissza csevegéseket. Küldj bármilyen üzenetet a botnak, majd nyomd meg újra a gombot."
+msgstr "A Telegram nem adott vissza csevegéseket. Küldjön bármilyen üzenetet a botnak, majd nyomja meg újra a gombot."
 
 msgid "Chat ID found: %s (%s). Save the form."
-msgstr "Csevegésazonosító megtalálva: %s (%s). Mentsd az űrlapot."
+msgstr "Csevegésazonosító megtalálva: %s (%s). Mentse az űrlapot."
 
 msgid "Pick the chat the messages should go to:"
-msgstr "Válaszd ki, melyik csevegésbe kerüljenek az üzenetek:"
+msgstr "Válassza ki, melyik csevegésbe kerüljenek az üzenetek:"
 
 msgid "Chat ID found and saved: %s (%s)"
 msgstr "Csevegésazonosító megtalálva és elmentve: %s (%s)"
 
 msgid "Chat ID found: %s - but saving failed, press Save manually"
-msgstr "Csevegésazonosító megtalálva: %s - a mentés nem sikerült, nyomd meg kézzel a Mentés gombot"
+msgstr "Csevegésazonosító megtalálva: %s - a mentés nem sikerült, nyomja meg kézzel a Mentés gombot"
 
 msgid "Allow sending SMS from the chat"
 msgstr "SMS-küldés engedélyezése a csevegésből"
@@ -4088,16 +4088,16 @@ msgid "Telegram bot"
 msgstr "Telegram-bot"
 
 msgid "One bot for both directions: it forwards every new incoming SMS to the chosen chat and, if allowed below, sends SMS by the /sms command from that chat. Works with the ACTIVE modem: messages from the SIM of the other modem are not forwarded until you switch to it. The very first run only remembers the current messages and sends nothing. Settings live here only - the outgoing page just points at them."
-msgstr "Egyetlen bot mindkét irányhoz: minden új beérkező SMS-t továbbít a kiválasztott csevegésbe, és ha alább engedélyezed, az adott csevegésből a /sms paranccsal SMS-t is küld. Az AKTÍV modemmel működik: a másik modem SIM-kártyájáról érkező üzeneteket nem továbbítja, amíg át nem váltasz arra a modemre. Az első indításkor csak megjegyzi a meglévő üzeneteket, és nem küld semmit. A beállítások kizárólag itt találhatók - a kimenő üzenetek oldala csak hivatkozik rájuk."
+msgstr "Egyetlen bot mindkét irányhoz: minden új beérkező SMS-t továbbít a kiválasztott csevegésbe, és ha alább engedélyezi, az adott csevegésből a /sms paranccsal SMS-t is küld. Az AKTÍV modemmel működik: a másik modem SIM-kártyájáról érkező üzeneteket nem továbbítja, amíg át nem vált arra a modemre. Az első indításkor csak megjegyzi a meglévő üzeneteket, és nem küld semmit. A beállítások kizárólag itt találhatók - a kimenő üzenetek oldala csak hivatkozik rájuk."
 
 msgid "SMS can also be sent from a Telegram chat - set the bot up on the Inbox settings page."
-msgstr "SMS Telegram-csevegésből is küldhető - a botot a Bejövő üzenetek beállítási oldalán konfiguráld."
+msgstr "SMS Telegram-csevegésből is küldhető - a botot a Bejövő üzenetek beállítási oldalán konfigurálja."
 
 msgid "The bot is connected for incoming messages. To send SMS from the chat, tick \"Allow sending SMS from the chat\" on the Inbox settings page."
-msgstr "A bot csatlakoztatva van a beérkező üzenetekhez. Ha SMS-t is szeretnél küldeni a csevegésből, jelöld be az \"SMS-küldés engedélyezése a csevegésből\" opciót a Bejövő üzenetek beállítási oldalán."
+msgstr "A bot csatlakoztatva van a beérkező üzenetekhez. Ha SMS-t is szeretne küldeni a csevegésből, jelölje be az \"SMS-küldés engedélyezése a csevegésből\" opciót a Bejövő üzenetek beállítási oldalán."
 
 msgid "Sending from the chat is on - write to the bot:"
-msgstr "A csevegésből történő küldés be van kapcsolva - írj a botnak:"
+msgstr "A csevegésből történő küldés be van kapcsolva - írjon a botnak:"
 
 msgid "number"
 msgstr "szám"
@@ -4130,7 +4130,7 @@ msgid "Where to store"
 msgstr "Tárolás helye"
 
 msgid "Empty - the router's own memory (%s). A path on a USB drive also gets the chart series, not just monthly totals."
-msgstr "Üresen hagyva - az útválasztó saját memóriája (%s). USB-meghajtón megadott útvonal esetén a grafikonok adatsorai is mentésre kerülnek, nem csak a havi összesítések."
+msgstr "Üresen hagyva - a router saját memóriája (%s). USB-meghajtón megadott útvonal esetén a grafikonok adatsorai is mentésre kerülnek, nem csak a havi összesítések."
 
 msgid "Storing is off - data lives in RAM until the next reboot."
 msgstr "A tárolás ki van kapcsolva - az adatok a következő újraindításig a RAM-ban maradnak."
@@ -4142,7 +4142,7 @@ msgid "Writing to %s"
 msgstr "Írás ide: %s"
 
 msgid "Nowhere to write - check the path."
-msgstr "Nincs hová írni - ellenőrizd az útvonalat."
+msgstr "Nincs hová írni - ellenőrizze az útvonalat."
 
 msgid "Path rejected: %s"
 msgstr "Az útvonal elutasítva: %s"
@@ -4172,13 +4172,13 @@ msgid "Free the modem and read eSIM"
 msgstr "Modem felszabadítása és az eSIM beolvasása"
 
 msgid "The modem connection will be dropped for about a minute while the eSIM chip is read, then restored. Continue?"
-msgstr "Az eSIM-chip beolvasása közben a modem kapcsolata körülbelül egy percre megszakad, majd helyreáll. Folytatod?"
+msgstr "Az eSIM-chip beolvasása közben a modem kapcsolata körülbelül egy percre megszakad, majd helyreáll. Folytatja?"
 
 msgid "Freeing the modem and reading the eSIM chip..."
 msgstr "A modem felszabadítása és az eSIM-chip beolvasása..."
 
 msgid "The physical SIM slot is active, so the eSIM chip cannot be read. Switch to the eSIM slot to manage profiles."
-msgstr "A fizikai SIM-foglalat aktív, ezért az eSIM-chip nem olvasható. A profilok kezeléséhez válts az eSIM-foglalatra."
+msgstr "A fizikai SIM-foglalat aktív, ezért az eSIM-chip nem olvasható. A profilok kezeléséhez váltson az eSIM-foglalatra."
 
 msgid "Switch to the eSIM slot"
 msgstr "Átváltás az eSIM-foglalatra"
@@ -4209,7 +4209,7 @@ msgid ""
 "the modem offline to reach the eSIM chip. The profile download needs "
 "internet at that very moment, so it cannot finish. Connect the router to "
 "another source first (Wi-Fi, cable, or a phone hotspot) and try again."
-msgstr "Jelenleg ez a modem az egyetlen internetforrás, a letöltéshez pedig a modem kapcsolatát meg kell szakítani az eSIM-chip eléréséhez. A profil letöltéséhez éppen ebben a pillanatban is internetkapcsolat szükséges, ezért a művelet nem fejeződhet be. Előbb csatlakoztasd az útválasztót egy másik internetforráshoz (Wi-Fi, kábel vagy telefonos hotspot), majd próbáld újra."
+msgstr "Jelenleg ez a modem az egyetlen internetforrás, a letöltéshez pedig a modem kapcsolatát meg kell szakítani az eSIM-chip eléréséhez. A profil letöltéséhez éppen ebben a pillanatban is internetkapcsolat szükséges, ezért a művelet nem fejeződhet be. Előbb csatlakoztassa a routert egy másik internetforráshoz (Wi-Fi, kábel vagy telefonos hotspot), majd próbálja újra."
 
 msgid ""
 "An empty chip is a special case: some modems cannot work with a profile-less "
@@ -4236,12 +4236,12 @@ msgid ""
 msgstr "Az uplink-metrikák 10-től indulnak (10, 20, 30...), ahogy az mwan3 elvárja. Kikapcsolva 100-tól indulnak (100, 110, 120...), így az 1–99 tartomány szabadon marad az alagutak számára. A következő prioritásmódosításkor lép érvénybe."
 
 msgid "Delete this traffic row? This cannot be undone."
-msgstr "Törlöd ezt a forgalmi sort? A művelet nem vonható vissza."
+msgstr "Törli ezt a forgalmi sort? A művelet nem vonható vissza."
 
 msgid ""
 "The modem keeps reconnecting over USB (%d times in 10 minutes) - usually not "
 "enough power: try another port, a shorter cable or a powered hub."
-msgstr "A modem folyamatosan újracsatlakozik USB-n (%d alkalommal 10 perc alatt) - ennek oka általában a nem megfelelő tápellátás: próbálj másik portot, rövidebb kábelt vagy saját tápos hubot."
+msgstr "A modem folyamatosan újracsatlakozik USB-n (%d alkalommal 10 perc alatt) - ennek oka általában a nem megfelelő tápellátás: próbáljon másik portot, rövidebb kábelt vagy saját tápos hubot."
 
 msgid "Identity"
 msgstr "Azonosítás"
@@ -4256,7 +4256,7 @@ msgid "Radio control"
 msgstr "Rádióvezérlés"
 
 msgid "Phonebook — edit the number before sending"
-msgstr "Telefonkönyv — küldés előtt szerkeszd a számot"
+msgstr "Telefonkönyv — küldés előtt szerkessze a számot"
 
 msgid "Cell and signal"
 msgstr "Cella és jel"
@@ -4472,13 +4472,13 @@ msgid "Current USB composition"
 msgstr "Jelenlegi USB-összeállítás"
 
 msgid "Unread SMS — open Incoming"
-msgstr "Olvasatlan SMS — nyisd meg a Bejövő üzeneteket"
+msgstr "Olvasatlan SMS — nyissa meg a Bejövő üzeneteket"
 
 msgid "Fallback DNS"
 msgstr "Tartalék DNS"
 
 msgid "Some operators/modems bring the modem up without DNS servers: you get an IP but sites do not open. Turn this on and enter the DNS servers below to add them to the modem interface, on top of the operator DNS if it was provided. Off by default. When the carrier restricts traffic to a whitelist, foreign DNS servers (8.8.8.8, 1.1.1.1) are blocked and nothing resolves - use 77.88.8.8 77.88.8.1."
-msgstr "Egyes szolgáltatók/modemek DNS-kiszolgálók nélkül hozzák létre a kapcsolatot: a modem kap IP-címet, de a webhelyek nem nyílnak meg. Kapcsold be ezt az opciót, és add meg alább a DNS-kiszolgálókat; ezek a szolgáltató által megadott DNS-ek mellett kerülnek a modeminterfészhez. Alapértelmezés szerint ki van kapcsolva. Ha a szolgáltató engedélyezési listára korlátozza a forgalmat, a külföldi DNS-kiszolgálók (8.8.8.8, 1.1.1.1) blokkolva vannak, és a névfeloldás nem működik - használd a 77.88.8.8 és 77.88.8.1 címeket."
+msgstr "Egyes szolgáltatók/modemek DNS-kiszolgálók nélkül hozzák létre a kapcsolatot: a modem kap IP-címet, de a webhelyek nem nyílnak meg. Kapcsolja be ezt az opciót, és adja meg alább a DNS-kiszolgálókat; ezek a szolgáltató által megadott DNS-ek mellett kerülnek a modeminterfészhez. Alapértelmezés szerint ki van kapcsolva. Ha a szolgáltató engedélyezési listára korlátozza a forgalmat, a külföldi DNS-kiszolgálók (8.8.8.8, 1.1.1.1) blokkolva vannak, és a névfeloldás nem működik - használja a 77.88.8.8 és 77.88.8.1 címeket."
 
 msgid "DNS servers"
 msgstr "DNS-kiszolgálók"
@@ -4505,13 +4505,13 @@ msgid "No modem found"
 msgstr "Nem található modem"
 
 msgid "Plug the modem into USB — setup is automatic"
-msgstr "Csatlakoztasd a modemet az USB-hez — a beállítás automatikus"
+msgstr "Csatlakoztassa a modemet az USB-hez — a beállítás automatikus"
 
 msgid "The modem is not registered on the network"
 msgstr "A modem nincs regisztrálva a hálózaton"
 
 msgid "Check the SIM card and the antennas"
-msgstr "Ellenőrizd a SIM-kártyát és az antennákat"
+msgstr "Ellenőrizze a SIM-kártyát és az antennákat"
 
 msgid "Signal: excellent"
 msgstr "Jel: kiváló"
@@ -4523,7 +4523,7 @@ msgid "Signal: weak"
 msgstr "Jel: gyenge"
 
 msgid "Try moving the router closer to a window or connecting an external antenna"
-msgstr "Próbáld az útválasztót közelebb vinni egy ablakhoz, vagy csatlakoztass külső antennát"
+msgstr "Próbálja a routert közelebb vinni egy ablakhoz, vagy csatlakoztasson külső antennát"
 
 msgid "Expert mode"
 msgstr "Szakértői mód"
@@ -4640,7 +4640,7 @@ msgid "Collecting data from the modem…"
 msgstr "Adatok gyűjtése a modemről…"
 
 msgid "Weak signal — try moving the router closer to a window or connecting an external antenna"
-msgstr "Gyenge jel — próbáld az útválasztót közelebb vinni egy ablakhoz, vagy csatlakoztass külső antennát"
+msgstr "Gyenge jel — próbálja a routert közelebb vinni egy ablakhoz, vagy csatlakoztasson külső antennát"
 
 msgid "Antenna alignment"
 msgstr "Antenna beállítása"
@@ -4658,7 +4658,7 @@ msgid "The connection is fine"
 msgstr "A kapcsolat rendben van"
 
 msgid "If sites still do not open, check the SIM balance and tariff"
-msgstr "Ha a webhelyek továbbra sem nyílnak meg, ellenőrizd a SIM-egyenleget és a díjcsomagot"
+msgstr "Ha a webhelyek továbbra sem nyílnak meg, ellenőrizze a SIM-egyenleget és a díjcsomagot"
 
 msgid "No connection"
 msgstr "Nincs kapcsolat"
@@ -4679,7 +4679,7 @@ msgid "Power-cycling the modem over USB…"
 msgstr "A modem USB-tápellátásának újraindítása…"
 
 msgid "Automatic fixes did not help — check the SIM card, the antennas and the balance"
-msgstr "Az automatikus javítás nem segített — ellenőrizd a SIM-kártyát, az antennákat és az egyenleget"
+msgstr "Az automatikus javítás nem segített — ellenőrizze a SIM-kártyát, az antennákat és az egyenleget"
 
 msgid "Read eSIM (drops the connection briefly)"
 msgstr "eSIM beolvasása (a kapcsolat rövid időre megszakad)"
@@ -4691,7 +4691,7 @@ msgid "Authentication"
 msgstr "Hitelesítés"
 
 msgid "Needed by some virtual operators (MVNO): APN together with a login and password. Leave NONE if the operator did not give you credentials."
-msgstr "Egyes virtuális szolgáltatók (MVNO-k) igénylik: az APN mellett felhasználónév és jelszó is szükséges. Hagyd NINCS értéken, ha a szolgáltató nem adott meg hitelesítési adatokat."
+msgstr "Egyes virtuális szolgáltatók (MVNO-k) igénylik: az APN mellett felhasználónév és jelszó is szükséges. Hagyja NINCS értéken, ha a szolgáltató nem adott meg hitelesítési adatokat."
 
 msgid "PAP/CHAP username"
 msgstr "PAP/CHAP-felhasználónév"
@@ -4700,13 +4700,13 @@ msgid "PAP/CHAP password"
 msgstr "PAP/CHAP-jelszó"
 
 msgid "This Wi-Fi uplink is not in the wan firewall zone - click to add it and make it usable"
-msgstr "Ez a Wi-Fi-uplink nincs a wan tűzfalzónában - kattints a hozzáadáshoz és a használhatóvá tételhez"
+msgstr "Ez a Wi-Fi-uplink nincs a wan tűzfalzónában - kattintson a hozzáadáshoz és a használhatóvá tételhez"
 
 msgid "not in wan zone — click to fix"
-msgstr "nincs a wan zónában — kattints a javításhoz"
+msgstr "nincs a wan zónában — kattintson a javításhoz"
 
 msgid "If this repeats, install the wget-ssl package (apk add wget-ssl): some operator servers use TLS that curl on this router cannot handle"
-msgstr "Ha ez ismétlődik, telepítsd a wget-ssl csomagot (apk add wget-ssl): egyes szolgáltatói szerverek olyan TLS-t használnak, amelyet ezen az útválasztón a curl nem tud kezelni."
+msgstr "Ha ez ismétlődik, telepítse a wget-ssl csomagot (apk add wget-ssl): egyes szolgáltatói szerverek olyan TLS-t használnak, amelyet ezen a routeren a curl nem tud kezelni."
 
 msgid "Auto (active slot)"
 msgstr "Automatikus (aktív foglalat)"
@@ -4721,10 +4721,10 @@ msgid "eUICC slot"
 msgstr "eUICC-foglalat"
 
 msgid "eUICC slot saved — refresh the profile list"
-msgstr "eUICC-foglalat mentve — frissítsd a profilok listáját"
+msgstr "eUICC-foglalat mentve — frissítse a profilok listáját"
 
 msgid "Which SIM slot holds the eSIM chip. \"Auto\" follows the slot that is currently active in the modem. Set it explicitly if the profile list stays empty while the chip is readable — e.g. a removable eSIM in slot 1."
-msgstr "Melyik SIM-foglalatban található az eSIM-chip. Az \"Automatikus\" a modem aktuálisan aktív foglalatát követi. Állítsd be kézzel, ha a profilok listája üres marad, miközben a chip olvasható — például az 1. foglalatban lévő, kivehető eSIM esetén."
+msgstr "Melyik SIM-foglalatban található az eSIM-chip. Az \"Automatikus\" a modem aktuálisan aktív foglalatát követi. Állítsa be kézzel, ha a profilok listája üres marad, miközben a chip olvasható — például az 1. foglalatban lévő, kivehető eSIM esetén."
 
 msgid "No data"
 msgstr "Nincs adat"
@@ -4748,7 +4748,7 @@ msgid "Best cells (by SINR)"
 msgstr "Legjobb cellák (SINR szerint)"
 
 msgid "Click a row to set the target cell"
-msgstr "Kattints egy sorra a célcella beállításához"
+msgstr "Kattintson egy sorra a célcella beállításához"
 
 msgid "Sector"
 msgstr "Szektor"
@@ -4853,13 +4853,13 @@ msgid "Standby carrier: the network has assembled this band into the aggregation
 msgstr "Készenléti vivő: a hálózat hozzáadta ezt a sávot a vivőaggregációhoz, de jelenleg tétlen - a forgalom növekedésekor aktiválódik"
 
 msgid "Enter the number as is: a 10-digit national number gets the country prefix from the settings automatically; short service numbers (like 000100) are sent unchanged."
-msgstr "Írd be a számot változatlan formában: a 9 számjegyű belföldi szám automatikusan megkapja a beállításokban megadott országkódot; a rövid szolgáltatási számok (például 1414) változatlanul kerülnek elküldésre."
+msgstr "Írja be a számot változatlan formában: a 9 számjegyű belföldi szám automatikusan megkapja a beállításokban megadott országkódot; a rövid szolgáltatási számok (például 1414) változatlanul kerülnek elküldésre."
 
 msgid "e.g. 9291067196 or a short number like 000100"
 msgstr "például 301234567 vagy egy rövid szám, például 1414"
 
 msgid "A link marked here never receives traffic automatically - to use it, make it first by clicking its card. Handy for a backup like Wi-Fi to your phone."
-msgstr "Az itt megjelölt kapcsolat soha nem kap automatikusan forgalmat - használatához előbb kattints a kártyájára. Hasznos tartalék kapcsolatként, például a telefon Wi-Fi-jéhez."
+msgstr "Az itt megjelölt kapcsolat soha nem kap automatikusan forgalmat - használatához előbb kattintson a kártyájára. Hasznos tartalék kapcsolatként, például a telefon Wi-Fi-jéhez."
 
 msgid "Use only manually"
 msgstr "Csak kézi használat"
@@ -4880,7 +4880,7 @@ msgid "Details are in the system log (logread, tag 5gmodem)."
 msgstr "A részletek a rendszer naplójában találhatók (logread, 5gmodem címke)."
 
 msgid "Both reading and receiving: the modem is told to put new incoming messages here as well. A modem that cannot receive into the chosen storage keeps its own, and this setting is corrected to match - the list always shows the box the messages actually land in. SIM cards hold only two or three dozen messages - once full, the operator stops delivering. Until you pick a value here, the app selects the larger storage of the two on its own."
-msgstr "Olvasás és fogadás egyaránt: a modem azt az utasítást kapja, hogy az új beérkező üzeneteket is ide mentse. Ha a modem nem tud a kiválasztott tárhelyre fogadni, a saját tárhelyét használja, és ez a beállítás ennek megfelelően módosul - a lista mindig azt a tárhelyet mutatja, ahová az üzenetek ténylegesen érkeznek. A SIM-kártyák csak két-három tucat üzenetet tudnak tárolni - ha megtelnek, a szolgáltató nem kézbesít több üzenetet. Amíg itt nem választasz értéket, az alkalmazás automatikusan a két tárhely közül a nagyobbat választja."
+msgstr "Olvasás és fogadás egyaránt: a modem azt az utasítást kapja, hogy az új beérkező üzeneteket is ide mentse. Ha a modem nem tud a kiválasztott tárhelyre fogadni, a saját tárhelyét használja, és ez a beállítás ennek megfelelően módosul - a lista mindig azt a tárhelyet mutatja, ahová az üzenetek ténylegesen érkeznek. A SIM-kártyák csak két-három tucat üzenetet tudnak tárolni - ha megtelnek, a szolgáltató nem kézbesít több üzenetet. Amíg itt nem választ értéket, az alkalmazás automatikusan a két tárhely közül a nagyobbat választja."
 
 msgid "Restart on uplink"
 msgstr "Újraindítás uplink esetén"
@@ -4889,16 +4889,16 @@ msgid "Restart the service once the uplink starts carrying traffic."
 msgstr "A szolgáltatás újraindítása, amint az uplink forgalmat kezd továbbítani."
 
 msgid "Keep messages in router memory"
-msgstr "Üzenetek megőrzése az útválasztó memóriájában"
+msgstr "Üzenetek megőrzése a router memóriájában"
 
 msgid "Copy incoming messages to the router and show them from there. Modem storage is tiny - some modems have no memory of their own at all and can only use the SIM card, where a couple of dozen slots fill up and the operator stops delivering. Messages are kept on flash and survive a reboot."
-msgstr "A beérkező üzenetek másolása az útválasztóra, és megjelenítésük onnan. A modemek tárhelye nagyon kicsi - némelyiknek egyáltalán nincs saját memóriája, csak a SIM-kártyát használhatja, amelyen néhány tucat hely gyorsan megtelik, és a szolgáltató leállítja a kézbesítést. Az üzenetek flashmemóriában tárolódnak, és újraindítás után is megmaradnak."
+msgstr "A beérkező üzenetek másolása a routerre, és megjelenítésük onnan. A modemek tárhelye nagyon kicsi - némelyiknek egyáltalán nincs saját memóriája, csak a SIM-kártyát használhatja, amelyen néhány tucat hely gyorsan megtelik, és a szolgáltató leállítja a kézbesítést. Az üzenetek flashmemóriában tárolódnak, és újraindítás után is megmaradnak."
 
 msgid "Free modem slots"
 msgstr "Modem tárhelyének felszabadítása"
 
 msgid "Delete a message from the modem once it is in the router memory. This is what removes the limit. A message is only deleted after it has been stored AND, if enabled, forwarded to Telegram and offered to the SMS commands - so nothing is lost when the network is down."
-msgstr "Üzenet törlése a modemről, miután az útválasztó memóriájába került. Ezzel szűnik meg a korlátozás. Az üzenet csak akkor törlődik, ha már el lett mentve, ÉS - ha engedélyezve van – továbbítva lett a Telegramra, illetve át lett adva az SMS-parancsoknak. Így hálózati hiba esetén sem vész el semmi."
+msgstr "Üzenet törlése a modemről, miután a router memóriájába került. Ezzel szűnik meg a korlátozás. Az üzenet csak akkor törlődik, ha már el lett mentve, ÉS - ha engedélyezve van – továbbítva lett a Telegramra, illetve át lett adva az SMS-parancsoknak. Így hálózati hiba esetén sem vész el semmi."
 
 msgid "Keep at most"
 msgstr "Legfeljebb ennyi megőrzése"
@@ -4913,7 +4913,7 @@ msgid "Run commands from SMS"
 msgstr "Parancsok futtatása SMS-ből"
 
 msgid "Execute a configured command when a message starts with its keyword. Useful when the router is unreachable over the network - SMS still gets through. The message text is never pasted into the command line: whatever follows the keyword is passed as the SMS_ARGS environment variable."
-msgstr "Beállított parancs végrehajtása, ha egy üzenet a hozzá tartozó kulcsszóval kezdődik. Hasznos, ha az útválasztó hálózaton keresztül nem érhető el - az SMS ettől még megérkezik. Az üzenet szövege soha nem kerül közvetlenül a parancssorba: a kulcsszó után következő rész az SMS_ARGS környezeti változóként kerül átadásra."
+msgstr "Beállított parancs végrehajtása, ha egy üzenet a hozzá tartozó kulcsszóval kezdődik. Hasznos, ha a router hálózaton keresztül nem érhető el - az SMS ettől még megérkezik. Az üzenet szövege soha nem kerül közvetlenül a parancssorba: a kulcsszó után következő rész az SMS_ARGS környezeti változóként kerül átadásra."
 
 msgid "Trusted numbers only"
 msgstr "Csak megbízható számok"
@@ -4961,13 +4961,13 @@ msgid "What counts as a modem"
 msgstr "Mi számít modemnek"
 
 msgid "USB devices with ports that the app found. Uncheck the ones that are not modems — a USB-to-serial adapter, for example — and they lose their tab and stop being probed with AT commands."
-msgstr "Az alkalmazás által megtalált portokkal rendelkező USB-eszközök. Vedd ki a jelölést azoknál, amelyek nem modemek — például egy USB–soros adapter esetén –, így eltűnik a lapjuk, és az alkalmazás nem kérdezi le őket AT-parancsokkal."
+msgstr "Az alkalmazás által megtalált portokkal rendelkező USB-eszközök. Vegye ki a jelölést azoknál, amelyek nem modemek — például egy USB–soros adapter esetén –, így eltűnik a lapjuk, és az alkalmazás nem kérdezi le őket AT-parancsokkal."
 
 msgid "not on the bus"
 msgstr "nincs a buszon"
 
 msgid "A shell command, exactly as you would type it over SSH."
-msgstr "Shellparancs, pontosan úgy, ahogyan SSH-n keresztül beírnád."
+msgstr "Shellparancs, pontosan úgy, ahogyan SSH-n keresztül beírná."
 
 msgid "CDC Ethernet interface"
 msgstr "CDC Ethernet-interfész"
@@ -4982,7 +4982,7 @@ msgid "empty - no code"
 msgstr "üres - nincs kód"
 
 msgid "Every USB device the app found with ports of its own. Checked ones are treated as modems; the app decides that by the drivers the kernel bound to the device, so an adapter or a printer stays out. Check a device to force it in, uncheck one to make it lose its tab and stop being probed with AT commands."
-msgstr "Az alkalmazás által megtalált összes olyan USB-eszköz, amely saját portokkal rendelkezik. A bejelölt eszközök modemként vannak kezelve; az alkalmazás ezt az eszközhöz rendelt kernelillesztők alapján dönti el, így egy adapter vagy nyomtató kimarad. Jelölj be egy eszközt a kényszerített felvételhez, vagy vedd ki a jelölést, hogy eltűnjön a lapja, és az alkalmazás ne kérdezze le AT-parancsokkal."
+msgstr "Az alkalmazás által megtalált összes olyan USB-eszköz, amely saját portokkal rendelkezik. A bejelölt eszközök modemként vannak kezelve; az alkalmazás ezt az eszközhöz rendelt kernelillesztők alapján dönti el, így egy adapter vagy nyomtató kimarad. Jelöljön be egy eszközt a kényszerített felvételhez, vagy vegye ki a jelölést, hogy eltűnjön a lapja, és az alkalmazás ne kérdezze le AT-parancsokkal."
 
 msgid "excluded by hand"
 msgstr "kézzel kizárva"
@@ -4991,7 +4991,7 @@ msgid "has answered as a modem before"
 msgstr "korábban már modemként válaszolt"
 
 msgid "The FIRST word of the message, before the command word: \"%s\" runs the command named \"reboot\" below. A random code is set on install, you can change it to a word only you know. Do not use \"secret\": older versions set it on every router. Empty means no code at all, and then the only protection is the list of trusted numbers - a sender number can be forged."
-msgstr "Az üzenet ELSŐ szava, a parancs neve előtt: a \"%s\" futtatja az alább megadott \"reboot\" nevű parancsot. Telepítéskor véletlenszerű kód kerül beállításra; megváltoztathatod egy olyan szóra, amelyet csak te ismersz. Ne használd a \"secret\" szót: a régebbi verziók minden útválasztón ezt állították be. Üresen hagyva nincs kód, ilyenkor az egyetlen védelem a megbízható számok listája - a feladó telefonszáma hamisítható."
+msgstr "Az üzenet ELSŐ szava, a parancs neve előtt: a \"%s\" futtatja az alább megadott \"reboot\" nevű parancsot. Telepítéskor véletlenszerű kód kerül beállításra; megváltoztathatja egy olyan szóra, amelyet csak Ön ismer. Ne használja a \"secret\" szót: a régebbi verziók minden routeren ezt állították be. Üresen hagyva nincs kód, ilyenkor az egyetlen védelem a megbízható számok listája - a feladó telefonszáma hamisítható."
 
 msgid "marked as a modem by hand"
 msgstr "kézzel modemként megjelölve"
@@ -5009,7 +5009,7 @@ msgid "Security code"
 msgstr "Biztonsági kód"
 
 msgid "Send the word from the first column in an SMS - the router runs what is in the second. The word is matched without case, anything after it reaches the command as SMS_ARGS. A command that kills the connection (reboot, modem power cycle) needs a delay: the reply is then sent BEFORE the command runs, which is the only way it can be sent at all."
-msgstr "Küldd el SMS-ben az első oszlopban szereplő szót - az útválasztó végrehajtja a második oszlopban megadott műveletet. A szó kis- és nagybetűktől függetlenül kerül felismerésre, az utána következő rész SMS_ARGS változóként jut el a parancshoz. A kapcsolatot megszakító parancsokhoz (újraindítás, a modem tápellátásának újraindítása) késleltetés szükséges: ilyenkor a válasz a parancs futtatása ELŐTT kerül elküldésre, másképp egyáltalán nem lehetne elküldeni."
+msgstr "Küldje el SMS-ben az első oszlopban szereplő szót - a router végrehajtja a második oszlopban megadott műveletet. A szó kis- és nagybetűktől függetlenül kerül felismerésre, az utána következő rész SMS_ARGS változóként jut el a parancshoz. A kapcsolatot megszakító parancsokhoz (újraindítás, a modem tápellátásának újraindítása) késleltetés szükséges: ilyenkor a válasz a parancs futtatása ELŐTT kerül elküldésre, másképp egyáltalán nem lehetne elküldeni."
 
 msgid "USB-to-serial adapter"
 msgstr "USB–soros adapter"
@@ -5024,7 +5024,7 @@ msgid "Word in the SMS"
 msgstr "SMS-ben szereplő szó"
 
 msgid "Send an SMS that starts with the word of a command below - the router runs it. Useful when the router is unreachable over the network: SMS still gets through. The message text is never pasted into the command line, whatever follows the word is passed as the SMS_ARGS environment variable."
-msgstr "Küldj olyan SMS-t, amely az alábbi parancs valamelyikének nevével kezdődik - az útválasztó végrehajtja azt. Hasznos, ha az útválasztó hálózaton keresztül nem érhető el: az SMS ettől még megérkezik. Az üzenet szövege soha nem kerül közvetlenül a parancssorba; a kulcsszó után következő rész az SMS_ARGS környezeti változóként kerül átadásra."
+msgstr "Küldjön olyan SMS-t, amely az alábbi parancs valamelyikének nevével kezdődik - a router végrehajtja azt. Hasznos, ha a router hálózaton keresztül nem érhető el: az SMS ettől még megérkezik. Az üzenet szövege soha nem kerül közvetlenül a parancssorba; a kulcsszó után következő rész az SMS_ARGS környezeti változóként kerül átadásra."
 
 msgid "Reassociating"
 msgstr "Újracsatlakozás"
@@ -5048,7 +5048,7 @@ msgid "Device blacklist"
 msgstr "Eszközök tiltólistája"
 
 msgid "USB devices the app is not sure about - they are missing from its modem database. Tick one to drop it from the app: no tab, no AT probing, no place in internet priority. Applied immediately."
-msgstr "Azok az USB-eszközök, amelyekről az alkalmazás nem tudja biztosan, hogy modemek-e - hiányoznak a modemadatbázisából. Jelölj be egyet az alkalmazásból való kizárásához: nem lesz saját lapja, nem történik AT-lekérdezés, és nem szerepel az internetkapcsolatok prioritási listáján. Azonnal érvénybe lép."
+msgstr "Azok az USB-eszközök, amelyekről az alkalmazás nem tudja biztosan, hogy modemek-e - hiányoznak a modemadatbázisából. Jelöljön be egyet az alkalmazásból való kizárásához: nem lesz saját lapja, nem történik AT-lekérdezés, és nem szerepel az internetkapcsolatok prioritási listáján. Azonnal érvénybe lép."
 
 msgid "No doubtful devices: everything found on the bus is in the modem database."
 msgstr "Nincsenek bizonytalan eszközök: a buszon talált összes eszköz szerepel a modemadatbázisban."
@@ -5081,7 +5081,7 @@ msgid "Authentication Type"
 msgstr "Hitelesítés típusa"
 
 msgid "Cell EARFCN/PCI unknown yet - try again in a few seconds"
-msgstr "A cella EARFCN/PCI értéke még nem ismert - próbáld újra néhány másodperc múlva"
+msgstr "A cella EARFCN/PCI értéke még nem ismert - próbálja újra néhány másodperc múlva"
 
 msgid "Change bands"
 msgstr "Frekvenciasávok módosítása"
@@ -5186,7 +5186,7 @@ msgid "External address via %s. Interface address: %s"
 msgstr "Külső cím ezen keresztül: %s. Interfészcím: %s"
 
 msgid "Header sent with the request. Some services answer a console client with plain text and a browser with an HTML page; and a header of your own keeps the router from introducing itself as one. Empty - whatever curl/wget sends by default."
-msgstr "A kéréssel együtt elküldött fejléc. Egyes szolgáltatások a konzolos klienseknek egyszerű szöveggel, a böngészőknek HTML-oldallal válaszolnak; saját fejléc használatával az útválasztó nem böngészőként azonosítja magát. Üresen hagyva - a curl/wget alapértelmezett fejlécét használja."
+msgstr "A kéréssel együtt elküldött fejléc. Egyes szolgáltatások a konzolos klienseknek egyszerű szöveggel, a böngészőknek HTML-oldallal válaszolnak; saját fejléc használatával a router nem böngészőként azonosítja magát. Üresen hagyva - a curl/wget alapértelmezett fejlécét használja."
 
 msgid "How often the address is looked up again. A change of uplink refreshes it immediately, without waiting for the interval."
 msgstr "Milyen gyakran kérdezze le újra a címet. Az uplink megváltozásakor azonnal frissül, az időköz kivárása nélkül."
@@ -5204,7 +5204,7 @@ msgid "Only this service is queried - there are no silent fallbacks. One that al
 msgstr "Kizárólag ezt a szolgáltatást kérdezi le - nincs észrevétlen tartalék szolgáltatás. Ha a szolgáltatás az országot is visszaadja (például az ip-api.com), a cím mellett zászló jelenik meg. A külföldi szolgáltatások gyakran nem válaszolnak az orosz mobilhálózaton; a Yandex viszont igen."
 
 msgid "Queried only when the router actually has an IPv6 default route - otherwise the request would just sit there until it times out."
-msgstr "Csak akkor kérdezi le, ha az útválasztónak ténylegesen van IPv6-alapértelmezett útvonala - ellenkező esetben a kérés csak várna az időkorlát lejártáig."
+msgstr "Csak akkor kérdezi le, ha a routerenek ténylegesen van IPv6-alapértelmezett útvonala - ellenkező esetben a kérés csak várna az időkorlát lejártáig."
 
 msgid "Query the services above with the current settings and show what they answer."
 msgstr "A fenti szolgáltatások lekérdezése az aktuális beállításokkal, majd a válaszok megjelenítése."
@@ -5216,7 +5216,7 @@ msgid "Show in the priority bar"
 msgstr "Megjelenítés a prioritási sávban"
 
 msgid "Show the address the internet sees (extIPv4/extIPv6) next to the one the carrier assigned. Behind CGNAT or a tunnel the two differ - and that difference tells you whether the router's own traffic goes through the VPN. Off by default: this is a request to a third-party service."
-msgstr "Az internet által látott cím (extIPv4/extIPv6) megjelenítése a szolgáltató által kiosztott cím mellett. CGNAT vagy alagút mögött a két cím eltér - ez az eltérés megmutatja, hogy az útválasztó saját forgalma VPN-en keresztül halad-e. Alapértelmezés szerint ki van kapcsolva: ez egy harmadik fél szolgáltatásához intézett kérés."
+msgstr "Az internet által látott cím (extIPv4/extIPv6) megjelenítése a szolgáltató által kiosztott cím mellett. CGNAT vagy alagút mögött a két cím eltér - ez az eltérés megmutatja, hogy a router saját forgalma VPN-en keresztül halad-e. Alapértelmezés szerint ki van kapcsolva: ez egy harmadik fél szolgáltatásához intézett kérés."
 
 msgid "User-Agent"
 msgstr "User-Agent"
@@ -5252,10 +5252,10 @@ msgid "Show it next to the address the carrier assigned - in the modem card as \
 msgstr "Megjelenítés a szolgáltató által kiosztott cím mellett – a modem kártyán \"IPv4: 10.x.x.x | 1.2.3.4\" formátumban. CGNAT vagy alagút mögött a két cím eltér, amiből látható, hogy a router saját forgalma a VPN-en keresztül halad-e. Ehhez egy harmadik féltől származó szolgáltatáshoz intéz lekérdezést."
 
 msgid "Used only when the service above returns an address but no country: the flag is then resolved by a second request, for the country alone. Use {ip} as the address placeholder."
-msgstr "Csak akkor használatos, ha a fenti szolgáltatás címet ad vissza, de országot nem: ilyenkor egy második kérés csak az országot kéri le a zászló megjelenítéséhez. A cím helyőrzőjeként használd a(z) {ip} értéket."
+msgstr "Csak akkor használatos, ha a fenti szolgáltatás címet ad vissza, de országot nem: ilyenkor egy második kérés csak az országot kéri le a zászló megjelenítéséhez. A cím helyőrzőjeként használja a(z) {ip} értéket."
 
 msgid "Where the router asks what its address looks like from the outside. The speed-test card uses the same service."
-msgstr "Itt kérdezi le az útválasztó, hogy kívülről milyen cím látható. A sebességteszt-kártya ugyanezt a szolgáltatást használja."
+msgstr "Itt kérdezi le a router, hogy kívülről milyen cím látható. A sebességteszt-kártya ugyanezt a szolgáltatást használja."
 
 msgid "The address is public: the interface has exactly what the internet sees%s"
 msgstr "A cím nyilvános: az interfész pontosan azt a címet használja, amelyet az internet lát%s"
@@ -5273,31 +5273,31 @@ msgid "AT polling under ModemManager"
 msgstr "AT-lekérdezés a ModemManager alatt"
 
 msgid "Read temperature, carrier aggregation and other vendor metrics over the AT port while ModemManager drives the modem. Off by default for firmware known to drop the data session on a parallel AT exchange (Dell DW5821e / Foxconn T77W968); other modems are polled only while the session is up. A DW5821e with two AT ports does not need this switch: after a reboot its second port is kept away from ModemManager and polled automatically. Enable only if the link stays stable with the page open."
-msgstr "Hőmérséklet, vivőaggregáció és egyéb gyártóspecifikus mérőszámok lekérdezése az AT-porton keresztül, miközben a modemet a ModemManager vezérli. Alapértelmezés szerint ki van kapcsolva azoknál a firmware-eknél, amelyek párhuzamos AT-kommunikáció esetén megszakítják az adatkapcsolatot (Dell DW5821e / Foxconn T77W968); más modemeknél csak aktív adatkapcsolat mellett történik lekérdezés. A két AT-porttal rendelkező DW5821e esetén nincs szükség erre a kapcsolóra: újraindítás után a második portot a rendszer távol tartja a ModemManagertől, és automatikusan lekérdezi. Csak akkor engedélyezd, ha az oldal megnyitásakor a kapcsolat stabil marad."
+msgstr "Hőmérséklet, vivőaggregáció és egyéb gyártóspecifikus mérőszámok lekérdezése az AT-porton keresztül, miközben a modemet a ModemManager vezérli. Alapértelmezés szerint ki van kapcsolva azoknál a firmware-eknél, amelyek párhuzamos AT-kommunikáció esetén megszakítják az adatkapcsolatot (Dell DW5821e / Foxconn T77W968); más modemeknél csak aktív adatkapcsolat mellett történik lekérdezés. A két AT-porttal rendelkező DW5821e esetén nincs szükség erre a kapcsolóra: újraindítás után a második portot a rendszer távol tartja a ModemManagertől, és automatikusan lekérdezi. Csak akkor engedélyezze, ha az oldal megnyitásakor a kapcsolat stabil marad."
 
 msgid "Failed to read modem data"
 msgstr "Nem sikerült beolvasni a modem adatait"
 
 msgid "The modem port is busy, try again in a few seconds"
-msgstr "A modemport foglalt, próbáld újra néhány másodperc múlva"
+msgstr "A modemport foglalt, próbálja újra néhány másodperc múlva"
 
 msgid "The modem AT port is busy, try again"
-msgstr "A modem AT-portja foglalt, próbáld újra"
+msgstr "A modem AT-portja foglalt, próbálja újra"
 
 msgid "AT polling under ModemManager is off for this firmware (it drops the data session), so the current band selection is not read. Applying bands and mode still works; to see the current selection, enable \"AT polling under ModemManager\" in the modem settings."
-msgstr "Az AT-lekérdezés a ModemManager alatt ennél a firmware-nél ki van kapcsolva (megszakítja az adatkapcsolatot), ezért a jelenlegi sávválasztás nem olvasható ki. A sávok és a mód alkalmazása ettől még működik; az aktuális kiválasztás megtekintéséhez engedélyezd a modem beállításaiban az \"AT-lekérdezés a ModemManager alatt\" opciót."
+msgstr "Az AT-lekérdezés a ModemManager alatt ennél a firmware-nél ki van kapcsolva (megszakítja az adatkapcsolatot), ezért a jelenlegi sávválasztás nem olvasható ki. A sávok és a mód alkalmazása ettől még működik; az aktuális kiválasztás megtekintéséhez engedélyezze a modem beállításaiban az \"AT-lekérdezés a ModemManager alatt\" opciót."
 
 msgid "Could not delete messages"
 msgstr "Nem sikerült törölni az üzeneteket"
 
 msgid "Press [Enter] to send the code, press [Ctrl+Delete] to clear the field"
-msgstr "A kód elküldéséhez nyomd meg az [Enter] billentyűt, a mező törléséhez a [Ctrl+Delete] billentyűkombinációt"
+msgstr "A kód elküldéséhez nyomja meg az [Enter] billentyűt, a mező törléséhez a [Ctrl+Delete] billentyűkombinációt"
 
 msgid "Press [Enter] to send the command, press [Ctrl+Delete] to clear the field"
-msgstr "A parancs elküldéséhez nyomd meg az [Enter] billentyűt, a mező törléséhez a [Ctrl+Delete] billentyűkombinációt"
+msgstr "A parancs elküldéséhez nyomja meg az [Enter] billentyűt, a mező törléséhez a [Ctrl+Delete] billentyűkombinációt"
 
 msgid "The request was rejected: %s"
-msgstr "A kérést elutasították: %s"
+msgstr "A kérés elutasítva: %s"
 
 msgid "Dangerous AT command"
 msgstr "Veszélyes AT-parancs"
@@ -5408,7 +5408,7 @@ msgid "Applies immediately, no Save needed. Automatic modes check the connectors
 msgstr "Azonnal érvénybe lép, nem kell menteni. Az automatikus módok 3 másodpercenként ellenőrzik a csatlakozókat. Az érzékelő csak azokat az antennákat ismeri fel, amelyek a csatlakozót földelik; egy passzív antenna csatlakoztatva is észrevétlen maradhat."
 
 msgid "The modem is on the USB bus, but its AT port is not answering: it is busy or the modem is stuck. If this lasts, power-cycle the modem in Frequency management."
-msgstr "A modem jelen van az USB-buszon, de az AT-portja nem válaszol: foglalt, vagy a modem lefagyott. Ha ez tartósan fennáll, indítsd újra a modem tápellátását a Frekvenciakezelés oldalon."
+msgstr "A modem jelen van az USB-buszon, de az AT-portja nem válaszol: foglalt, vagy a modem lefagyott. Ha ez tartósan fennáll, indítsa újra a modem tápellátását a Frekvenciakezelés oldalon."
 
 msgid "No background AT polling"
 msgstr "Háttérben végzett AT-lekérdezés kikapcsolása"
@@ -5459,7 +5459,7 @@ msgid "History"
 msgstr "Előzmények"
 
 msgid "Each metric has its own scale. The dashed line is the average; a thin vertical line marks a cell or band change. Point at a chart to read the value."
-msgstr "Minden mérőszámnak saját skálája van. A szaggatott vonal az átlagot jelöli; a vékony függőleges vonal cella- vagy sávváltást jelez. Az érték leolvasásához vidd a mutatót a grafikon fölé."
+msgstr "Minden mérőszámnak saját skálája van. A szaggatott vonal az átlagot jelöli; a vékony függőleges vonal cella- vagy sávváltást jelez. Az érték leolvasásához vigye a mutatót a grafikon fölé."
 
 msgid "avg"
 msgstr "átlag"
@@ -5492,7 +5492,7 @@ msgid "Not applied: %s"
 msgstr "Nem alkalmazva: %s"
 
 msgid "The previous band change is still being applied - wait until the modem reconnects."
-msgstr "Az előző sávváltás még folyamatban van - várd meg, amíg a modem újracsatlakozik."
+msgstr "Az előző sávváltás még folyamatban van - várja meg, amíg a modem újracsatlakozik."
 
 msgid "Turning carrier aggregation on — the modem is rebooting (1-2 min)…"
 msgstr "Vivőaggregáció bekapcsolása — a modem újraindul (1–2 perc)…"
@@ -5528,16 +5528,16 @@ msgid "Endpoint that accepts a POST body, for the upload test. \"Internetometer\
 msgstr "A feltöltési teszthez POST-törzset fogadó végpont. Az \"Internetmérő\" ugyanabból a vizsgálati listából választ csomópontot, mint a letöltési forrás, és itt önállóan is kiválasztható. Csak azok a feltöltések számítanak, amelyeket a szerver teljes egészében fogadott: ha egy végpont idő előtt megszakítja az átvitelt, egyáltalán nem jelenik meg feltöltési érték."
 
 msgid "The previous deletion is still running, try again in a minute"
-msgstr "Az előző törlés még folyamatban van, próbáld újra egy perc múlva"
+msgstr "Az előző törlés még folyamatban van, próbálja újra egy perc múlva"
 
 msgid "Upload was not measured: the endpoint did not answer. Pick another upload endpoint in the settings."
-msgstr "A feltöltést nem sikerült megmérni: a végpont nem válaszolt. Válassz másik feltöltési végpontot a beállításokban."
+msgstr "A feltöltést nem sikerült megmérni: a végpont nem válaszolt. Válasszon másik feltöltési végpontot a beállításokban."
 
 msgid "Upload was not measured: the endpoint refused the data (HTTP %s). Pick another upload endpoint in the settings."
-msgstr "A feltöltést nem sikerült megmérni: a végpont elutasította az adatokat (HTTP %s). Válassz másik feltöltési végpontot a beállításokban."
+msgstr "A feltöltést nem sikerült megmérni: a végpont elutasította az adatokat (HTTP %s). Válasszon másik feltöltési végpontot a beállításokban."
 
 msgid "could not remove the message from the router memory"
-msgstr "nem sikerült eltávolítani az üzenetet az útválasztó memóriájából"
+msgstr "nem sikerült eltávolítani az üzenetet a router memóriájából"
 
 msgid "the deletion stopped unexpectedly"
 msgstr "a törlés váratlanul leállt"
@@ -5549,7 +5549,7 @@ msgid "the modem has no AT port"
 msgstr "a modemnek nincs AT-portja"
 
 msgid "the modem port is busy with another operation, try again in a minute"
-msgstr "a modemportot egy másik művelet használja, próbáld újra egy perc múlva"
+msgstr "a modemportot egy másik művelet használja, próbálja újra egy perc múlva"
 
 msgid "the modem refused to delete the message"
 msgstr "a modem megtagadta az üzenet törlését"
@@ -5561,19 +5561,19 @@ msgid "ModemManager is still picking up the modem: bands and network mode unlock
 msgstr "A ModemManager még felismeri a modemet: a frekvenciasávok és a hálózati mód egy-két percen belül automatikusan feloldódik, a kapcsolatot ez nem érinti."
 
 msgid "The browser keeps outdated files of this page. Clear the browser cache (Ctrl+Shift+R) and reload the page."
-msgstr "A böngésző az oldal elavult fájljait tárolja. Töröld a böngésző gyorsítótárát (Ctrl+Shift+R), majd töltsd újra az oldalt."
+msgstr "A böngésző az oldal elavult fájljait tárolja. Törölje a böngésző gyorsítótárát (Ctrl+Shift+R), majd töltse újra az oldalt."
 
 msgid "Telegram is not reachable from the router: the direct path is blocked by the carrier and no working proxy tunnel was found. Choose your VPN tunnel in \"Interface for Telegram\" or start SSClash, save and try again."
-msgstr "A Telegram nem érhető el az útválasztóról: a szolgáltató blokkolja a közvetlen útvonalat, és nem található működő proxy-alagút. Válaszd ki a VPN-alagutat a \"Telegram interfésze\" beállításban, vagy indítsd el az SSClasht, mentsd a beállításokat, majd próbáld újra."
+msgstr "A Telegram nem érhető el a routerről: a szolgáltató blokkolja a közvetlen útvonalat, és nem található működő proxy-alagút. Válassza ki a VPN-alagutat a \"Telegram interfésze\" beállításban, vagy indítsa el az SSClasht, mentse a beállításokat, majd próbálja újra."
 
 msgid "Interface for Telegram"
 msgstr "Telegram interfésze"
 
 msgid "Network interface the router uses to reach Telegram, e.g. a VPN tunnel (WireGuard, AmneziaWG) when the carrier blocks Telegram. Auto: the direct path, then the SSClash proxy."
-msgstr "Az a hálózati interfész, amelyet az útválasztó a Telegram eléréséhez használ, például VPN-alagút (WireGuard, AmneziaWG), ha a szolgáltató blokkolja a Telegramot. Automatikus: először a közvetlen útvonal, majd az SSClash-proxy."
+msgstr "Az a hálózati interfész, amelyet a router a Telegram eléréséhez használ, például VPN-alagút (WireGuard, AmneziaWG), ha a szolgáltató blokkolja a Telegramot. Automatikus: először a közvetlen útvonal, majd az SSClash-proxy."
 
 msgid "SIM not detected: reinsert the card"
-msgstr "A SIM nem észlelhető: helyezd be újra a kártyát"
+msgstr "A SIM nem észlelhető: helyezze be újra a kártyát"
 
 msgid "Operator limit"
 msgstr "Szolgáltatói korlátozás"
@@ -5585,25 +5585,25 @@ msgid "What alignment is for."
 msgstr "Mire szolgál az antenna beállítása."
 
 msgid "An outdoor or directional antenna works best when it points precisely at a base station. This page shows the signal live, every few seconds, so you can turn the antenna and see at once whether it got better or worse."
-msgstr "A kültéri vagy irányított antenna akkor működik a legjobban, ha pontosan a bázisállomás felé néz. Ez az oldal néhány másodpercenként élőben mutatja a jelet, így az antenna elfordításakor azonnal láthatod, hogy javult vagy romlott-e a vétel."
+msgstr "A kültéri vagy irányított antenna akkor működik a legjobban, ha pontosan a bázisállomás felé néz. Ez az oldal néhány másodpercenként élőben mutatja a jelet, így az antenna elfordításakor azonnal láthatja, hogy javult vagy romlott-e a vétel."
 
 msgid "How to use it:"
 msgstr "Használat:"
 
 msgid "Turn the antenna slowly, a few degrees at a time, and wait for a couple of readings after each step."
-msgstr "Lassan, egyszerre csak néhány fokkal fordítsd el az antennát, és minden lépés után várj meg néhány mérést."
+msgstr "Lassan, egyszerre csak néhány fokkal fordítsa el az antennát, és minden lépés után várjon meg néhány mérést."
 
 msgid "Watch SINR first: it decides the speed. RSRP and RSRQ help confirm the direction."
-msgstr "Először a SINR-t figyeld: ez határozza meg a sebességet. Az RSRP és az RSRQ segít megerősíteni az irányt."
+msgstr "Először a SINR-t figyelje: ez határozza meg a sebességet. Az RSRP és az RSRQ segít megerősíteni az irányt."
 
 msgid "Turn on the sound to follow the signal without looking at the screen: the faster the clicks, the better."
-msgstr "Kapcsold be a hangot, így a képernyő nézése nélkül is követheted a jelet: minél gyorsabb a kattogás, annál jobb."
+msgstr "Kapcsolja be a hangot, így a képernyő nézése nélkül is követheti a jelet: minél gyorsabb a kattogás, annál jobb."
 
 msgid "The table of best cells remembers where the signal was strongest; click a row to make that cell the target."
-msgstr "A legjobb cellákat tartalmazó táblázat megjegyzi, hol volt a legerősebb a jel; kattints egy sorra, hogy az adott cellát állítsd be célként."
+msgstr "A legjobb cellákat tartalmazó táblázat megjegyzi, hol volt a legerősebb a jel; kattintson egy sorra, hogy az adott cellát állítsa be célként."
 
 msgid "When the numbers stop improving, fix the antenna in the best position."
-msgstr "Amikor az értékek már nem javulnak, rögzítsd az antennát a legjobb pozícióban."
+msgstr "Amikor az értékek már nem javulnak, rögzítse az antennát a legjobb pozícióban."
 
 msgid "%d more bands supported by the modem, %d of them enabled"
 msgstr "A modem további %d sávot támogat, ezek közül %d engedélyezve van"
@@ -5627,7 +5627,7 @@ msgid "Signal-to-noise ratio. On LTE and 5G %d dB or better is excellent, below 
 msgstr "Jel-zaj viszony. LTE és 5G esetén a %d dB vagy jobb érték kiváló, a %d dB alatti gyenge."
 
 msgid "The modem is on the USB bus, but its AT port is not answering: it is busy or the modem is stuck. If this lasts, restart the modem with the Restart modem buttons below."
-msgstr "A modem jelen van az USB-buszon, de az AT-portja nem válaszol: foglalt, vagy a modem lefagyott. Ha ez tartósan fennáll, indítsd újra a modemet az alábbi Modem újraindítása gombokkal."
+msgstr "A modem jelen van az USB-buszon, de az AT-portja nem válaszol: foglalt, vagy a modem lefagyott. Ha ez tartósan fennáll, indítsa újra a modemet az alábbi Modem újraindítása gombokkal."
 
 msgid "Total power received in the channel, including noise and interference. On LTE %d dBm or better is excellent, below %d dBm is poor."
 msgstr "A csatornán vett teljes teljesítmény, a zajt és az interferenciát is beleértve. LTE esetén a %d dBm vagy jobb érték kiváló, a %d dBm alatti gyenge."
@@ -5654,13 +5654,13 @@ msgid "Hide"
 msgstr "Elrejtés"
 
 msgid "Drag to move, or use the arrow keys"
-msgstr "Húzd az áthelyezéshez, vagy használd a nyílbillentyűket"
+msgstr "Húzza az áthelyezéshez, vagy használja a nyílbillentyűket"
 
 msgid "Could not save the block order"
 msgstr "Nem sikerült menteni a blokkok sorrendjét"
 
 msgid "Hi! I really like your app. How can I thank you?"
-msgstr "Szia! Nagyon tetszik az alkalmazásod. Hogyan köszönhetem meg?"
+msgstr "Szia! Nagyon tetszik az alkalmazás. Hogyan köszönhetném meg?"
 
 msgid "Signal"
 msgstr "Jel"
@@ -5687,7 +5687,7 @@ msgid "Internet priorities only"
 msgstr "Csak internetprioritások"
 
 msgid "For a router without a modem: keeps uplink priorities, the internet watchdog, statistics, buttons and the Telegram bot, and turns off everything that serves a modem - polling, SMS, ModemManager control, USB port binding. Modem tabs and settings are hidden."
-msgstr "Modem nélküli útválasztókhoz: megtartja az uplinkek prioritását, az internetfigyelőt, a statisztikákat, a gombokat és a Telegram-botot, és kikapcsol mindent, ami a modemet szolgálja - lekérdezés, SMS, ModemManager-vezérlés, USB-port hozzárendelése. A modemlapok és -beállítások rejtve maradnak."
+msgstr "Modem nélküli routerekhez: megtartja az uplinkek prioritását, az internetfigyelőt, a statisztikákat, a gombokat és a Telegram-botot, és kikapcsol mindent, ami a modemet szolgálja - lekérdezés, SMS, ModemManager-vezérlés, USB-port hozzárendelése. A modemlapok és -beállítások rejtve maradnak."
 
 msgid "Modem web password"
 msgstr "Modem webes jelszava"
@@ -5723,13 +5723,13 @@ msgid "Thermal throttling"
 msgstr "Hőmérsékleti teljesítménykorlátozás"
 
 msgid "This SIM has no VoLTE. With LTE only, calls and SMS on it stop working until another mode is selected."
-msgstr "Ezen a SIM-kártyán nincs VoLTE. Csak LTE-mód esetén a hívások és az SMS-ek nem működnek, amíg másik módot nem választasz."
+msgstr "Ezen a SIM-kártyán nincs VoLTE. Csak LTE-mód esetén a hívások és az SMS-ek nem működnek, amíg másik módot nem választ."
 
 msgid "The password of the modem's own web interface (user admin). With it the router reads signal, battery, SMS and can reboot the modem. Empty means admin, the factory password of most such modems."
-msgstr "A modem saját webes felületének jelszava (admin felhasználó). Ezzel az útválasztó le tudja kérdezni a jelszintet, az akkumulátor állapotát és az SMS-eket, valamint újra tudja indítani a modemet. Üresen hagyva az \"admin\" értéket használja, amely a legtöbb ilyen modem gyári jelszava."
+msgstr "A modem saját webes felületének jelszava (admin felhasználó). Ezzel a router le tudja kérdezni a jelszintet, az akkumulátor állapotát és az SMS-eket, valamint újra tudja indítani a modemet. Üresen hagyva az \"admin\" értéket használja, amely a legtöbb ilyen modem gyári jelszava."
 
 msgid "The modem asks for its web password - enter it on the Modem page"
-msgstr "A modem a webes jelszavát kéri - add meg a Modem oldalon"
+msgstr "A modem a webes jelszavát kéri - adja meg a Modem oldalon"
 
 msgid "Password needed"
 msgstr "Jelszó szükséges"
@@ -5747,19 +5747,19 @@ msgid "Time of the latest modem data; the bar runs until the next update"
 msgstr "A modemadatok legutóbbi frissítésének ideje; a sáv a következő frissítésig fut"
 
 msgid "Add router name"
-msgstr "Útválasztónév hozzáadása"
+msgstr "Routernév hozzáadása"
 
 msgid "Message header: SMS sender, then the SIM operator and number, router name and modem, e.g. \"SMS 900 → MTS +79001234567 · OpenWrt (Quectel EC25)\". Helps when several routers send to one chat."
-msgstr "Üzenetfejléc: az SMS feladója, majd a SIM szolgáltatója és száma, az útválasztó neve és a modem, például: \"SMS 1414 → Telekom +36301234567 · OpenWrt (Quectel EC25)\". Hasznos, ha több útválasztó küld üzeneteket ugyanabba a csevegésbe."
+msgstr "Üzenetfejléc: az SMS feladója, majd a SIM szolgáltatója és száma, a router neve és a modem, például: \"SMS 1414 → Telekom +36301234567 · OpenWrt (Quectel EC25)\". Hasznos, ha több router küld üzeneteket ugyanabba a csevegésbe."
 
 msgid "Subject: SMS sender, then the SIM operator and number, router name and modem, e.g. \"SMS 900 → MTS +79001234567 · OpenWrt (Quectel EC25)\"."
-msgstr "Tárgy: az SMS feladója, majd a SIM szolgáltatója és száma, az útválasztó neve és a modem, például: \"SMS 1414 → Telekom +36301234567 · OpenWrt (Quectel EC25)\"."
+msgstr "Tárgy: az SMS feladója, majd a SIM szolgáltatója és száma, a router neve és a modem, például: \"SMS 1414 → Telekom +36301234567 · OpenWrt (Quectel EC25)\"."
 
 msgid "ntfy notifications"
 msgstr "ntfy-értesítések"
 
 msgid "Forwards every new incoming SMS to an ntfy topic (ntfy.sh or your own server). Subscribe to the topic in the ntfy app on the phone."
-msgstr "Minden új beérkező SMS-t továbbít egy ntfy-témakörbe (ntfy.sh vagy saját szerver). Iratkozz fel a témakörre a telefon ntfy alkalmazásában."
+msgstr "Minden új beérkező SMS-t továbbít egy ntfy-témakörbe (ntfy.sh vagy saját szerver). Iratkozzon fel a témakörre a telefon ntfy alkalmazásában."
 
 msgid "ntfy server"
 msgstr "ntfy-szerver"
@@ -5768,7 +5768,7 @@ msgid "Topic"
 msgstr "Témakör"
 
 msgid "Anyone who knows the topic name on ntfy.sh can read it - pick a long, hard to guess name."
-msgstr "Az ntfy.sh oldalon bárki elolvashatja az üzeneteket, aki ismeri a témakör nevét - válassz hosszú, nehezen kitalálható nevet."
+msgstr "Az ntfy.sh oldalon bárki elolvashatja az üzeneteket, aki ismeri a témakör nevét - válasszon hosszú, nehezen kitalálható nevet."
 
 msgid "Only Latin letters, digits, \"-\" and \"_\""
 msgstr "Csak latin betűk, számjegyek, \"-\" és \"_\" használhatók"
@@ -5783,7 +5783,7 @@ msgid "Webhook"
 msgstr "Webhook"
 
 msgid "Sends every new incoming SMS as a JSON POST request: title, sender, time, text, router, modem, operator, phone, path. Suits Home Assistant, n8n, Gotify proxies and your own scripts."
-msgstr "Minden új beérkező SMS-t JSON POST-kérésként küld el a következő adatokkal: cím, feladó, idő, szöveg, útválasztó, modem, szolgáltató, telefonszám, útvonal. Használható Home Assistanttal, n8n-nel, Gotify-proxykkal és saját szkriptekkel."
+msgstr "Minden új beérkező SMS-t JSON POST-kérésként küld el a következő adatokkal: cím, feladó, idő, szöveg, router, modem, szolgáltató, telefonszám, útvonal. Használható Home Assistanttal, n8n-nel, Gotify-proxykkal és saját szkriptekkel."
 
 msgid "URL"
 msgstr "URL"
@@ -5801,7 +5801,7 @@ msgid "Expecting Name: value"
 msgstr "Name: value formátumot vár"
 
 msgid "check the address and the router internet connection"
-msgstr "ellenőrizd a címet és az útválasztó internetkapcsolatát"
+msgstr "ellenőrizze a címet és a router internetkapcsolatát"
 
 msgid "Colored modem card"
 msgstr "Színezett modemkártya"
@@ -5825,22 +5825,22 @@ msgid "Signal, operator and SMS are not available from a phone."
 msgstr "Telefon esetén a jelszint, a szolgáltató adatai és az SMS-kezelés nem érhető el."
 
 msgid "%s is connected but does not share internet. Turn on USB tethering on the phone."
-msgstr "A(z) %s csatlakoztatva van, de nem osztja meg az internetet. Kapcsold be az USB-s internetmegosztást a telefonon."
+msgstr "A(z) %s csatlakoztatva van, de nem osztja meg az internetet. Kapcsolja be az USB-s internetmegosztást a telefonon."
 
 msgid "A router shares internet over USB."
-msgstr "Egy útválasztó USB-n keresztül osztja meg az internetet."
+msgstr "Egy router USB-n keresztül osztja meg az internetet."
 
 msgid "This router got the address %s from it."
-msgstr "Ez az útválasztó a(z) %s címet kapta tőle."
+msgstr "Ez a router a(z) %s címet kapta tőle."
 
 msgid "Open its admin page (%s)"
 msgstr "Adminisztrációs oldalának megnyitása (%s)"
 
 msgid "Signal, operator and SMS are managed on that router."
-msgstr "A jelszint, a szolgáltató adatai és az SMS-ek kezelése azon az útválasztón történik."
+msgstr "A jelszint, a szolgáltató adatai és az SMS-ek kezelése azon a routeren történik."
 
 msgid "A router is connected over USB but has not given an address yet."
-msgstr "Egy útválasztó USB-n keresztül csatlakozik, de még nem adott címet."
+msgstr "Egy router USB-n keresztül csatlakozik, de még nem adott címet."
 
 msgid "iPhone shares internet over USB."
 msgstr "Az iPhone USB-n keresztül osztja meg az internetet."
@@ -5852,16 +5852,16 @@ msgid "Signal, operator and SMS are not available from an iPhone."
 msgstr "iPhone esetén a jelszint, a szolgáltató adatai és az SMS-kezelés nem érhető el."
 
 msgid "iPhone is connected but does not share internet. Turn on Personal Hotspot on the iPhone."
-msgstr "Az iPhone csatlakoztatva van, de nem osztja meg az internetet. Kapcsold be a Személyes hotspotot az iPhone-on."
+msgstr "Az iPhone csatlakoztatva van, de nem osztja meg az internetet. Kapcsolja be a Személyes hotspotot az iPhone-on."
 
 msgid "iPhone is connected. To use it as a USB modem, install the usbmuxd and kmod-usb-net-ipheth packages."
-msgstr "Az iPhone csatlakoztatva van. USB-modemként való használatához telepítsd a usbmuxd és a kmod-usb-net-ipheth csomagokat."
+msgstr "Az iPhone csatlakoztatva van. USB-modemként való használatához telepítse a usbmuxd és a kmod-usb-net-ipheth csomagokat."
 
 msgid "iPhone is connected. Unlock it, tap Trust on the iPhone and turn on Personal Hotspot."
-msgstr "Az iPhone csatlakoztatva van. Oldd fel, koppints a Megbízom elemre az iPhone-on, majd kapcsold be a Személyes hotspotot."
+msgstr "Az iPhone csatlakoztatva van. Oldja fel, koppintson a Megbízom elemre az iPhone-on, majd kapcsolja be a Személyes hotspotot."
 
 msgid "This modem does not let the router change bands or network mode."
-msgstr "Ez a modem nem teszi lehetővé, hogy az útválasztó módosítsa a frekvenciasávokat vagy a hálózati módot."
+msgstr "Ez a modem nem teszi lehetővé, hogy a router módosítsa a frekvenciasávokat vagy a hálózati módot."
 
 msgid "This modem does not let the router change bands. Only the network mode can be switched."
 msgstr "Ez a modem nem teszi lehetővé a frekvenciasávok módosítását. Csak a hálózati mód váltható."
@@ -5870,7 +5870,7 @@ msgid "Telemetry"
 msgstr "Telemetria"
 
 msgid "A small JSON file with the modem signal, operator, band and traffic for a smart home, an external display or another router. It never contains IMEI, IMSI, ICCID or cell IDs, and the phone number only if you turn it on below."
-msgstr "Kis méretű JSON-fájl a modem jelszintjével, szolgáltatójával, frekvenciasávjával és adatforgalmával okosotthonhoz, külső kijelzőhöz vagy másik útválasztóhoz. Soha nem tartalmaz IMEI-, IMSI-, ICCID- vagy cellaazonosítókat; telefonszámot is csak akkor, ha ezt alább engedélyezed."
+msgstr "Kis méretű JSON-fájl a modem jelszintjével, szolgáltatójával, frekvenciasávjával és adatforgalmával okosotthonhoz, külső kijelzőhöz vagy másik routerhez. Soha nem tartalmaz IMEI-, IMSI-, ICCID- vagy cellaazonosítókat; telefonszámot is csak akkor, ha ezt alább engedélyezi."
 
 msgid "Export telemetry"
 msgstr "Telemetria exportálása"
@@ -5882,19 +5882,19 @@ msgid "Publish over HTTP"
 msgstr "Közzététel HTTP-n keresztül"
 
 msgid "Serve the file at %s. Anyone on the LAN can read it without a password. Another router with this app that gets internet from this one over USB will then show its signal and operator."
-msgstr "A fájl közzététele itt: %s. A helyi hálózat bármely eszköze jelszó nélkül elolvashatja. Egy másik, ezt az alkalmazást futtató útválasztó, amely USB-n keresztül ettől kap internetet, így meg tudja jeleníteni annak jelszintjét és szolgáltatóját."
+msgstr "A fájl közzététele itt: %s. A helyi hálózat bármely eszköze jelszó nélkül elolvashatja. Egy másik, ezt az alkalmazást futtató router, amely USB-n keresztül ettől kap internetet, így meg tudja jeleníteni annak jelszintjét és szolgáltatóját."
 
 msgid "Include addresses"
 msgstr "Címek hozzáadása"
 
 msgid "Add the carrier address and the external address to the published file and to MQTT. Off by default: a stream of addresses with timestamps is a log of when the address changed and when the router was on."
-msgstr "A szolgáltató által kiosztott és a külső cím hozzáadása a közzétett fájlhoz és az MQTT-hez. Alapértelmezés szerint ki van kapcsolva: az időbélyeggel ellátott címek sorozata rögzíti, mikor változott a cím, és mikor volt bekapcsolva az útválasztó."
+msgstr "A szolgáltató által kiosztott és a külső cím hozzáadása a közzétett fájlhoz és az MQTT-hez. Alapértelmezés szerint ki van kapcsolva: az időbélyeggel ellátott címek sorozata rögzíti, mikor változott a cím, és mikor volt bekapcsolva a router."
 
 msgid "MQTT broker"
 msgstr "MQTT-közvetítő"
 
 msgid "Address of the broker. Leave empty to keep MQTT off. Needs the mosquitto-client package."
-msgstr "A közvetítő címe. Hagyd üresen az MQTT kikapcsolásához. A mosquitto-client csomag szükséges hozzá."
+msgstr "A közvetítő címe. Hagyja üresen az MQTT kikapcsolásához. A mosquitto-client csomag szükséges hozzá."
 
 msgid "MQTT port"
 msgstr "MQTT-port"
@@ -5909,7 +5909,7 @@ msgid "Device name"
 msgstr "Eszköznév"
 
 msgid "Used in the MQTT topic and in Home Assistant. Empty - the router hostname."
-msgstr "Az MQTT-témakörben és a Home Assistantban használatos. Üresen hagyva - az útválasztó állomásneve lesz."
+msgstr "Az MQTT-témakörben és a Home Assistantban használatos. Üresen hagyva - a router állomásneve lesz."
 
 msgid "MQTT topic"
 msgstr "MQTT-témakör"
@@ -5921,7 +5921,7 @@ msgid "Home Assistant"
 msgstr "Home Assistant"
 
 msgid "Announce the sensors to Home Assistant over MQTT discovery. Save the broker settings first."
-msgstr "Érzékelők bejelentése a Home Assistantnak MQTT discovery segítségével. Előbb mentsd a közvetítő beállításait."
+msgstr "Érzékelők bejelentése a Home Assistantnak MQTT discovery segítségével. Előbb mentse a közvetítő beállításait."
 
 msgid "Announce sensors"
 msgstr "Érzékelők bejelentése"
@@ -5930,10 +5930,10 @@ msgid "Sending…"
 msgstr "Küldés…"
 
 msgid "mosquitto_pub is not installed: install the mosquitto-client-nossl package."
-msgstr "A mosquitto_pub nincs telepítve: telepítsd a mosquitto-client-nossl csomagot."
+msgstr "A mosquitto_pub nincs telepítve: telepítse a mosquitto-client-nossl csomagot."
 
 msgid "The broker is not saved yet: press Save first."
-msgstr "A közvetítő beállításai még nincsenek mentve: előbb nyomd meg a Mentés gombot."
+msgstr "A közvetítő beállításai még nincsenek mentve: előbb nyomja meg a Mentés gombot."
 
 msgid "The broker did not accept the announcement."
 msgstr "A közvetítő nem fogadta el a bejelentést."
@@ -5945,7 +5945,7 @@ msgid "Include the phone number"
 msgstr "Telefonszám hozzáadása"
 
 msgid "Add the SIM phone number to the published file and to MQTT, so that a router getting internet from this one over USB shows it too. Off by default: anyone on the LAN and everyone with access to the broker will see the number."
-msgstr "A SIM telefonszámának hozzáadása a közzétett fájlhoz és az MQTT-hez, hogy az ettől USB-n keresztül internetet kapó útválasztó is megjeleníthesse. Alapértelmezés szerint ki van kapcsolva: a helyi hálózat minden eszköze és a közvetítőhöz hozzáférők is látni fogják a számot."
+msgstr "A SIM telefonszámának hozzáadása a közzétett fájlhoz és az MQTT-hez, hogy az ettől USB-n keresztül internetet kapó router is megjeleníthesse. Alapértelmezés szerint ki van kapcsolva: a helyi hálózat minden eszköze és a közvetítőhöz hozzáférők is látni fogják a számot."
 
 msgid "Signal quality (RSRP, RSRQ, RSSI)"
 msgstr "Jelminőség (RSRP, RSRQ, RSSI)"
@@ -5963,16 +5963,16 @@ msgid "Copy the code"
 msgstr "Kód másolása"
 
 msgid "The browser did not allow copying. Select the code and copy it:"
-msgstr "A böngésző nem engedélyezte a másolást. Jelöld ki a kódot, és másold ki:"
+msgstr "A böngésző nem engedélyezte a másolást. Jelölje ki a kódot, és másolja ki:"
 
 msgid "Click to copy the code"
-msgstr "Kattints a kód másolásához"
+msgstr "Kattintson a kód másolásához"
 
 msgid "Network selection"
 msgstr "Hálózat kiválasztása"
 
 msgid "Pick the operator network by hand instead of letting the modem choose. The search takes 1-3 minutes."
-msgstr "A modem automatikus választása helyett kézzel válaszd ki a szolgáltató hálózatát. A keresés 1–3 percig tart."
+msgstr "A modem automatikus választása helyett kézzel válassza ki a szolgáltató hálózatát. A keresés 1–3 percig tart."
 
 msgid "Automatic"
 msgstr "Automatikus"
@@ -5993,7 +5993,7 @@ msgid "Choose a network"
 msgstr "Hálózat kiválasztása"
 
 msgid "No networks yet - press \"Find networks\""
-msgstr "Még nincsenek hálózatok - nyomd meg a \"Hálózatok keresése\" gombot"
+msgstr "Még nincsenek hálózatok - nyomja meg a \"Hálózatok keresése\" gombot"
 
 msgid "Saved. The modem is switching networks, this can take up to a minute."
 msgstr "Mentve. A modem hálózatot vált, ez akár egy percig is eltarthat."
@@ -6008,7 +6008,7 @@ msgid "The modem found no networks"
 msgstr "A modem nem talált hálózatot"
 
 msgid "The modem port is busy, try again in a minute"
-msgstr "A modemport foglalt, próbáld újra egy perc múlva"
+msgstr "A modemport foglalt, próbálja újra egy perc múlva"
 
 msgid "The search failed"
 msgstr "A keresés nem sikerült"
@@ -6041,13 +6041,13 @@ msgid "Board"
 msgstr "Alaplap"
 
 msgid "Install the %s package to switch bands and see RSRQ, SINR and the cell on this modem."
-msgstr "Telepítsd a(z) %s csomagot a frekvenciasávok váltásához, valamint az RSRQ, SINR és a cella megjelenítéséhez ezen a modemen."
+msgstr "Telepítse a(z) %s csomagot a frekvenciasávok váltásához, valamint az RSRQ, SINR és a cella megjelenítéséhez ezen a modemen."
 
 msgid "Telegram API server"
 msgstr "Telegram API-szerver"
 
 msgid "Leave empty for api.telegram.org. Your own server must forward the Bot API as is, e.g. an SNI proxy or a self-hosted Bot API server."
-msgstr "Hagyd üresen az api.telegram.org használatához. A saját szerverednek változtatás nélkül továbbítania kell a Bot API-t, például SNI-proxyként vagy saját üzemeltetésű Bot API-szerverként."
+msgstr "Hagyja üresen az api.telegram.org használatához. A saját szerverének változtatás nélkül továbbítania kell a Bot API-t, például SNI-proxyként vagy saját üzemeltetésű Bot API-szerverként."
 
 msgid "Expecting an address starting with http:// or https://"
 msgstr "http:// vagy https:// kezdetű címet vár"
@@ -6080,7 +6080,7 @@ msgid "Delete from the modem after forwarding"
 msgstr "Törlés a modemről továbbítás után"
 
 msgid "A message is deleted from the modem once every enabled channel (Telegram, ntfy, webhook) has delivered it and, if enabled, the SMS commands have seen it. Without \"Keep messages in router memory\" it then disappears from the SMS tab too."
-msgstr "Az üzenet akkor törlődik a modemről, ha minden engedélyezett csatorna (Telegram, ntfy, webhook) kézbesítette, és – ha engedélyezve van – az SMS-parancsok is feldolgozták. A \"Üzenetek megőrzése az útválasztó memóriájában\" opció nélkül ezután az SMS lapon is eltűnik."
+msgstr "Az üzenet akkor törlődik a modemről, ha minden engedélyezett csatorna (Telegram, ntfy, webhook) kézbesítette, és – ha engedélyezve van – az SMS-parancsok is feldolgozták. Az \"Üzenetek megőrzése a router memóriájában\" opció nélkül ezután az SMS lapon is eltűnik."
 
 msgid "Follow network address changes"
 msgstr "Hálózati címváltozások követése"
@@ -6098,7 +6098,7 @@ msgid "Registration timeout, s"
 msgstr "Regisztrációs időkorlát, mp"
 
 msgid "The active eSIM has no profile: switch to the physical SIM or download a profile"
-msgstr "Az aktív eSIM-en nincs profil: válts a fizikai SIM-re, vagy tölts le egy profilt"
+msgstr "Az aktív eSIM-en nincs profil: váltson a fizikai SIM-re, vagy töltsön le egy profilt"
 
 msgid "As set in the modem"
 msgstr "A modemben beállított érték"
@@ -6107,19 +6107,22 @@ msgid "Not enough free space in /tmp to download the update."
 msgstr "Nincs elegendő szabad hely a /tmp könyvtárban a frissítés letöltéséhez."
 
 msgid "Could not download the update from GitHub. Check the internet connection and try again."
-msgstr "Nem sikerült letölteni a frissítést a GitHubról. Ellenőrizd az internetkapcsolatot, majd próbáld újra."
+msgstr "Nem sikerült letölteni a frissítést a GitHubról. Ellenőrizze az internetkapcsolatot, majd próbálja újra."
 
 msgid "The download was interrupted: the file is incomplete. Try again."
-msgstr "A letöltés megszakadt: a fájl hiányos. Próbáld újra."
+msgstr "A letöltés megszakadt: a fájl hiányos. Próbálja újra."
 
 msgid "The package manager refuses to install anything: /etc/apk/world lists %s, which apk cannot find (usually a package installed from a file). If that package is no longer installed, delete its line from /etc/apk/world; otherwise install it again from its file. Then try the update again."
-msgstr "A csomagkezelő nem hajlandó semmit telepíteni: az /etc/apk/world fájlban szerepel a(z) %s csomag, amelyet az apk nem talál (általában fájlból telepített csomag). Ha ez a csomag már nincs telepítve, töröld a sorát az /etc/apk/world fájlból; ellenkező esetben telepítsd újra a fájljából. Ezután próbáld újra a frissítést."
+msgstr "A csomagkezelő nem hajlandó semmit telepíteni: az /etc/apk/world fájlban szerepel a(z) %s csomag, amelyet az apk nem talál (általában fájlból telepített csomag). Ha ez a csomag már nincs telepítve, törölje a sorát az /etc/apk/world fájlból; ellenkező esetben telepítse újra a fájljából. Ezután próbálja újra a frissítést."
 
 msgid "The package manager could not install the update."
 msgstr "A csomagkezelő nem tudta telepíteni a frissítést."
 
 msgid "The package was installed, but the version did not change. The release file looks broken."
 msgstr "A csomag telepítve lett, de a verzió nem változott. Úgy tűnik, a kiadási fájl hibás."
+
+msgid "Connecting to GitHub…"
+msgstr "Csatlakozás a GitHubhoz…"
 
 msgid "Downloading: %d of %d KB"
 msgstr "Letöltés: %d / %d KB"
@@ -6134,7 +6137,7 @@ msgid "Preparing: reading the release…"
 msgstr "Előkészítés: kiadás adatainak beolvasása…"
 
 msgid "Lost contact with the router during the update."
-msgstr "A frissítés közben megszakadt a kapcsolat az útválasztóval."
+msgstr "A frissítés közben megszakadt a kapcsolat a routerrel."
 
 msgid "Could not reach GitHub"
 msgstr "A GitHub nem érhető el"
@@ -6167,7 +6170,7 @@ msgid "Refreshing the page cache…"
 msgstr "Az oldal gyorsítótárának frissítése…"
 
 msgid "The network closed the USSD session without a text reply. Some operators send the answer by SMS: check the incoming messages."
-msgstr "A hálózat szöveges válasz nélkül zárta le az USSD-munkamenetet. Egyes szolgáltatók SMS-ben küldik a választ: ellenőrizd a beérkező üzeneteket."
+msgstr "A hálózat szöveges válasz nélkül zárta le az USSD-munkamenetet. Egyes szolgáltatók SMS-ben küldik a választ: ellenőrizze a beérkező üzeneteket."
 
 msgid "Select configuration"
 msgstr "Konfiguráció kiválasztása"
@@ -6221,7 +6224,7 @@ msgid "Restarting…"
 msgstr "Újraindítás…"
 
 msgid "Download the package for your OpenWrt version, upload it in System → Software, then refresh this page."
-msgstr "Töltsd le az OpenWrt-verziódhoz való csomagot, töltsd fel a Rendszer → Szoftver menüpontban, majd frissítsd ezt az oldalt."
+msgstr "Töltse le az OpenWrt-verziójához való csomagot, töltse fel a Rendszer → Szoftver menüpontban, majd frissítse ezt az oldalt."
 
 msgid "Surface temperature"
 msgstr "Felületi hőmérséklet"
@@ -6230,13 +6233,13 @@ msgid "Mobile data"
 msgstr "Mobiladat"
 
 msgid "To read cellular metrics, enable USB debugging and authorize this router on the phone."
-msgstr "A mobilhálózati mérőszámok olvasásához engedélyezd az USB-hibakeresést, és hitelesítsd ezt az útválasztót a telefonon."
+msgstr "A mobilhálózati mérőszámok olvasásához engedélyezze az USB-hibakeresést, és hitelesítse ezt a routert a telefonon."
 
 msgid "To manage bands and network mode, enable USB debugging and authorize this router on the phone."
-msgstr "A frekvenciasávok és a hálózati mód kezeléséhez engedélyezd az USB-hibakeresést, és hagyd jóvá a router hozzáférését a telefonon."
+msgstr "A frekvenciasávok és a hálózati mód kezeléséhez engedélyezze az USB-hibakeresést, és hagyja jóvá a router hozzáférését a telefonon."
 
 msgid "Change the mobile-data SIM on the phone."
-msgstr "Módosítsd a mobiladat-SIM-et a telefonon."
+msgstr "Módosítsa a mobiladat-SIM-et a telefonon."
 
 msgid "Android SMS storage is read-only."
 msgstr "Az Android SMS-tárhelye csak olvasható."
@@ -6257,7 +6260,7 @@ msgid "Needs the curl package: without it the download always goes through the d
 msgstr "Szükséges hozzá a curl csomag: enélkül a letöltés mindig az alapértelmezett útvonalon keresztül történik."
 
 msgid "Pick a VPN or another uplink if GitHub is not reachable through the main one. If the download through it fails, the default route is tried."
-msgstr "Válassz egy VPN-t vagy másik uplinket, ha a GitHub nem érhető el az elsődleges kapcsolaton keresztül. Ha a letöltés azon keresztül nem sikerül, az alapértelmezett útvonalat próbálja meg."
+msgstr "Válasszon egy VPN-t vagy másik uplinket, ha a GitHub nem érhető el az elsődleges kapcsolaton keresztül. Ha a letöltés azon keresztül nem sikerül, az alapértelmezett útvonalat próbálja meg."
 
 msgid "default route"
 msgstr "alapértelmezett útvonal"
@@ -6299,7 +6302,7 @@ msgid "Add the GNSS position, speed and satellites of the modem to the published
 msgstr "A modem GNSS-pozíciójának, sebességének és műholdadatainak hozzáadása a közzétett fájlhoz és az MQTT-hez. Alapértelmezés szerint ki van kapcsolva: a koordináták folyamatos küldése naplózza, merre járt a router. Minden frissítés lekérdezi a modemtől a pozíciót."
 
 msgid "Address template of the map tiles with {z}, {x} and {y}. Empty - OpenStreetMap. Use your own server if OpenStreetMap does not open from your network."
-msgstr "A térképcsempék címsablonja {z}, {x} és {y} paraméterekkel. Üresen hagyva: OpenStreetMap. Használj saját szervert, ha az OpenStreetMap nem érhető el a hálózatodról."
+msgstr "A térképcsempék címsablonja {z}, {x} és {y} paraméterekkel. Üresen hagyva: OpenStreetMap. Használjon saját szervert, ha az OpenStreetMap nem érhető el a hálózatáról."
 
 msgid "Altitude"
 msgstr "Tengerszint feletti magasság"
@@ -6332,7 +6335,7 @@ msgid "Course"
 msgstr "Irány"
 
 msgid "Field reports: on some firmware the modem kept restarting in a loop after GNSS was turned off while it sat in a router. Turn it off only if you can reach the modem from a computer."
-msgstr "Felhasználói visszajelzések alapján egyes firmware-verzióknál a modem végtelen újraindulási ciklusba került, miután a routerben kikapcsolták a GNSS-t. Csak akkor kapcsold ki, ha számítógépről is el tudod érni a modemet."
+msgstr "Felhasználói visszajelzések alapján egyes firmware-verzióknál a modem végtelen újraindulási ciklusba került, miután a routerben kikapcsolták a GNSS-t. Csak akkor kapcsolja ki, ha számítógépről is el tudja érni a modemet."
 
 msgid "Fix"
 msgstr "Pozíciójel (Fix)"
@@ -6584,7 +6587,7 @@ msgid "Traccar server"
 msgstr "Traccar szerver"
 
 msgid "Turn the receiver on to get coordinates."
-msgstr "Kapcsold be a vevőt a koordináták lekéréséhez."
+msgstr "Kapcsolja be a vevőt a koordináták lekéréséhez."
 
 msgid "Under open sky the first fix takes from 30 s to several minutes."
 msgstr "Nyílt égbolt alatt az első pozíciómeghatározás 30 másodperctől több percig is eltarthat."
@@ -6641,13 +6644,13 @@ msgid "Connection"
 msgstr "Kapcsolat"
 
 msgid "Conversations"
-msgstr "Beszélgetések"
+msgstr "Csevegések"
 
 msgid "Delete the conversation"
-msgstr "Beszélgetés törlése"
+msgstr "Csevegés törlése"
 
 msgid "Delete the conversation (%d messages)?"
-msgstr "Törlöd a beszélgetést (%d üzenet)?"
+msgstr "Törli a csevegést (%d üzenet)?"
 
 msgid "Drive not mounted"
 msgstr "Meghajtó nincs csatolva"
@@ -6713,10 +6716,10 @@ msgid "Physical SIM is active"
 msgstr "Fizikai SIM aktív"
 
 msgid "Pick a code from the list or type one below."
-msgstr "Válassz egy kódot a listából, vagy írj be egyet alább."
+msgstr "Válasszon egy kódot a listából, vagy írjon be egyet alább."
 
 msgid "Pick a template or type a command below."
-msgstr "Válassz egy sablont, vagy írj be egy parancsot alább."
+msgstr "Válasszon egy sablont, vagy írjon be egy parancsot alább."
 
 msgid "Port"
 msgstr "Port"
@@ -6737,7 +6740,7 @@ msgid "Retry"
 msgstr "Újra"
 
 msgid "SMS can also be sent from a Telegram chat - set the bot up on the Forwarding tab."
-msgstr "SMS-t Telegram-csevegésből is küldhetsz - állítsd be a botot a Továbbítás lapon."
+msgstr "SMS-t Telegram-csevegésből is küldhet - állítsa be a botot a Továbbítás lapon."
 
 msgid "SMS only"
 msgstr "Csak SMS"
@@ -6746,7 +6749,7 @@ msgid "Search by sender and text"
 msgstr "Keresés feladó és szöveg alapján"
 
 msgid "Select a conversation on the left"
-msgstr "Válassz egy beszélgetést bal oldalon"
+msgstr "Válasszon egy csevegést bal oldalon"
 
 msgid "Select"
 msgstr "Kijelölés"
@@ -6770,7 +6773,7 @@ msgid "Storage"
 msgstr "Tárhely"
 
 msgid "The bot is connected for incoming messages. To send SMS from the chat, tick \"Allow sending SMS from the chat\" on the Forwarding tab."
-msgstr "A bot csatlakozik a bejövő üzenetekhez. Ha SMS-t is szeretnél küldeni a csevegésből, jelöld be az \"SMS-küldés engedélyezése csevegésből\" opciót a Továbbítás lapon."
+msgstr "A bot csatlakozik a bejövő üzenetekhez. Ha SMS-t is szeretne küldeni a csevegésből, jelölje be az \"SMS-küldés engedélyezése csevegésből\" opciót a Továbbítás lapon."
 
 msgid "The first points appear within 10-20 seconds. With the page closed, the signal is collected only when background collection is on."
 msgstr "Az első pontok 10–20 másodpercen belül megjelennek. Bezárt oldal mellett a jelerősség csak akkor rögzül, ha a háttérben történő gyűjtés be van kapcsolva."
@@ -6797,7 +6800,7 @@ msgid "The request goes through 3G and returns to %s"
 msgstr "A kérés 3G-n keresztül megy át, majd visszatér ide: %s"
 
 msgid "The sender is alphanumeric, you cannot reply to it. To write to a number, use \"New SMS\"."
-msgstr "A feladó alfanumerikus, nem lehet rá válaszolni. Telefonszámra való íráshoz használd az \"Új SMS\" gombot."
+msgstr "A feladó alfanumerikus, nem lehet rá válaszolni. Telefonszámra való íráshoz használja az \"Új SMS\" gombot."
 
 msgid "To e-mail"
 msgstr "E-mailbe"
@@ -6821,7 +6824,7 @@ msgid "Up to date"
 msgstr "Naprakész"
 
 msgid "Waiting for the active modem. If the selected modem is not the active one, switch to it in the modem bar."
-msgstr "Várakozás az aktív modemre. Ha a kiválasztott modem nem az aktív, válts át rá a modemsávon."
+msgstr "Várakozás az aktív modemre. Ha a kiválasztott modem nem az aktív, váltson át rá a modemsávon."
 
 msgid "all automatic"
 msgstr "minden automatikus"
@@ -6896,7 +6899,7 @@ msgid "Check again"
 msgstr "Ellenőrzés újra"
 
 msgid "Check the internet connection or pick another interface in \"Download through\" below."
-msgstr "Ellenőrizd az internetkapcsolatot, vagy válassz másik interfészt az alábbi \"Letöltés ezen keresztül\" mezőben."
+msgstr "Ellenőrizze az internetkapcsolatot, vagy válasszon másik interfészt az alábbi \"Letöltés ezen keresztül\" mezőben."
 
 msgid "Checking for updates…"
 msgstr "Frissítések keresése…"
@@ -6929,7 +6932,7 @@ msgid "Signing out to apply it…"
 msgstr "Kijelentkezés a frissítés alkalmazásához…"
 
 msgid "Try again"
-msgstr "Próbáld újra"
+msgstr "Próbálja újra"
 
 msgid "Update failed"
 msgstr "A frissítés sikertelen"
@@ -7283,7 +7286,7 @@ msgid "Sets the character set for text in commands and replies."
 msgstr "Beállítja a szövegek karakterkódolását a parancsokban és válaszokban."
 
 msgid "Writes an entry to the selected phone book."
-msgstr "Bejegyzést ír a kiválasztott telefonkönyvbe."
+msgstr "Bejegyzést ment a kiválasztott telefonkönyvbe."
 
 msgid "Model, firmware and hardware versions"
 msgstr "Modell-, firmware- és hardververziók"
@@ -7559,7 +7562,7 @@ msgid "Web server: parallel requests"
 msgstr "Webszerver: párhuzamos kérések"
 
 msgid "How many requests the router web server (uhttpd) handles at once. OpenWrt ships 3. If pages load slowly, buttons or data appear late or freeze, set 10: it is safe on routers with 128 MB of RAM or more. This router has %d MB. The web server restarts after saving."
-msgstr "Hány kérést kezel egyszerre a router webszervere (uhttpd). Az OpenWrt alapértelmezése 3. Ha az oldalak lassan töltődnek be, a gombok vagy adatok késve jelennek meg vagy lefagynak, állítsd 10-re: ez biztonságos a legalább 128 MB RAM-mal rendelkező routereken. Ennek a routernek %d MB memóriája van. A webszerver mentés után újraindul."
+msgstr "Hány kérést kezel egyszerre a router webszervere (uhttpd). Az OpenWrt alapértelmezése 3. Ha az oldalak lassan töltődnek be, a gombok vagy adatok késve jelennek meg vagy lefagynak, állítsa 10-re: ez biztonságos a legalább 128 MB RAM-mal rendelkező routereken. Ennek a routernek %d MB memóriája van. A webszerver mentés után újraindul."
 
 msgid "no reply"
 msgstr "nincs válasz"
@@ -7598,7 +7601,7 @@ msgid "Map style"
 msgstr "Térképstílus"
 
 msgid "The map shown on the GPS tab: pick a ready style or type an https:// address template of your own tile server with {z}, {x} and {y}. Empty - OpenStreetMap. The style can also be switched right under the map; that choice is kept in the browser."
-msgstr "A GPS lapon megjelenő térkép: válassz egy kész stílust, vagy add meg saját csempeszerverednek https:// címsablonját {z}, {x} és {y} paraméterekkel. Üresen hagyva: OpenStreetMap. A stílus közvetlenül a térkép alatt is váltható; ez a választás a böngészőben tárolódik."
+msgstr "A GPS lapon megjelenő térkép: válasszon egy kész stílust, vagy adja meg saját csempeszerverének https:// címsablonját {z}, {x} és {y} paraméterekkel. Üresen hagyva: OpenStreetMap. A stílus közvetlenül a térkép alatt is váltható; ez a választás a böngészőben tárolódik."
 
 msgid "Could not save the settings."
 msgstr "Nem sikerült menteni a beállításokat."
@@ -7613,7 +7616,7 @@ msgid "Any cell from the Neighbour cells table can be locked with the lock butto
 msgstr "A Szomszédos cellák táblázat bármelyik cellája rögzíthető a sorában található lakat gombbal."
 
 msgid "Locked to this cell. Click to unlock"
-msgstr "Ehhez a cellához rögzítve. Kattints a feloldáshoz"
+msgstr "Ehhez a cellához rögzítve. Kattintson a feloldáshoz"
 
 msgid "The modem is still on EARFCN %s, PCI %s: the lock has not taken effect. The cell may be out of reach."
 msgstr "A modem továbbra is az EARFCN %s, PCI %s cellán van: a rögzítés nem lépett életbe. A cella valószínűleg hatótávon kívül van."
@@ -7905,3 +7908,6 @@ msgstr "Nem sikerült betölteni a beállításokat."
 
 msgid "Could not switch to the selected interface."
 msgstr "Nem sikerült átváltani a kiválasztott interfészre."
+
+msgid "Serving tower"
+msgstr "Kiszolgáló torony"
