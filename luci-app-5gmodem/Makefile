@@ -120,7 +120,6 @@ LUCI_LANG.id:=Bahasa Indonesia (Indonesian)
 
 LUCI_LANG.hu:=Magyar (Hungarian)
 
-
 define Build/Prepare/luci-app-5gmodem
 	$(INSTALL_DIR) $(PKG_BUILD_DIR)/root/usr/share/5gmodem/i18n
 	po2lmo $(CURDIR)/po/hu/5gmodem.po \
