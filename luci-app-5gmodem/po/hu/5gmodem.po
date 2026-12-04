@@ -7914,3 +7914,18 @@ msgstr "Szomszédos cella mérése egyező PCI és EARFCN értékekkel"
 
 msgid "Serving tower"
 msgstr "Kiszolgáló torony"
+
+msgid "Map proxy"
+msgstr "Térkép proxy"
+
+msgid "HTTP, HTTPS or SOCKS proxy for 4Cells and Speedmetrics. Leave blank to use the default connection."
+msgstr "HTTP, HTTPS vagy SOCKS proxy a 4Cells és a Speedmetrics szolgáltatásokhoz. Hagyd üresen az alapértelmezett kapcsolat használatához."
+
+msgid "Could not connect through the map proxy."
+msgstr "Nem sikerült csatlakozni a térkép proxyn keresztül."
+
+msgid "Enter a proxy URL with a port and no credentials."
+msgstr "Adj meg egy proxy URL-t porttal, hitelesítő adatok nélkül."
+
+msgid "Log out"
+msgstr "Kijelentkezés"
