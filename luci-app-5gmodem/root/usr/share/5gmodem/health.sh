@@ -797,7 +797,7 @@ heal() {
 				rm -f "$HDIR/$_h_if.on2g"
 				if [ ! -f "$HDIR/$_h_if.nodata" ]; then
 					printf 'try %s\n' "$(uptime_s)" > "$HDIR/$_h_if.nodata"
-					rm -f "$HDIR/$_h_if.heal"
+					# rm -f "$HDIR/$_h_if.heal"
 					_ev "$_h_if: has an address ($_h_lip) but no traffic - one reconnect before calling it a carrier restriction"
 					_heal_start _heal_reconnect "$_h_if"
 					continue
@@ -809,10 +809,11 @@ heal() {
 						case "$_h_ndt" in ''|*[!0-9]*) _h_ndt=0 ;; esac
 						[ $(( $(uptime_s) - _h_ndt )) -ge 120 ] || continue
 						: > "$HDIR/$_h_if.nodata"
-						_ev "$_h_if: still no traffic after a reconnect ($_h_lip) - looks like a carrier restriction, healing stopped"
+						[ "$_h_step" -lt 1 ] && _h_step=1
+						_ev "$_h_if: still no traffic after a reconnect ($_h_lip) - looks like a carrier restriction, escalating healing"
 						;;
 				esac
-				continue
+				# continue
 			fi
 		fi
 		rm -f "$HDIR/$_h_if.nodata"
