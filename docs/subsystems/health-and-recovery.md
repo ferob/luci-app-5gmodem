@@ -17,6 +17,32 @@ The kernel switches traffic only when a link loses its route (ifdown, USB drop, 
 - **Proxy check (`probe_proxy`).** If every direct probe failed but the internet works through the local proxy (clash), at least one link is alive and the direct probes are being cut by the firewall (a VPN killswitch). In that case hardware healing is not allowed, even for a single link. The check is expensive (curl), so it runs only when no link has a live verdict. `-k` is deliberate: the probe needs reachability, not a valid certificate on a bare IP.
 - Default targets are `77.88.8.8 1.1.1.1`. 8.8.8.8 is unreachable in some regions, and the Yandex address also stays reachable on operators that use whitelists.
 
+### Prefer full access during allowlist restrictions
+
+With failover enabled, `health.prefer_full` defaults to 1, including on upgrades.
+With curl, restricted-network detection and at least two eligible healthy
+uplinks, `access_round` compares access independently of `probe_dev` at most
+once a minute per link. A normal ping can succeed even on a restricted network.
+
+Each link starts with a direct HTTPS HEAD to 1.1.1.1. If needed, Google
+generate_204, GitHub robots.txt and ya.ru are checked concurrently. Requests
+use IPv4, verified TLS, a three-second timeout and an explicit device binding.
+An expected external response indicates full access. A positive local response
+and three external transport failures indicate possible restrictions. DNS errors,
+certificate errors and unexpected responses alone do not prove blocking.
+
+Two consecutive matching samples confirm a change in either direction.
+Inconclusive samples interrupt confirmation without triggering recovery.
+Only confirmed restricted links get a yellow dot. This is a heuristic, not a
+guarantee that every service is accessible. With just one eligible link the
+extra checks stop and comparison state is cleared.
+
+The restricted default route moves temporarily behind the best eligible
+full-access route. The link stays up and retains its DNS, configured priority
+and recovery policy. Manual-only links require explicit selection.
+When no ordinary candidate remains, the configured order applies again. Setting
+`prefer_full=0` keeps the original routing behavior.
+
 ### curl interface if-prefix
 
 `curl --interface "if!<dev>"` must keep the `if!` prefix. Without it, curl treats the argument as either a device name or an address. If binding to the device fails, curl silently binds to the device's IP, and the packet leaves through **another** route with only our source address. Behind NAT that succeeds, so a dead link got an "up" verdict. In a field case (Aug 2026), a cable WAN got a DHCP address without a gateway and had no default route, but the watchdog still reported it as up. `if!` means device only. The same applies to the curl probe in `mm-inhibit.sh: _restore_stolen`.
@@ -158,7 +184,9 @@ The Wi-Fi uplink is detected from the wireless config (`wifi-iface` with `networ
 - Only **enabled stations** count (`wifi_sta_count`). An AP on the same network is just a bridge and does not detach the interface.
 - **Several enabled stations on one network is a config defect** (`_h_multi`). netifd gives the logical interface to the station that came up last. While another station looks for its absent AP, every attempt detaches the interface again ("Interface 'wwan' is disabled/enabled" endlessly), and DHCP never gets a lease. A `network reload` only restarts the race and briefly takes down the router's AP. The soft steps stay. The global rebuild is forbidden, and the log says that the config needs fixing.
 - **Step 1: reassociate the station only.** The station and the AP share one radio, so rebuilding the radio (let alone `network reload`) takes the AP down too ("Remove interface", AP-DISABLED, all clients drop). wpa_supplicant can do exactly what is needed: `REASSOCIATE` over ubus (`wpa_supplicant.<sta>`). `wpa_cli` may not be installed on OpenWrt. Measured: deauth -> auth -> assoc -> CONNECTED took 1.5 s, hostapd was not restarted, and the AP saw only a sub-second bridge port bounce. The fallback is `iw dev <sta> disconnect`, after which wpa_supplicant reconnects by itself.
-- **Step 2: rebuild only that radio** through `network.wireless` on ubus. The AP on it goes dark for a few seconds. This fixes the NO_DEVICE detach, which `REASSOCIATE` does not fix. `wifi up <radio>` cannot be used: `/sbin/wifi` calls `ubus call network reload` internally (`wifi_updown`) and so restarts every interface.
+- **A working uplink of equal or higher priority keeps Wi-Fi recovery passive.** The watchdog continues probing and leaves reconnection to wpa_supplicant. It clears stale recovery attempts. Each round uses the lowest eligible healthy route metric from `enforce`, accounting for manual exclusions and persistent demotion. A temporary outage penalty does not change the station's configured priority.
+- **When the preferred station fails and a lower-priority link works**, only the soft interface and station steps repeat at the configured interval. A zero attempt count with a nonzero step in `.heal` records this separate cooldown. Losing the last working link starts a fresh recovery sequence subject to the startup, common outage and proxy guards. Normal failback settings still apply.
+- **Step 2: rebuild only that radio when no uplink is up** through `network.wireless` on ubus. The AP on it goes dark for a few seconds. This fixes the NO_DEVICE detach, which `REASSOCIATE` does not fix. `wifi up <radio>` cannot be used: `/sbin/wifi` calls `ubus call network reload` internally (`wifi_updown`) and so restarts every interface.
 - **Step 3: global `network reload`**, only when the radio rebuild failed **and** no other uplink is alive. An earlier version did this as step 2 and took down a working modem whenever Wi-Fi failed ("modem stopping network" in the log).
 
 ### Standby
