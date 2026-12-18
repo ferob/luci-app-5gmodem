@@ -117,7 +117,7 @@ endef
 define Package/luci-app-5gmodem/prerm
 #!/bin/sh
 if [ -z "$${IPKG_INSTROOT}" ]; then
-	rm -f /usr/lib/lua/luci/i18n/5gmodem.ru.lmo
+	rm -f /usr/lib/lua/luci/i18n/5gmodem.hu.lmo
 	if [ "$${PKG_UPGRADE}" != 1 ] && [ "$$2" != upgrade ] && [ "$$1" != upgrade ] && [ -x /usr/share/5gmodem/smscron.sh ]; then
 		/usr/share/5gmodem/smscron.sh cleanup || echo "5gmodem SMS schedule cleanup failed" >&2
 	fi
@@ -127,11 +127,12 @@ endef
 
 LUCI_LANG.id:=Bahasa Indonesia (Indonesian)
 
+LUCI_LANG.hu:=Magyar (Hungarian)
 
 define Build/Prepare/luci-app-5gmodem
 	$(INSTALL_DIR) $(PKG_BUILD_DIR)/root/usr/share/5gmodem/i18n
-	po2lmo $(CURDIR)/po-ru/5gmodem.po \
-		$(PKG_BUILD_DIR)/root/usr/share/5gmodem/i18n/5gmodem.ru.lmo
+	po2lmo $(CURDIR)/po/hu/5gmodem.po \
+		$(PKG_BUILD_DIR)/root/usr/share/5gmodem/i18n/5gmodem.hu.lmo
 endef
 
 include $(TOPDIR)/feeds/luci/luci.mk
