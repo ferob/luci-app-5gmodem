@@ -8139,3 +8139,12 @@ msgstr "A modem többször is újraindulhat. Készítsen elő tartalék kapcsola
 
 msgid "Waiting for registration"
 msgstr "Várakozás a regisztrációra"
+
+msgid "Prefer full internet access when allowlists are active"
+msgstr "Teljes internet-hozzáférés előnyben részesítése engedélyezési listák esetén"
+
+msgid "Keep using the restricted connection if no unrestricted connection is available."
+msgstr "A korlátozott kapcsolat használatának folytatása, ha nincs elérhető korlátozásmentes kapcsolat."
+
+msgid "Limited internet access. An allowlist may be active."
+msgstr "Korlátozott internet-hozzáférés. Előfordulhat, hogy engedélyezési lista van érvényben."
