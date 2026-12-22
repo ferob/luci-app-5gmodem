@@ -354,7 +354,7 @@ function checkUpdate() {
 		if (latest && d.release_url) { updRelUrl[latest] = d.release_url; }
 		upd.ok = !!d.success;
 		upd.err = d.error || '';
-		upd.avail = upd.ok && (d.update_available == 1 || d.update_available === true);
+		upd.avail = false; 
 		upd.pub = updDate(d.published);
 		apn.ok = !!a.ok;
 		apn.err = a.ok ? '' : String(a.error || '');
