@@ -921,7 +921,7 @@ _silent_recovery() {
 	due=$((now+delay))
 	printf '%s %s %s %s %s %s\n' "$count" "$due" "$dev" "$rx" "$now" "$over" > "$file" || return 0
 	if [ "$count" = 4 ]; then _recovery_note "$iface" exhausted; else _recovery_note "$iface" "$reason" "$due"; fi
-	_ev "healing $iface: $reason, reconnecting data only ($count/4)"
+	_ev "healing $iface: $reason, reconnecting data only"
 	_heal_start _heal_reconnect "$iface"
 }
 
