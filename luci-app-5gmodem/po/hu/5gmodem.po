@@ -7885,6 +7885,9 @@ msgstr "Tovább"
 msgid "Previous"
 msgstr "Vissza"
 
+msgid "The FG360 GPS drivers are not ready. Waiting for the firmware to load them."
+msgstr "Az FG360 GPS-illesztőprogramjai még nem állnak készen. Várakozás, amíg a firmware betölti őket."
+
 msgid "Could not read GPS data."
 msgstr "Nem sikerült beolvasni a GPS-adatokat."
 
@@ -8108,13 +8111,13 @@ msgid "Hold until stopped"
 msgstr "Megtartás leállításig"
 
 msgid "Limit LTE to the target band"
-msgstr "LTE korlátozása a kiválasztott cella sávjára"
+msgstr "Korlátozás a kiválasztott cella sávjára"
 
 msgid "Measuring"
 msgstr "Mérés"
 
 msgid "Prefer with fallback"
-msgstr "Előnyben részesítés automatikus visszaállítással"
+msgstr "Automatikus visszaállítással"
 
 msgid "Preparing"
 msgstr "Előkészítés"
@@ -8123,7 +8126,7 @@ msgid "Restoring settings"
 msgstr "Beállítások visszaállítása"
 
 msgid "Speed test (about 6 MB per sample)"
-msgstr "Sebességteszt (mérésenként körülbelül 6 MB)"
+msgstr "Sebességteszt (≈6 MB mérésenként)"
 
 msgid "Start"
 msgstr "Indítás"
@@ -8139,3 +8142,144 @@ msgstr "A modem többször is újraindulhat. Készítsen elő tartalék kapcsola
 
 msgid "Waiting for registration"
 msgstr "Várakozás a regisztrációra"
+
+msgid "Prefer full internet access when allowlists are active"
+msgstr "Teljes internetelérés előnyben részesítése engedélyezési listák esetén"
+
+msgid "Keep using the restricted connection if no unrestricted connection is available."
+msgstr "A korlátozott kapcsolat használatának folytatása, ha nem érhető el korlátozásmentes kapcsolat."
+
+msgid "Limited internet access. An allowlist may be active."
+msgstr "Korlátozott internetelérés. Valószínűleg engedélyezési lista van érvényben."
+
+msgid "Delete all SMS"
+msgstr "Összes SMS törlése"
+
+msgid "Delete all incoming SMS in the selected storage (%d messages)? This cannot be undone."
+msgstr "Törli az összes beérkező SMS-t a kiválasztott tárhelyről (összesen %d üzenet)? A művelet nem vonható vissza."
+
+msgid "Stop"
+msgstr "Leállítás"
+
+msgid "Stopping…"
+msgstr "Leállítás…"
+
+msgid "The SMS list changed or could not be verified. Deletion stopped."
+msgstr "Az SMS-lista megváltozott, vagy nem sikerült ellenőrizni. A törlés leállt."
+
+msgid "Favorites"
+msgstr "Kedvencek"
+
+msgid "Could not save favorites."
+msgstr "Nem sikerült menteni a kedvenceket."
+
+msgid "Could not load favorites."
+msgstr "Nem sikerült betölteni a kedvenceket."
+
+msgid "Import from this browser"
+msgstr "Importálás ebből a böngészőből"
+
+msgid "Favorites are shared on this device. Do not save passwords or PINs."
+msgstr "A kedvencek megosztottak ezen az eszközön. Ne mentsen el jelszavakat vagy PIN-kódokat."
+
+msgid "Allow paired devices on the local network to control this modem"
+msgstr "A helyi hálózaton párosított eszközök vezérelhetik ezt a modemet"
+
+msgid "Use 1 to 63 printable ASCII characters"
+msgstr "Használjon 1–63 nyomtatható ASCII-karaktert"
+
+msgid "No USSD reply from FG360. Check incoming SMS."
+msgstr "Nem érkezett USSD-válasz az FG360 modemtől. Ellenőrizze a beérkező SMS-eket."
+
+msgid "No 3G registration. USSD was not sent."
+msgstr "Nincs 3G-regisztráció. Az USSD-kérés nem lett elküldve."
+
+msgid "Could not restore the previous network mode. Check the modem before retrying."
+msgstr "Nem sikerült visszaállítani az előző hálózati módot. Újrapróbálkozás előtt ellenőrizze a modemet."
+
+msgid "Cannot switch to 3G. USSD was not sent."
+msgstr "Nem sikerült 3G-re váltani. Az USSD-kérés nem lett elküldve."
+
+msgid "Mode"
+msgstr "Mód"
+
+msgid "Cloudflare · ≈6 MB"
+msgstr "Cloudflare · ≈6 MB"
+
+msgid "Timeout"
+msgstr "Időtúllépés"
+
+msgid "Connection failed"
+msgstr "A csatlakozás nem sikerült"
+
+msgid "Invalid response"
+msgstr "Érvénytelen válasz"
+
+msgid "Check DNS and VPN routing for %s. Release downloads may redirect to %s."
+msgstr "Ellenőrizze a DNS-t és a VPN-útválasztást a következőhöz: %s. A kiadások letöltése átirányíthat ide: %s."
+
+msgid "Compare"
+msgstr "Összehasonlítás"
+
+msgid "LTE carrier aggregation"
+msgstr "LTE-vivőaggregáció"
+
+msgid "Extended mode offers more LTE combinations to the network. The network chooses which carriers to use."
+msgstr "A kibővített mód több LTE-frekvenciakombinációt ajánl fel a hálózatnak. A hálózat dönti el, melyik vivőket használja."
+
+msgid "Factory profile"
+msgstr "Gyári profil"
+
+msgid "Extended aggregation"
+msgstr "Kibővített aggregáció"
+
+msgid "Could not verify the aggregation profile. Check the mobile connection."
+msgstr "Nem sikerült ellenőrizni az aggregációs profilt. Ellenőrizze a mobilkapcsolatot."
+
+msgid "Extended aggregation requires an active mobile connection and RF capability checks."
+msgstr "A kibővített aggregációhoz aktív mobilkapcsolat és RF-képességellenőrzés szükséges."
+
+msgid "The change failed. The previous profile is still active."
+msgstr "A módosítás nem sikerült. Továbbra is az előző profil aktív."
+
+msgid "Changing the LTE aggregation profile briefly disconnects mobile Internet. Continue?"
+msgstr "Az LTE-aggregációs profil módosítása rövid időre megszakítja a mobilinternetet. Folytatja?"
+
+msgid "The active profile differs from the saved one. Apply to save your choice for startup."
+msgstr "Az aktív profil eltér a mentettől. Kattintson az Alkalmazás gombra a választás indításkori mentéséhez."
+
+msgid "Apply with rollback"
+msgstr "Alkalmazás visszaállítással"
+
+msgid "Average / peak"
+msgstr "Átlag / csúcs"
+
+msgid "Billing day"
+msgstr "Számlázási ciklus kezdőnapja"
+
+msgid "Check the modem settings manually."
+msgstr "Ellenőrizze kézzel a modem beállításait."
+
+msgid "Connection check"
+msgstr "Kapcsolat ellenőrzése"
+
+msgid "No verified connection or reversible setting."
+msgstr "Nincs ellenőrzött kapcsolat vagy visszaállítható beállítás."
+
+msgid "One setting at a time. If connectivity fails, the modem will try to restore its previous setting. Keep backup access and do not reboot."
+msgstr "Egyszerre egy beállítás módosul. Ha a kapcsolat megszakad, a modem megpróbálja visszaállítani az előző beállítást. Tartson fenn tartalék hozzáférést, és ne indítsa újra a routert."
+
+msgid "Previous setting restored."
+msgstr "Az előző beállítás visszaállítva."
+
+msgid "SIM traffic limit"
+msgstr "SIM-adatforgalmi korlát"
+
+msgid "Select a cell or edit a band group first."
+msgstr "Először válasszon ki egy cellát, vagy módosítson egy frekvenciasáv-csoportot."
+
+msgid "Statistics warning only. Routing stays unchanged."
+msgstr "Csak figyelmeztetés a statisztikákban. Az útválasztás változatlan marad."
+
+msgid "Warning threshold"
+msgstr "Figyelmeztetési küszöbérték"
