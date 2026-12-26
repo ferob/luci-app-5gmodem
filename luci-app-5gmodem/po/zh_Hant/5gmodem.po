@@ -7755,6 +7755,9 @@ msgstr "數據機未確認 SIM PIN 操作"
 msgid "The modem is busy"
 msgstr "數據機忙碌中"
 
+msgid "The FG360 GPS drivers are not ready. Waiting for the firmware to load them."
+msgstr "FG360 的 GPS 驅動程式尚未就緒。正在等待韌體載入驅動程式。"
+
 msgid "Could not read GPS data."
 msgstr "無法讀取 GPS 資料。"
 
@@ -7991,3 +7994,99 @@ msgstr "允許區域網路中已配對的裝置控制此數據機"
 
 msgid "Use 1 to 63 printable ASCII characters"
 msgstr "請使用 1 至 63 個可列印的 ASCII 字元"
+
+msgid "No USSD reply from FG360. Check incoming SMS."
+msgstr "FG360 未傳回 USSD 回覆。請查看收到的簡訊。"
+
+msgid "No 3G registration. USSD was not sent."
+msgstr "未註冊至 3G 網路。未傳送 USSD。"
+
+msgid "Could not restore the previous network mode. Check the modem before retrying."
+msgstr "無法還原先前的網路模式。請檢查數據機後再試。"
+
+msgid "Cannot switch to 3G. USSD was not sent."
+msgstr "無法切換至 3G。未傳送 USSD。"
+
+msgid "Mode"
+msgstr "模式"
+
+msgid "Cloudflare · ≈6 MB"
+msgstr "Cloudflare · ≈6 MB"
+
+msgid "Timeout"
+msgstr "逾時"
+
+msgid "Connection failed"
+msgstr "連線失敗"
+
+msgid "Invalid response"
+msgstr "回應無效"
+
+msgid "Check DNS and VPN routing for %s. Release downloads may redirect to %s."
+msgstr "請檢查 %s 的 DNS 和 VPN 路由。下載發行檔案時可能會重新導向至 %s。"
+
+msgid "Compare"
+msgstr "比較"
+
+msgid "LTE carrier aggregation"
+msgstr "LTE 載波聚合"
+
+msgid "Extended mode offers more LTE combinations to the network. The network chooses which carriers to use."
+msgstr "擴充模式會向網路回報更多 LTE 頻段組合。由網路選擇使用哪些載波。"
+
+msgid "Factory profile"
+msgstr "出廠設定"
+
+msgid "Extended aggregation"
+msgstr "擴充聚合"
+
+msgid "Could not verify the aggregation profile. Check the mobile connection."
+msgstr "無法驗證聚合設定。請檢查行動網路連線。"
+
+msgid "Extended aggregation requires an active mobile connection and RF capability checks."
+msgstr "擴充聚合需要有效的行動網路連線，並啟用射頻能力檢查。"
+
+msgid "The change failed. The previous profile is still active."
+msgstr "變更失敗。原設定仍然有效。"
+
+msgid "Changing the LTE aggregation profile briefly disconnects mobile Internet. Continue?"
+msgstr "變更 LTE 聚合設定會暫時中斷行動網路連線。是否繼續？"
+
+msgid "The active profile differs from the saved one. Apply to save your choice for startup."
+msgstr "目前設定與已儲存的設定不同。按一下「套用」儲存選擇，供下次啟動時使用。"
+
+msgid "Apply with rollback"
+msgstr "套用並啟用回復"
+
+msgid "Average / peak"
+msgstr "平均 / 峰值"
+
+msgid "Billing day"
+msgstr "結算起始日"
+
+msgid "Check the modem settings manually."
+msgstr "請手動檢查數據機設定。"
+
+msgid "Connection check"
+msgstr "連線檢查"
+
+msgid "No verified connection or reversible setting."
+msgstr "無法確認連線或回復能力。"
+
+msgid "One setting at a time. If connectivity fails, the modem will try to restore its previous setting. Keep backup access and do not reboot."
+msgstr "每次變更一項。斷線時會嘗試還原設定。請保留備援連線，切勿重新啟動。"
+
+msgid "Previous setting restored."
+msgstr "已還原設定。"
+
+msgid "SIM traffic limit"
+msgstr "SIM 流量上限"
+
+msgid "Select a cell or edit a band group first."
+msgstr "請先選取基地台或變更頻段。"
+
+msgid "Statistics warning only. Routing stays unchanged."
+msgstr "僅在統計中提示，不變更路由。"
+
+msgid "Warning threshold"
+msgstr "警告門檻"

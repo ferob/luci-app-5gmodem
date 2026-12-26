@@ -148,12 +148,35 @@ _fg_ussd() {
 		return
 	fi
 	case "$2" in ''|*[!0-9*#]*) return 1 ;; esac
-	raw=$(printf '%s\n' "$2" | LD_LIBRARY_PATH=/opt/telstra/lib "$RES/fg360-mipc" ussd) || return 1
+	if [ "$1" = send ] && [ "$(_need3g ccci)" = 1 ]; then
+		_st running switching
+		raw=$(printf '%s\n' "$2" | sh "$RES/fg360-telstra-bands.sh" ussd3g) || {
+			case $? in
+				31) echo '{"error":"No 3G registration. USSD was not sent."}' ;;
+				32) echo '{"error":"Could not restore the previous network mode. Check the modem before retrying."}' ;;
+				30) echo '{"error":"Cannot switch to 3G. USSD was not sent."}' ;;
+			esac
+			return 1
+		}
+	else
+		raw=$(printf '%s\n' "$2" | LD_LIBRARY_PATH=/opt/telstra/lib "$RES/fg360-mipc" ussd) || return 1
+	fi
 	printf '%s' "$raw" | ucode -e '
 		import * as fs from "fs";
-		let m = match(fs.stdin.read("all"), /\+CUSD: *([01]), *"[^"]+"(, *[0-9]+)?/);
-		if (!m) exit(1);
-		print({reply:m[0], actionRequired:m[1]=="1"});'
+		let raw = fs.stdin.read("all");
+		let m = match(raw, /(^|[\r\n])[ \t]*\+CUSD:[ \t]*([012])[ \t]*,[ \t]*"([^"]+)"([ \t]*,[ \t]*([0-9]+))?[ \t]*([\r\n]|$)/s);
+		if (m) {
+			print({reply: "+CUSD: " + m[2] + ", \"" + m[3] + "\"" + (m[5] ? "," + m[5] : ""), actionRequired:m[2]=="1"});
+			exit(0);
+		}
+		let code = match(raw, /(^|[\r\n])[ \t]*\+CUSD:[ \t]*([2345])[ \t]*(,|[\r\n]|$)/);
+		if (code) print({error:({
+			"2":"USSD session ended by the network.",
+			"3":"Another local client responded to the USSD request.",
+			"4":"USSD is not supported by the network.",
+			"5":"USSD network timeout."
+		})[code[2]]});
+		exit(1);'
 }
 
 _native_ussd() {
@@ -205,6 +228,10 @@ send|reply|cancel)
 		if [ -n "$_ussd_path" ] && [ "$(uci -q get "$CFG.$_u_sec.kind")" = hilink ] && { [ ! -c "$_u_at" ] || hl_web_metrics "$_u_sec"; }; then
 			_u_hl=$(uci -q get "$CFG.$_u_sec.hl_api")
 			[ -n "$_u_hl" ] || _u_hl=$("$RES/hilink.sh" probe "$_ussd_path" 2>/dev/null | jsonfilter -e '@.classify' 2>/dev/null)
+			if [ "$_u_hl" = mm200 ]; then
+				[ "$1" = send ] || { echo '{"error":"unsupported"}'; exit 1; }
+				_native_ussd mm200 "Modem rejected or did not answer the USSD request" "$RES/hilink.sh" ussd "$2" "$_ussd_path"
+			fi
 			if [ "$_u_hl" = zte ]; then
 				case "$1" in send) _ussd_action=initiate ;; reply) _ussd_action=respond ;; cancel) _ussd_action=cancel ;; esac
 				_native_ussd zte "Modem rejected or did not answer the USSD request" \

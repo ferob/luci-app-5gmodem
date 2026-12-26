@@ -23,7 +23,7 @@ LUCI_DEPENDS:=+sms-tool +comgt +kmod-usb-serial +kmod-usb-serial-option \
 	+coreutils-stty \
 	+mbim-utils
 LUCI_PKGARCH:=all
-PKG_VERSION:=4.2.26
+PKG_VERSION:=4.2.33
 PKG_RELEASE:=1
 PKG_PROVIDES:=luci-5gmodem-ui
 # The universal packages contain already stripped static connector binaries.
@@ -45,6 +45,7 @@ endef
 
 define Package/luci-app-5gmodem/postinst
 chmod +x "$${IPKG_INSTROOT}"/usr/share/5gmodem/*.sh 2>/dev/null
+chmod 700 "$${IPKG_INSTROOT}"/usr/share/5gmodem/fcc-unlock.sh 2>/dev/null
 chmod +x "$${IPKG_INSTROOT}"/etc/init.d/5gmodem-api "$${IPKG_INSTROOT}"/usr/share/5gmodem/usb-bridge/api 2>/dev/null
 chmod +x "$${IPKG_INSTROOT}"/usr/libexec/rpcd/5gmodem_maps 2>/dev/null
 chmod +x "$${IPKG_INSTROOT}"/lib/netifd/proto/*.sh 2>/dev/null

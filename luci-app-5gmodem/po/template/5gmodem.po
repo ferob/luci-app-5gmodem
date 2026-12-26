@@ -2169,6 +2169,9 @@ msgstr ""
 msgid "Previous"
 msgstr ""
 
+msgid "The FG360 GPS drivers are not ready. Waiting for the firmware to load them."
+msgstr ""
+
 msgid "Could not read GPS data."
 msgstr ""
 
@@ -2371,4 +2374,73 @@ msgid "Allow paired devices on the local network to control this modem"
 msgstr ""
 
 msgid "Use 1 to 63 printable ASCII characters"
+msgstr ""
+
+msgid "No USSD reply from FG360. Check incoming SMS."
+msgstr ""
+
+msgid "No 3G registration. USSD was not sent."
+msgstr ""
+
+msgid "Could not restore the previous network mode. Check the modem before retrying."
+msgstr ""
+
+msgid "Cannot switch to 3G. USSD was not sent."
+msgstr ""
+
+msgid "Mode"
+msgstr ""
+
+msgid "Cloudflare · ≈6 MB"
+msgstr ""
+
+msgid "Timeout"
+msgstr ""
+
+msgid "Connection failed"
+msgstr ""
+
+msgid "Invalid response"
+msgstr ""
+
+msgid "Check DNS and VPN routing for %s. Release downloads may redirect to %s."
+msgstr ""
+
+msgid "Compare"
+msgstr ""
+
+msgid "Apply with rollback"
+msgstr ""
+
+msgid "Average / peak"
+msgstr ""
+
+msgid "Billing day"
+msgstr ""
+
+msgid "Check the modem settings manually."
+msgstr ""
+
+msgid "Connection check"
+msgstr ""
+
+msgid "No verified connection or reversible setting."
+msgstr ""
+
+msgid "One setting at a time. If connectivity fails, the modem will try to restore its previous setting. Keep backup access and do not reboot."
+msgstr ""
+
+msgid "Previous setting restored."
+msgstr ""
+
+msgid "SIM traffic limit"
+msgstr ""
+
+msgid "Select a cell or edit a band group first."
+msgstr ""
+
+msgid "Statistics warning only. Routing stays unchanged."
+msgstr ""
+
+msgid "Warning threshold"
 msgstr ""

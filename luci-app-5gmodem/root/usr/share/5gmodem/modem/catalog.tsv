@@ -41,9 +41,9 @@ usb/03f00a57	-	label=HP_lt4220 metrics=usb/03f00a57 bands=03f00a57 gps=foxconn d
 usb/03f0581d	-	metrics=usb/03f0581d bands=03f0581d
 usb/03f09d1d	-	label=HP_lt4120 metrics=usb/03f09d1d prefer=modemmanager PROFILE_USB_CONFIG_COUNT=3 PROFILE_USB_BOOT_CONFIG=2 PROFILE_USB_MBIM_CONFIG=3 PROFILE_QMI_AT_CONFIG=1 PROFILE_USB_QMI_IFACE=1 PROFILE_USB_AT_IFACE=3 PROFILE_USB_SERIAL=option1 PROFILE_USB_ECM_IFACE=0 PROFILE_MBIM_NAS=1 PROFILE_IDLE_MBIM_RESET=1 PROFILE_TS_SENSORS=pa,pa_1 usbmode_fix=1
 usb/03f0a31d	-	metrics=usb/03f0a31d bands=03f0a31d
-usb/0489e0b4	-	metrics=usb/0489e0b4 bands=0489e0b4 mm_at=dedicated prefer=modemmanager cnmi=1 slots=qmi fcc=foxconn carrier_note=1
+usb/0489e0b4	-	metrics=usb/0489e0b4 bands=0489e0b4 mm_at=dedicated prefer=modemmanager cnmi=1 slots=qmi fcc=foxconn carrier_note=1 fastboot=0489e0b7
 usb/0489e0b4	proto=qmi|qmiraw|mbim|mbimp	mm_only=1
-usb/0489e0b5	-	metrics=usb/0489e0b5 bands=0489e0b5 mm_at=dedicated prefer=modemmanager cnmi=1 slots=qmi esim_reset=1 esim=1 fcc=foxconn carrier_note=1
+usb/0489e0b5	-	metrics=usb/0489e0b5 bands=0489e0b5 mm_at=dedicated prefer=modemmanager cnmi=1 slots=qmi esim_reset=1 esim=1 fcc=foxconn carrier_note=1 fastboot=0489e0b8
 usb/0489e0b5	proto=qmi|qmiraw|mbim|mbimp	mm_only=1
 usb/0489e0ee	-	metrics=usb/0489e0ee bands=0489e0ee
 usb/0489e0f0	-	metrics=usb/0489e0f0 bands=0489e0f0 slots=qmi esim_reset=1 esim=1
@@ -78,7 +78,7 @@ usb/05c690d6	proto=qmi|qmiraw	prefer=modemmanager mm_only=1
 usb/05c690d6	owner=direct	band_access=read
 usb/05c69215	-	metrics=usb/05c69215 bands=05c69215
 usb/05c69625	-	metrics=usb/05c69625 bands=05c69625
-usb/05c6f00e	-	web=net,mm200,MM200-1
+usb/05c6f00e	-	web=net,mm200,MM200-1/M150-4/MF150-4/UZ801/Android
 usb/05c6f601	-	metrics=usb/05c6f601
 usb/084668e1	-	web=net,netgear
 usb/0e8d2004	-	web_radio=mtk web=mixed,mt60,t60_extchg_k62
@@ -98,7 +98,7 @@ usb/11999054	-	metrics=usb/11999054
 usb/11999055	-	metrics=usb/11999055
 usb/11999056	-	metrics=usb/11999056
 usb/11999063	-	metrics=usb/11999063
-usb/11999071	-	metrics=usb/11999071 bands=11999071
+usb/11999071	-	metrics=usb/11999071 bands=11999071 fastboot=11999070
 usb/11999078	-	metrics=usb/11999078 bands=11999078
 usb/11999079	-	metrics=usb/11999079 bands=11999079
 usb/1199907b	-	metrics=usb/1199907b bands=1199907b
@@ -126,6 +126,8 @@ usb/15a9002d	-	web=net,yota
 usb/15a9003a	-	web=net,yota
 usb/16907588	-	metrics=usb/16907588
 usb/19d20016	-	variants=MF286,MF286A,MF289F exact_vendor=ZTE
+usb/19d20031	-	exact_vendor=ZTE
+usb/19d20031	model=MF100	generic_label=MF100
 usb/19d20167	-	metrics=usb/19d20167
 usb/19d20189	-	metrics=usb/19d20189
 usb/19d20536	-	bands=19d20536 web=hybrid,zte web_debug=ready driver=option1 newid=ff adb=1 coldplug=bind debug_ports=1
@@ -206,25 +208,25 @@ usb/216f0041	-	metrics=usb/216f0041 bands=216f0041
 usb/216f0043	-	metrics=usb/216f0043 bands=216f0043
 usb/216f0044	-	metrics=usb/216f0044 bands=216f0044
 usb/216f0047	-	metrics=usb/216f0047 bands=216f0047
-usb/2c7c0121	-	metrics=usb/2c7c0121 bands=2c7c0121
+usb/2c7c0121	-	metrics=usb/2c7c0121 bands=2c7c0121 at_layout=QGAMX
 usb/2c7c0122	-	metrics=usb/2c7c0122 bands=2c7c0122
 usb/2c7c0123	-	metrics=usb/2c7c0123 bands=2c7c0123
 usb/2c7c0124	-	metrics=usb/2c7c0124 bands=2c7c0124
-usb/2c7c0125	-	metrics=usb/2c7c0125 bands=2c7c0125
+usb/2c7c0125	-	metrics=usb/2c7c0125 bands=2c7c0125 at_layout=QGAMX
 usb/2c7c0128	-	metrics=usb/2c7c0128 bands=2c7c0128
 usb/2c7c0129	-	metrics=usb/2c7c0129 bands=2c7c0129
 usb/2c7c012a	-	metrics=usb/2c7c012a bands=2c7c012a
 usb/2c7c012b	-	metrics=usb/2c7c012b bands=2c7c012b
 usb/2c7c012c	-	metrics=usb/2c7c012c bands=2c7c012c
 usb/2c7c0133	-	metrics=usb/2c7c0133 bands=2c7c0133
-usb/2c7c0191	-	metrics=usb/2c7c0191
-usb/2c7c0195	-	metrics=usb/2c7c0195
+usb/2c7c0191	-	metrics=usb/2c7c0191 at_layout=QGAMX
+usb/2c7c0195	-	metrics=usb/2c7c0195 at_layout=QGAMX
 usb/2c7c0203	-	metrics=usb/2c7c0203
-usb/2c7c0296	-	metrics=usb/2c7c0296
-usb/2c7c0306	-	metrics=usb/2c7c0306 variants=EG06-E,EP06-A,EP06-E slots=qmi
+usb/2c7c0296	-	metrics=usb/2c7c0296 at_layout=QGAMX
+usb/2c7c0306	-	metrics=usb/2c7c0306 variants=EG06-E,EP06-A,EP06-E slots=qmi at_layout=QGAMX
 usb/2c7c0306	model=EP06-E|EG06-E	ussd=off
 usb/2c7c030a	-	metrics=usb/2c7c030a
-usb/2c7c030b	-	metrics=usb/2c7c030b bands=2c7c030b variants=EG120K-EA
+usb/2c7c030b	-	metrics=usb/2c7c030b bands=2c7c030b variants=EG120K-EA at_layout=QGAMX
 usb/2c7c030c	-	metrics=usb/2c7c030c
 usb/2c7c030e	-	metrics=usb/2c7c030e
 usb/2c7c0310	-	metrics=usb/2c7c0310
@@ -232,21 +234,21 @@ usb/2c7c0311	-	metrics=usb/2c7c0311
 usb/2c7c0312	-	metrics=usb/2c7c0312
 usb/2c7c0313	-	metrics=usb/2c7c0313
 usb/2c7c0314	-	metrics=usb/2c7c0314
-usb/2c7c0512	-	metrics=usb/2c7c0512 variants=EG12-EA,EG18-EA,EM12-G,EM12G-MSFT,EM160R-GL slots=quimslot
-usb/2c7c0620	-	metrics=usb/2c7c0620 bands=2c7c0620 slots=quimslot
+usb/2c7c0512	-	metrics=usb/2c7c0512 variants=EG12-EA,EG18-EA,EM12-G,EM12G-MSFT,EM160R-GL slots=quimslot at_layout=QGAMX
+usb/2c7c0620	-	metrics=usb/2c7c0620 bands=2c7c0620 slots=quimslot at_layout=QGAMX
 usb/2c7c0700	-	metrics=usb/2c7c0700
-usb/2c7c0800	-	metrics=usb/2c7c0800 variants=RG500Q-EA,RG502Q-EA,RM500Q-AE,RM500Q-GL,RM502Q-AE,RM502Q-GL,RM505Q-AE slots=quimslot esim=1
-usb/2c7c0801	-	metrics=usb/2c7c0801 bands=2c7c0801 slots=quimslot esim=1
+usb/2c7c0800	-	metrics=usb/2c7c0800 variants=RG500Q-EA,RG502Q-EA,RM500Q-AE,RM500Q-GL,RM502Q-AE,RM502Q-GL,RM505Q-AE slots=quimslot esim=1 at_layout=QGAMX
+usb/2c7c0801	-	metrics=usb/2c7c0801 bands=2c7c0801 slots=quimslot esim=1 at_layout=QGAMX
 usb/2c7c0801	product=RM520N-GL,proto=qmi	mode_via=uqmi
-usb/2c7c0900	-	metrics=usb/2c7c0900 base_variant=RM500U-CNV variants=RG200U-CN,RG500U-EB,RM500U-EA slots=quimslot esim=1
-usb/2c7c0901	-	metrics=usb/2c7c0901
-usb/2c7c6001	-	metrics=usb/2c7c6001
-usb/2c7c6002	-	metrics=usb/2c7c6002 bands=2c7c6002
-usb/2c7c6004	-	metrics=usb/2c7c6004 driver=option1 newid=ff coldplug=bind
-usb/2c7c6005	-	metrics=usb/2c7c6005 bands=2c7c6005
+usb/2c7c0900	-	metrics=usb/2c7c0900 base_variant=RM500U-CNV variants=RG200U-CN,RG500U-EB,RM500U-EA slots=quimslot esim=1 at_layout=CNDLAMG
+usb/2c7c0901	-	metrics=usb/2c7c0901 at_layout=CNADLLLMG
+usb/2c7c6001	-	metrics=usb/2c7c6001 at_layout=CNDAM
+usb/2c7c6002	-	metrics=usb/2c7c6002 bands=2c7c6002 at_layout=CNDAM
+usb/2c7c6004	-	metrics=usb/2c7c6004 driver=option1 newid=ff coldplug=bind at_layout=CNDAM
+usb/2c7c6005	-	metrics=usb/2c7c6005 bands=2c7c6005 variants=EC200A-EL,EC200A-EU,EC200A-CN at_layout=CNDAM sms_primary=1
 usb/2c7c6008	-	metrics=usb/2c7c6008 bands=2c7c6008
 usb/2c7c6009	-	metrics=usb/2c7c6009 bands=2c7c6009
-usb/2c7c6026	-	metrics=usb/2c7c6026 bands=2c7c6026
+usb/2c7c6026	-	metrics=usb/2c7c6026 bands=2c7c6026 at_layout=CNDAM
 usb/2cb70007	-	xmm_switch=1 metrics=usb/2cb70007 bands=2cb70007
 usb/2cb7000b	-	metrics=usb/2cb7000b bands=2cb7000b fibocom=xmm
 usb/2cb70104	-	metrics=usb/2cb70104 bands=2cb70104 esim=1
@@ -257,6 +259,8 @@ usb/2cb7010b	-	metrics=usb/2cb7010b bands=2cb7010b
 usb/2cb70110	-	metrics=usb/2cb70110 bands=2cb70110 driver=option1 newid=ff adb=1 coldplug=bind debug_ports=1
 usb/2cb70111	-	metrics=usb/2cb70111 bands=2cb70111
 usb/2cb701a0	-	metrics=usb/2cb701a0
+usb/2cb70210	-	exact_vendor=Fibocom
+usb/2cb70210	model=L830-EB	generic_label=L830-EB metrics=usb/2cb7000b
 usb/2cb70a04	-	metrics=usb/2cb70a04 bands=2cb70a04 fibocom=unisoc
 usb/2cb70a05	-	metrics=usb/2cb70a05 bands=2cb70a05 fibocom=unisoc
 usb/2cb70a06	-	metrics=usb/2cb70a06 bands=2cb70a06 fibocom=unisoc
@@ -274,6 +278,7 @@ usb/2dee4d63	-	metrics=usb/2dee4d63
 usb/2dee4d64	-	metrics=usb/2dee4d64
 usb/33f80802	-	metrics=usb/33f80802
 usb/34663301	-	metrics=usb/34663301 bands=34663301 driver=option1 newid=ff coldplug=bind
+usb/35662001	-	web=probe,hilink
 usb/413c81a8	-	metrics=usb/413c81a8
 usb/413c81a9	-	metrics=usb/413c81a9
 usb/413c81b1	-	metrics=usb/413c81b1
@@ -285,12 +290,12 @@ usb/413c81cc	-	metrics=usb/413c81cc bands=413c81cc
 usb/413c81cf	-	metrics=usb/413c81cf bands=413c81cf
 usb/413c81d0	-	metrics=usb/413c81d0 bands=413c81d0
 usb/413c81d2	-	metrics=usb/413c81d2 bands=413c81d2
-usb/413c81d7	-	metrics=usb/413c81d7 bands=413c81d7 gps=foxconn mm_at=dedicated prefer=modemmanager cnmi=1 slots=qmi esim_reset=1 fcc=foxconn usbmode_fix=1 carrier_note=1
+usb/413c81d7	-	metrics=usb/413c81d7 bands=413c81d7 gps=foxconn mm_at=dedicated prefer=modemmanager cnmi=1 slots=qmi esim_reset=1 fcc=foxconn usbmode_fix=1 carrier_note=1 fastboot=413c81d6
 usb/413c81d7	proto=qmi|qmiraw|mbim|mbimp	mm_only=1
 usb/413c81d8	-	metrics=usb/413c81d8 bands=413c81d8 gps=foxconn mm_at=dedicated prefer=modemmanager cnmi=1 slots=qmi driver=option1 newid=ff coldplug=bind fcc=foxconn usbmode_fix=1
 usb/413c81d8	proto=qmi|qmiraw|mbim|mbimp	mm_only=1
 usb/413c81d9	-	xmm_switch=1 metrics=usb/413c81d9 bands=413c81d9 gps=foxconn
-usb/413c81e0	-	metrics=usb/413c81e0 bands=413c81e0 gps=foxconn mm_at=dedicated prefer=modemmanager cnmi=1 slots=qmi esim_reset=1 esim=1 fcc=foxconn usbmode_fix=1 carrier_note=1
+usb/413c81e0	-	metrics=usb/413c81e0 bands=413c81e0 gps=foxconn mm_at=dedicated prefer=modemmanager cnmi=1 slots=qmi esim_reset=1 esim=1 fcc=foxconn usbmode_fix=1 carrier_note=1 fastboot=413c81e1
 usb/413c81e0	proto=qmi|qmiraw|mbim|mbimp	mm_only=1
 usb/413c81e4	-	metrics=usb/413c81e4 bands=413c81e4 gps=foxconn mm_at=dedicated prefer=modemmanager cnmi=1 slots=qmi esim_reset=1 esim=1 fcc=foxconn usbmode_fix=1
 usb/413c81e4	proto=qmi|qmiraw|mbim|mbimp	mm_only=1

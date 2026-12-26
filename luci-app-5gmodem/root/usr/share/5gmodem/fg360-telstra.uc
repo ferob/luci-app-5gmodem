@@ -15,6 +15,22 @@ const out = {
 		match(sim || '', / (PIN|PUK)2?$/) ? 'locked' : 'unknown'
 };
 
+// CPIN may return only an error while the slot is empty. A busy client
+// or a failed MIPC request must not be interpreted as physical removal.
+if (!sim && ARGV[4] == '1') {
+	let probe = fs.popen('TELSTRA_WAIT=2 telstra-cli --show_sim_status 2>/dev/null', 'r');
+	if (probe) {
+		let state = trim(probe.read('all') || '');
+		if (probe.close() == 0) {
+			if (state == 'MIPC_SIM_STATUS_NOT_INSERT') out.sim_state = 'absent';
+			if (state == 'MIPC_SIM_STATUS_SIM_PIN' || state == 'MIPC_SIM_STATUS_SIM_PUK')
+				out.sim_state = 'locked';
+			if (state == 'MIPC_SIM_STATUS_COMPLETE_READY' || state == 'MIPC_SIM_STATUS_READY')
+				out.sim_state = 'ready';
+		}
+	}
+}
+
 function number(v, lo, hi) {
 	return (type(v) == 'int' || type(v) == 'double') && v >= lo && v <= hi;
 }
@@ -76,15 +92,18 @@ for (let key in [preferred, 'md_rf']) {
 if (length(temps)) out.temps = join(' ', temps);
 let extra = '';
 if (ARGV[4] == '1') {
-	let pipe = fs.popen('LD_LIBRARY_PATH=/opt/telstra/lib /usr/share/5gmodem/fg360-mipc metrics', 'r');
+	let pipe = fs.popen('LD_LIBRARY_PATH=/opt/telstra/lib exec /usr/share/5gmodem/fg360-mipc metrics', 'r');
 	if (pipe) {
 		let raw = pipe.read('all');
-		if (pipe.close() == 0 && raw) extra = raw;
+		// exec exposes SIGALRM directly. Only complete, OK-terminated
+		// replies are usable when the metrics batch runs out of time.
+		let status = pipe.close();
+		if (raw && (status == 0 || status == -14)) extra = raw;
 	}
 }
 if (out.sim_state == 'absent' || out.sim_state == 'locked') {
 	if (out.sim_state == 'absent') out.registration = 'SIM not inserted';
-	let id = match(replace(extra, /\r/g, ''), /### AT\+CGSN\n+([0-9]{15})\n+OK\b/);
+	let id = match(replace(extra, /\r/g, ''), /### AT\+CGSN\n+([0-9]{15})\n+OK(\n|$)/);
 	if (id) out.imei = id[1];
 	print(out);
 	exit(0);
@@ -93,16 +112,6 @@ if (ARGV[0] && w.device == ARGV[0] && match(w.device, /^ccmni[0-9]+$/)) {
 	out.netdev = w.device;
 	if (number(w.rx_bytes, 0, 1e18)) out.rx = bytes(w.rx_bytes);
 	if (number(w.tx_bytes, 0, 1e18)) out.tx = bytes(w.tx_bytes);
-	if (w.up) {
-		out.conn_status = 'connected';
-		if (w.ipv4) out.ipaddr = w.ipv4;
-		if (match(ARGV[2] || '', /^[23][a-fA-F0-9:]+$/)) out.ipaddr6 = ARGV[2];
-		let t = w.uptime;
-		if (number(t, 0, 4294967295)) {
-			out.conn_time_sec = '' + t;
-			out.conn_time = sprintf('%dd, %02d:%02d:%02d', t/86400, t/3600%24, t/60%60, t%60);
-		}
-	}
 }
 let reg = { 'home network':'1', roaming:'5', searching:'2', refused:'3', 'not registered':'0' };
 if (type(n.registration) == 'string' && n.registration in reg) out.registration = reg[n.registration];
@@ -123,11 +132,18 @@ if (match(code, /^[0-9]{5,6}$/)) {
 }
 else if (!out.operator_name && code) out.operator_name = code;
 
-let lte = s.lte || {}, nr = s.nr;
+// COPS can report UTRAN, HSDPA, HSUPA or HSPA while rpcd still
+// carries cached LTE data. Those cells cannot be the serving anchor.
+let umts = n.act == 2 || n.act == 4 || n.act == 5 || n.act == 6;
+let lte = umts ? {} : (s.lte || {}), nr = umts ? null : s.nr;
+// AcT 13 can persist with only an LTE anchor. Require a serving NR
+// measurement or a matching MIPC carrier report before advertising NSA.
+if (nr && !number(nr.rsrp, -160, -1) && !band(nr, true) &&
+    !number(nr.arfcn ?? nr.earfcn, 1, 3279165)) nr = null;
 let sa = nr && !number(lte.rsrp, -160, -1) && n.act == 11;
 let main = sa ? nr : lte;
-let mode = sa ? '5G SA' : (nr || n.act == 13) ? '5G NSA' :
-	(lte.carriers > 1 ? 'LTE-A' : (n.act == 7 || lte.rsrp != null ? 'LTE' : n.act == 2 ? '3G' : ''));
+let mode = sa ? '5G SA' : nr ? '5G NSA' :
+	(lte.carriers > 1 ? 'LTE-A' : (n.act == 7 || n.act == 13 || lte.rsrp != null ? 'LTE' : umts ? '3G' : ''));
 let bands = [];
 radio(out, main, sa, '');
 let primary = band(main, sa);
@@ -258,10 +274,13 @@ function extend(raw) {
 				out.bandwidth = bw + ' MHz';
 				out.pband = primary + ' @ ' + out.bandwidth;
 			}
+		} else if (pcc && is5 && !nr && n.act == 13 && int(c.earfcn) > 0 &&
+		           int(c.earfcn) <= 3279165 && int(c.pci) <= 1007 && bw) {
+			secondaryNR = c;
 		} else if (pcc && is5 && nr && !sa && out.s1band == c.band &&
 		           out.s1earfcn == c.earfcn && (nr.pci == null || nr.pci == c.pci)) {
 			secondaryNR = c;
-		} else if (!pcc && (is5 ? nr : !sa)) push(carriers,c);
+		} else if (!pcc && (is5 ? (nr || n.act == 13) : !sa)) push(carriers,c);
 	}
 	if (!matched) return;
 	let chains = {};
@@ -286,6 +305,16 @@ function extend(raw) {
 			if (length(v) >= 11 && match(v[3], /^[0-9]+$/) && match(v[4], /^[0-9]+$/) && match(v[10], /^[0-9]+$/))
 				signals[n[1]] = [int(v[3]),int(v[4]),int(v[10])];
 		}
+	}
+	if (secondaryNR && !nr) {
+		nr = secondaryNR;
+		mode = '5G NSA';
+		out.s1band = nr.band;
+		out.s1earfcn = nr.earfcn;
+		out.s1state = 'activated';
+		push(bands, nr.band);
+		out.ca_active_count = length(bands);
+		out.mode = mode + ' | ' + join(' + ', bands);
 	}
 	if (secondaryNR) {
 		let c = secondaryNR;
@@ -324,7 +353,7 @@ function extend(raw) {
 		push(bands,c.band);
 	}
 	if (length(ul)>1) out.ulcc = join('+',ul);
-	if (length(carriers)) {
+	if (idx > (nr && !sa ? 1 : 0)) {
 		out.ca_active_count = length(bands);
 		out.mode = (!nr && !sa ? 'LTE-A' : mode) + ' | ' + join(' + ',bands);
 	}
@@ -332,4 +361,53 @@ function extend(raw) {
 if (fs.access('/usr/sbin/telstra-power', 'x') && fs.access('/usr/libexec/telstra/telstra-power', 'x'))
 	out.can_restart = true;
 if (extra) extend(extra);
+// netifd may retain a lease after the modem has dropped its PDP context.
+// Check each family separately. A failed ip invocation is not evidence of loss.
+function liveAddresses(dev) {
+	let pipe = fs.popen('ip -o addr show dev ' + dev + ' scope global 2>/dev/null', 'r');
+	if (!pipe) return null;
+	let data = pipe.read('all') || '';
+	if (pipe.close() != 0) return null;
+	let live = {};
+	for (let line in split(data, '\n')) {
+		if (match(line, / (tentative|dadfailed)( |$)/)) continue;
+		let m = match(line, / inet6? ([0-9a-fA-F.:]+)\//);
+		if (m) live[m[1]] = true;
+	}
+	return live;
+}
+
+// A quick swap can skip the ABSENT poll and even reuse the same address.
+// Bound uptime by the first observation of this SIM until netifd redials.
+function sessionAge(t) {
+	if (!ARGV[6] || !match(ARGV[7] || '', /^[0-9]+$/)) return t;
+	let old;
+	try { old = json(fs.readfile(ARGV[6]) || '{}'); } catch (e) { return t; }
+	if (old?.protocol != 'telstra') return t;
+	let now = int(ARGV[7]), since = old.sim_since;
+	let changed = old.sim_state == 'absent' || old.sim_state == 'locked' ||
+		(old.iccid && out.iccid && old.iccid != out.iccid) ||
+		(old.imsi && out.imsi && old.imsi != out.imsi);
+	if (changed) since = now;
+	if (number(since, 0, now) && t > now - since) {
+		out.sim_since = since;
+		return now - since;
+	}
+	return t;
+}
+let age = number(w.uptime, 0, 4294967295) ? sessionAge(w.uptime) : null;
+if (out.netdev && w.up && ARGV[5] != '0') {
+	let live = ARGV[6] ? liveAddresses(out.netdev) : null;
+	if (w.ipv4 && (live == null || live[w.ipv4])) out.ipaddr = w.ipv4;
+	if (match(ARGV[2] || '', /^[23][a-fA-F0-9:]+$/) && (live == null || live[ARGV[2]]))
+		out.ipaddr6 = ARGV[2];
+	if (live == null || length(live)) {
+		out.conn_status = 'connected';
+		if (age != null) {
+			let t = age;
+			out.conn_time_sec = '' + t;
+			out.conn_time = sprintf('%dd, %02d:%02d:%02d', t/86400, t/3600%24, t/60%60, t%60);
+		}
+	}
+}
 print(out, '\n');

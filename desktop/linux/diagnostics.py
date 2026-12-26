@@ -3,6 +3,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from threading import BoundedSemaphore
 import json
+import platform
 import re
 
 from diagnostic_system import SystemChecks, net_name, number, port_access, port_name, system, token, usb_rows
@@ -22,6 +23,12 @@ def ports(root=Path('/dev')):
         return sorted(path.name for path in root.iterdir() if port_name(path.name))
     except OSError:
         return []
+
+
+def report_header():
+    # The server collects the report, regardless of the browser's OS.
+    os_name = platform.system()
+    return '5gmodem Web · ' + ('macOS' if os_name == 'Darwin' else os_name or 'Unknown')
 
 
 def version():
@@ -106,6 +113,9 @@ def connection_info(reading, modem):
     if owner:
         result.update(requested_ip=token(owner.get('ip_type')), metric=number(owner.get('metric')),
                       apn='manual' if owner.get('apn') else 'auto', error_present=bool(owner.get('error')))
+        recovery = re.fullmatch(r'recovery \S+ (limited|traffic|silent|overflow|lost|wait|backup|exhausted|unknown) ([0-9]{1,6})\n', str(owner.get('recovery', '')))
+        if recovery:
+            result.update(recovery=recovery[1], retry_seconds=int(recovery[2]))
         for name in ('enabled', 'automatic', 'managed', 'busy', 'allow_roaming', 'use_dns'):
             if isinstance(owner.get(name), bool):
                 result[name] = owner[name]
@@ -239,7 +249,7 @@ def report(reading, modem, row, anonymous, context):
                 'Connectivity': checks, 'Services': services, 'Events': logs, 'Unavailable checks': runner.failures}
     usb = collect('USB', lambda: devices(selected=selected))
     serial_ports = collect('Ports', ports)
-    lines = ['5gmodem Web · Linux', datetime.now(timezone.utc).isoformat(timespec='seconds'),
+    lines = [report_header(), datetime.now(timezone.utc).isoformat(timespec='seconds'),
              'Anonymous' if anonymous else 'Extended (operator and cell identifiers included)',
              'Network routes: main table. Probes: modem interface. DNS lookup: system resolver.',
              'Events: recent boot journal, classified and redacted. No raw messages or active AT/eSIM commands.']

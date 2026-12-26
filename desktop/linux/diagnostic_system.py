@@ -10,6 +10,7 @@ from shutil import which
 from subprocess import DEVNULL, run, TimeoutExpired
 from time import monotonic
 
+from radio_common import recovery_ids
 from uplink_health import TARGETS, probe
 
 
@@ -74,7 +75,7 @@ def port_access(names, root=Path('/dev')):
     return data
 
 
-def usb_rows(root, selected=''):
+def usb_rows(root, selected='', recovery=Path('/run/5gmodem-direct')):
     rows = []
     for path in sorted(root.glob('*')):
         if not re.fullmatch(r'usb\d+|\d+-\d+(?:\.\d+)*', path.name):
@@ -95,6 +96,16 @@ def usb_rows(root, selected=''):
         rows.append(f'{mark}{path.name} {pair} config={value("bConfigurationValue")}/{value("bNumConfigurations")} '
                     f'speed_Mbps={value("speed")} max_power={value("bMaxPower")} '
                     f'power={value("power/control")}/{value("power/runtime_status")} ' + ' '.join(functions))
+        normal = recovery_ids().get(pair.lower())
+        if normal:
+            rows.append(f'  Possible Fastboot mode, expected {normal}. Check boot pins if repeated.')
+        elif pair.lower() == '05c6:9008':
+            rows.append('  EDL download mode. Automatic restart disabled.')
+        generation = read(path / 'devnum')
+        if generation.isdigit():
+            power = read(recovery / f'fcc_{path.name}_{generation}.power')
+            if power in ('hardware-disabled', 'factory-test', 'low-power', 'offline-or-unknown', 'rfkill', 'online'):
+                rows.append(f'  Radio at last recovery check: {power}. Low power alone does not prove an FCC lock.')
     return rows
 
 
@@ -277,7 +288,8 @@ class SystemChecks:
         dev = Path('/sys/class/net') / iface
         data['link'] = {key: token(read(dev / key)) for key in ('operstate', 'carrier', 'mtu', 'qmi/raw_ip')}
         data['counters'] = {key: number(read(dev / 'statistics' / key)) for key in
-                            ('rx_bytes', 'tx_bytes', 'rx_errors', 'tx_errors', 'rx_dropped', 'tx_dropped')}
+                            ('rx_bytes', 'tx_bytes', 'rx_packets', 'tx_packets', 'rx_errors', 'tx_errors',
+                             'rx_over_errors', 'rx_length_errors', 'rx_dropped', 'tx_dropped')}
         data['ipv6_disabled'] = number(read(Path('/proc/sys/net/ipv6/conf') / iface / 'disable_ipv6'))
         data['accept_ra'] = number(read(Path('/proc/sys/net/ipv6/conf') / iface / 'accept_ra'))
         addresses = self.data('addresses', 'ip', '-j', 'address', 'show', 'dev', iface)

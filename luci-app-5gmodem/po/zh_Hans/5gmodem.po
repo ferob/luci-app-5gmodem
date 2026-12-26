@@ -7755,6 +7755,9 @@ msgstr "调制解调器未确认 SIM PIN 操作"
 msgid "The modem is busy"
 msgstr "调制解调器正忙"
 
+msgid "The FG360 GPS drivers are not ready. Waiting for the firmware to load them."
+msgstr "FG360 的 GPS 驱动程序尚未就绪。正在等待固件加载驱动程序。"
+
 msgid "Could not read GPS data."
 msgstr "无法读取 GPS 数据。"
 
@@ -7991,3 +7994,99 @@ msgstr "允许局域网中已配对的设备控制此调制解调器"
 
 msgid "Use 1 to 63 printable ASCII characters"
 msgstr "请使用 1 至 63 个可打印的 ASCII 字符"
+
+msgid "No USSD reply from FG360. Check incoming SMS."
+msgstr "FG360 未返回 USSD 回复。请检查收到的短信。"
+
+msgid "No 3G registration. USSD was not sent."
+msgstr "未注册到 3G 网络。未发送 USSD。"
+
+msgid "Could not restore the previous network mode. Check the modem before retrying."
+msgstr "无法恢复之前的网络模式。请检查调制解调器后再试。"
+
+msgid "Cannot switch to 3G. USSD was not sent."
+msgstr "无法切换到 3G。未发送 USSD。"
+
+msgid "Mode"
+msgstr "模式"
+
+msgid "Cloudflare · ≈6 MB"
+msgstr "Cloudflare · ≈6 MB"
+
+msgid "Timeout"
+msgstr "超时"
+
+msgid "Connection failed"
+msgstr "连接失败"
+
+msgid "Invalid response"
+msgstr "响应无效"
+
+msgid "Check DNS and VPN routing for %s. Release downloads may redirect to %s."
+msgstr "请检查 %s 的 DNS 和 VPN 路由。下载发布文件时可能会重定向到 %s。"
+
+msgid "Compare"
+msgstr "比较"
+
+msgid "LTE carrier aggregation"
+msgstr "LTE 载波聚合"
+
+msgid "Extended mode offers more LTE combinations to the network. The network chooses which carriers to use."
+msgstr "扩展模式会向网络报告更多 LTE 频段组合。由网络选择使用哪些载波。"
+
+msgid "Factory profile"
+msgstr "出厂配置"
+
+msgid "Extended aggregation"
+msgstr "扩展聚合"
+
+msgid "Could not verify the aggregation profile. Check the mobile connection."
+msgstr "无法验证聚合配置。请检查移动网络连接。"
+
+msgid "Extended aggregation requires an active mobile connection and RF capability checks."
+msgstr "扩展聚合需要有效的移动网络连接，并启用射频能力检查。"
+
+msgid "The change failed. The previous profile is still active."
+msgstr "更改失败。原配置仍然有效。"
+
+msgid "Changing the LTE aggregation profile briefly disconnects mobile Internet. Continue?"
+msgstr "更改 LTE 聚合配置会暂时断开移动网络连接。是否继续？"
+
+msgid "The active profile differs from the saved one. Apply to save your choice for startup."
+msgstr "当前配置与已保存的配置不同。点击“应用”保存选择，以便下次启动时使用。"
+
+msgid "Apply with rollback"
+msgstr "应用并启用回滚"
+
+msgid "Average / peak"
+msgstr "平均 / 峰值"
+
+msgid "Billing day"
+msgstr "结算起始日"
+
+msgid "Check the modem settings manually."
+msgstr "请手动检查调制解调器设置。"
+
+msgid "Connection check"
+msgstr "连接检查"
+
+msgid "No verified connection or reversible setting."
+msgstr "无法确认连接或回滚能力。"
+
+msgid "One setting at a time. If connectivity fails, the modem will try to restore its previous setting. Keep backup access and do not reboot."
+msgstr "每次更改一项。断网时会尝试恢复原设置。请保留备用连接，不要重启。"
+
+msgid "Previous setting restored."
+msgstr "已恢复原设置。"
+
+msgid "SIM traffic limit"
+msgstr "SIM 流量上限"
+
+msgid "Select a cell or edit a band group first."
+msgstr "请先选择小区或修改频段。"
+
+msgid "Statistics warning only. Routing stays unchanged."
+msgstr "仅在统计中提示，不更改路由。"
+
+msgid "Warning threshold"
+msgstr "警告阈值"

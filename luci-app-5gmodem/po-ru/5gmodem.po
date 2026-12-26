@@ -8040,6 +8040,9 @@ msgstr "Далее"
 msgid "Previous"
 msgstr "Назад"
 
+msgid "The FG360 GPS drivers are not ready. Waiting for the firmware to load them."
+msgstr "Драйверы GPS для FG360 пока не готовы. Ожидание загрузки драйверов прошивкой."
+
 msgid "Could not read GPS data."
 msgstr "Не удалось получить данные GPS."
 
@@ -8263,13 +8266,13 @@ msgid "Hold until stopped"
 msgstr "Удерживать до остановки"
 
 msgid "Limit LTE to the target band"
-msgstr "Разрешить только диапазон выбранной соты LTE"
+msgstr "Только диапазон выбранной соты"
 
 msgid "Measuring"
 msgstr "Замер"
 
 msgid "Prefer with fallback"
-msgstr "Предпочитать с автоматическим возвратом"
+msgstr "С автовозвратом"
 
 msgid "Preparing"
 msgstr "Подготовка"
@@ -8278,7 +8281,7 @@ msgid "Restoring settings"
 msgstr "Восстановление настроек"
 
 msgid "Speed test (about 6 MB per sample)"
-msgstr "Тест скорости (около 6 МБ на замер)"
+msgstr "Тест скорости (≈6 МБ за замер)"
 
 msgid "Start"
 msgstr "Начать"
@@ -8339,3 +8342,99 @@ msgstr "Разрешить привязанным устройствам в ло
 
 msgid "Use 1 to 63 printable ASCII characters"
 msgstr "Используйте от 1 до 63 печатных символов ASCII"
+
+msgid "No USSD reply from FG360. Check incoming SMS."
+msgstr "FG360 не передал ответ USSD. Проверьте входящие SMS."
+
+msgid "No 3G registration. USSD was not sent."
+msgstr "Нет регистрации в 3G. USSD-запрос не отправлен."
+
+msgid "Could not restore the previous network mode. Check the modem before retrying."
+msgstr "Не удалось вернуть прежний режим сети. Проверьте модем перед повторной попыткой."
+
+msgid "Cannot switch to 3G. USSD was not sent."
+msgstr "Не удалось переключиться на 3G. USSD-запрос не отправлен."
+
+msgid "Mode"
+msgstr "Режим"
+
+msgid "Cloudflare · ≈6 MB"
+msgstr "Cloudflare · ≈6 МБ"
+
+msgid "Timeout"
+msgstr "Время ожидания истекло"
+
+msgid "Connection failed"
+msgstr "Не удалось подключиться"
+
+msgid "Invalid response"
+msgstr "Некорректный ответ"
+
+msgid "Check DNS and VPN routing for %s. Release downloads may redirect to %s."
+msgstr "Проверьте DNS и маршрутизацию VPN для %s. При скачивании файлов релиза возможна переадресация на %s."
+
+msgid "Compare"
+msgstr "Сравнить"
+
+msgid "LTE carrier aggregation"
+msgstr "Агрегация частот LTE"
+
+msgid "Extended mode offers more LTE combinations to the network. The network chooses which carriers to use."
+msgstr "В расширенном режиме модем предлагает сети больше сочетаний диапазонов LTE. Какие несущие использовать, решает сеть."
+
+msgid "Factory profile"
+msgstr "Заводской профиль"
+
+msgid "Extended aggregation"
+msgstr "Расширенная агрегация"
+
+msgid "Could not verify the aggregation profile. Check the mobile connection."
+msgstr "Не удалось проверить профиль агрегации. Проверьте мобильное подключение."
+
+msgid "Extended aggregation requires an active mobile connection and RF capability checks."
+msgstr "Для расширенной агрегации нужны активное мобильное подключение и включённая проверка возможностей радиотракта."
+
+msgid "The change failed. The previous profile is still active."
+msgstr "Изменить профиль не удалось. Действует прежний профиль."
+
+msgid "Changing the LTE aggregation profile briefly disconnects mobile Internet. Continue?"
+msgstr "При смене профиля агрегации LTE мобильный интернет ненадолго отключится. Продолжить?"
+
+msgid "The active profile differs from the saved one. Apply to save your choice for startup."
+msgstr "Активный профиль отличается от сохранённого. Нажмите «Применить», чтобы сохранить выбор для следующих запусков."
+
+msgid "Apply with rollback"
+msgstr "Применить с откатом"
+
+msgid "Average / peak"
+msgstr "Средняя / пиковая"
+
+msgid "Billing day"
+msgstr "День начала расчётного периода"
+
+msgid "Check the modem settings manually."
+msgstr "Проверьте настройки модема вручную."
+
+msgid "Connection check"
+msgstr "Проверка соединения"
+
+msgid "No verified connection or reversible setting."
+msgstr "Не удалось подтвердить связь или возможность отката."
+
+msgid "One setting at a time. If connectivity fails, the modem will try to restore its previous setting. Keep backup access and do not reboot."
+msgstr "Меняется один параметр. При потере связи программа попытается вернуть его прежнее значение. Сохраните запасной доступ и не перезагружайте устройство."
+
+msgid "Previous setting restored."
+msgstr "Прежнее значение восстановлено."
+
+msgid "SIM traffic limit"
+msgstr "Лимит трафика SIM"
+
+msgid "Select a cell or edit a band group first."
+msgstr "Сначала выберите соту или измените набор диапазонов."
+
+msgid "Statistics warning only. Routing stays unchanged."
+msgstr "Только предупреждение в статистике. Маршруты не изменятся."
+
+msgid "Warning threshold"
+msgstr "Порог предупреждения"

@@ -109,3 +109,14 @@ async function checkLinux3gOption() {
     assert.equal(options.children.length, 1);
 }
 checkLinux3gOption().catch(err => { console.error(err); process.exitCode = 1; });
+
+const fgHead = renderHead({ supported: 1, native: 'fg360', rat: 'LTE | B1' }, { native: true });
+assert.match(JSON.stringify(fgHead.head), /Ready to send/);
+assert.doesNotMatch(JSON.stringify(fgHead.head), /USSD works/);
+
+const readReply = new Function('ussdDecodeHex',
+    source.slice(source.indexOf('function ussdReadReply'), source.indexOf('// Page layout:')) +
+    '\nreturn ussdReadReply;')((body, dcs) => dcs === 72 ? 'decoded' : null);
+assert.equal(readReply('+CUSD: 2, "message\nline"'), 'message\nline');
+assert.equal(readReply('+CUSD: 0,"0041",72'), 'decoded');
+assert.equal(readReply('OK'), null);
