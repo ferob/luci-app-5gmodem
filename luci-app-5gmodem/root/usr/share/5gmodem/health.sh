@@ -892,7 +892,7 @@ _silent_recovery() {
 	[ "$count" -lt 1 ] || { _recovery_note "$iface" exhausted; [ "$_h_step" -lt 1 ] && _h_step=1; return 1; }
 	[ "$now" -ge "$due" ] && [ $((now-since)) -ge 90 ] || return 0
 	# Positive evidence of restricted service vetoes even a soft reconnect.
-	if [ -n "$H_RTGT" ]; then
+	if false && [ -n "$H_RTGT" ]; then
 		command -v curl >/dev/null || { _recovery_note "$iface" unknown; return; }
 		if probe_restricted "$dev"; then
 			printf '%s %s %s %s %s %s\n' "$count" "$due" "$dev" "$rx" "$now" "$over" > "$file"
