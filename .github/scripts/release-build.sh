@@ -2,6 +2,8 @@
 set -euo pipefail
 
 bash /feed/.github/scripts/fast-build.sh
+LMO=$(find /builder/build_dir -name "5gmodem.hu.lmo" | head -n 1)
+[ -n "$LMO" ] && cp "$LMO" /artifacts/5gmodem.hu.lmo
 cd /builder/staging_dir/host
 PATH="$PWD/bin:$PATH" bash /feed/.github/scripts/check-luci-packages.sh /artifacts
 

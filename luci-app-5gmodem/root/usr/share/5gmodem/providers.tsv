@@ -4,10 +4,10 @@
 # MBPI portion: Creative Commons Public Domain Dedication and Certification (CC-PDDC).
 # Changes: filtered, normalized, deduplicated, merged, prioritized and converted to TSV.
 # License texts and attribution: /usr/share/licenses/apn-autoconfig-providers/
-# database-version: 2026.09.21
+# database-version: 2026.11.23
 # database-format: 2
 # sources: mbpi, aosp, retained previous fallbacks, local overrides
-# revisions: mbpi@1721e3538d7cdf597578e8860c875c2107ee1565, aosp@73f904fbeb872f5675cb5f18cd9dfb15856425a6, mbpi@515beda0f8ef9113cb0c07851bc4ef5c830bb9bc, mbpi@70bf4a223ad19d2d23a693967066da3e19494770, mbpi@73b2f9b4b9bcb230a61a0bd317fa72349f7e1527, mbpi@573dd936e6383169608a53d07b44ba1e7d4b7d89
+# revisions: mbpi@873ae11bd72214463188ef5d24eccf9f6f18cd66, aosp@73f904fbeb872f5675cb5f18cd9dfb15856425a6, mbpi@643d4c80a8aefb799315fef01c34b98aa3593355, mbpi@c6796724e78483ee34fd999fe1532f3c12d59fa6, mbpi@53850972043563d4b0ba1a4a905d3ffddd2cbac5, mbpi@70908ea88cceaa35b5259706f192ff72c8f92b66, mbpi@1721e3538d7cdf597578e8860c875c2107ee1565, mbpi@515beda0f8ef9113cb0c07851bc4ef5c830bb9bc, mbpi@70bf4a223ad19d2d23a693967066da3e19494770, mbpi@73b2f9b4b9bcb230a61a0bd317fa72349f7e1527, mbpi@573dd936e6383169608a53d07b44ba1e7d4b7d89
 # TAB-separated columns:
 # mccmnc  imsi_pattern  iccid_pattern  gid1  spn  provider  apn  priority  username  password  auth  ip_type
 # '-' means unspecified; x in IMSI/ICCID patterns matches one decimal digit.
@@ -318,6 +318,8 @@
 22201	-	-	-	Kena Mobile R	Kenamobile web	web.kenamobile.it	844	-	-	-	-
 22207	-	-	-	-	Nòverca (prepaid)	web.noverca.it	100	-	-	-	-
 22207	-	-	-	-	Kena Mobile Web	web.kenamobile.it	846	-	-	-	-
+22208	-	-	D8FFFFFFFFFFFFFF	-	Fastweb (postpaid)	apn.fastweb.it	200	-	-	-	-
+22208	-	-	D8FFFFFFFFFFFFFF	-	Fastweb (postpaid)	datacard.fastweb.it	201	-	-	-	-
 22208	-	-	-	-	FW WEB	apn.fastweb.it	848	-	-	-	ipv4v6
 22210	-	-	-	-	PosteMobile (postpaid)	internet.postemobile.it	200	-	-	-	-
 22210	-	-	-	-	Vodafone (postpaid)	mobile.vodafone.it	200	-	-	-	-
@@ -343,10 +345,12 @@
 22299	-	-	-	-	3 (postpaid)	tre.it	100	-	-	-	-
 22299	-	-	-	-	3 (postpaid)	datacard.tre.it	101	-	-	-	-
 22299	-	-	-	-	Bip (prepaid)	internet.vistream.it	200	-	-	-	-
-22299	-	-	-	-	Fastweb (postpaid)	apn.fastweb.it	200	-	-	-	-
-22299	-	-	-	-	Fastweb (postpaid)	datacard.fastweb.it	201	-	-	-	-
+22299	-	-	D8FFFFFFFFFFFFFF	-	Fastweb (postpaid)	apn.fastweb.it	200	-	-	-	-
+22299	-	-	D8FFFFFFFFFFFFFF	-	Fastweb (postpaid)	datacard.fastweb.it	201	-	-	-	-
 22299	-	-	-	-	INTERNET	internet.it	873	-	-	-	-
 22299	-	-	-	FASTWEB	Fastweb WEB	apn.fastweb.it	875	-	-	-	-
+22299	-	-	-	-	Fastweb (postpaid)	apn.fastweb.it	50200	-	-	-	-
+22299	-	-	-	-	Fastweb (postpaid)	datacard.fastweb.it	50201	-	-	-	-
 22601	-	-	-	-	Vodafone RO	live.vodafone.com	200	live	vodafone	-	-
 22601	-	-	-	-	Vodafone live!	live.vodafone.com	876	live	vodafone	pap	ipv4v6
 22603	-	-	-	-	Telekom Romania Mobil	broadband	879	-	-	-	-
@@ -588,18 +592,18 @@
 24201	-	-	-	-	Happybytes (postpaid)	internet	200	-	-	-	-
 24201	-	-	-	-	Telenor (postpaid)	telenor.smart	200	-	-	-	-
 24201	-	-	-	-	Telenor Smart	telenor.smart	1131	-	-	-	ipv4v6
-24201	-	-	-	-	Phonero (postpaid)	internet.phonero.no	200200	-	-	-	-
+24201	-	-	-	-	Phonero (postpaid)	internet.phonero.no	450200	-	-	-	-
 24202	-	-	-	-	Telia (postpaid)	telia	200	-	-	-	-
 24202	-	-	-	-	Telia	telia	1135	-	-	-	ipv4v6
-24202	-	-	-	-	Chess (postpaid)	netcom	200200	chess	chess	-	-
-24202	-	-	-	-	Netcom (postpaid)	internet.netcom.no	200200	netcom	netcom	-	-
-24202	-	-	-	-	Tele2 (postpaid)	mobileinternet.tele2.no	200201	-	-	-	-
+24202	-	-	-	-	Chess (postpaid)	netcom	450200	chess	chess	-	-
+24202	-	-	-	-	Netcom (postpaid)	internet.netcom.no	450200	netcom	netcom	-	-
+24202	-	-	-	-	Tele2 (postpaid)	mobileinternet.tele2.no	450201	-	-	-	-
 24204	-	-	-	-	Tele2 Internet	internet.tele2.no	1139	-	-	-	-
-24204	-	-	-	-	Tele2 (postpaid)	mobileinternet.tele2.no	200201	-	-	-	-
+24204	-	-	-	-	Tele2 (postpaid)	mobileinternet.tele2.no	450201	-	-	-	-
 24205	-	-	-	-	OneCall	internet	200	-	-	-	-
 24205	-	-	-	-	OneCall Internet	internet	1140	-	-	pap	ipv4v6
-24207	-	-	-	-	Ventelo (postpaid)	internet.ventelo.no	200200	-	-	-	-
-24208	-	-	-	-	TDC (postpaid)	internet.no	200200	-	-	-	-
+24207	-	-	-	-	Ventelo (postpaid)	internet.ventelo.no	450200	-	-	-	-
+24208	-	-	-	-	TDC (postpaid)	internet.no	450200	-	-	-	-
 24209	-	-	-	-	Com4	com4	1144	-	-	-	-
 24213	-	-	-	-	IXT	ixt	1145	-	-	-	ipv4v6
 24214	-	-	-	-	Ice (postpaid)	ice.net	200	-	-	-	-
@@ -959,8 +963,9 @@
 29403	-	-	-	-	Vodafone (postpaid)	vipoperator	200	vipoperator	vipoperator	-	-
 29404	-	-	-	-	Lycamobile (prepaid)	data.lycamobile.mk	200	lmde	plus	-	-
 29404	-	-	-	Lycamobile	Lycamobile	data.lycamobile.mk	1451	-	-	pap	-
-29501	-	-	-	-	Swisscom Services	gprs.swisscom.ch	1452	-	-	-	-
-29502	-	-	-	-	Internet	internet-ofl	1453	-	-	-	-
+29501	-	-	-	-	Swisscom (postpaid)	gprs.swisscom.ch	100	-	-	-	-
+29502	-	-	-	-	7acht (postpaid)	internet-ofl	100	-	-	-	-
+29505	-	-	-	-	FL1 (postpaid)	fl1	100	gprs@a1plus.at	fl1	pap	-
 29505	-	-	-	-	Datamobile (postpaid)	datamobile.ag	200	-	-	-	-
 29505	-	-	-	-	FL1	fl1	1455	gprs@a1plus.at	fl1	-	-
 29505	2950509	-	-	-	EMnify	em	1456	-	-	-	-
@@ -975,6 +980,7 @@
 29702	-	-	-	-	T-Mobile Internet	tmcg-4g	1461	38267	38267	pap	-
 29703	-	-	-	-	m:tel (postpaid)	gprsinternet	200	-	-	-	-
 29703	-	-	-	-	m:tel	mtelinternet	1462	-	-	-	-
+302220	-	-	4B4F	-	Koodo (postpaid)	sp.koodo.com	200	-	-	-	-
 302220	-	-	-	-	Public Mobile (postpaid)	sp.mb.com	200	-	-	-	-
 302220	-	-	-	-	Telus Mobility (postpaid)	isp.telus.com	200	-	-	-	-
 302220	-	-	-	-	Telus Mobility (postpaid)	vpn.telus.com	201	-	-	-	-
@@ -1144,7 +1150,9 @@
 310240	-	-	-	-	T-Mobile (postpaid)	internet3.voicestream.com	104	-	-	-	-
 310240	-	-	-	-	T-Mobile (prepaid)	mobilenet	105	-	-	-	-
 310240	-	-	-	-	Ting (postpaid)	wireless.dish.com	200	-	-	-	-
+310240	-	-	-	-	US Mobile (Light Speed)	wholesale	200	-	-	-	-
 310240	-	-	-	-	Ting (postpaid)	tethering.dish.com	202	-	-	-	-
+310240	-	-	-	-	US Mobile (Light Speed)	pwg	202	-	-	-	-
 310240	-	-	514C	-	Qlink	qlink	1623	-	-	-	-
 310240	-	-	6941	-	Tello	tello	1624	-	-	-	-
 310240	-	-	6957	-	iWireless	iwireless	1625	-	-	-	-
@@ -1165,7 +1173,7 @@
 310260	-	-	-	-	T-Mobile (postpaid)	internet3.voicestream.com	104	-	-	-	-
 310260	-	-	-	-	T-Mobile (prepaid)	mobilenet	105	-	-	-	-
 310260	-	-	-	-	Mint Mobile (prepaid)	wholesale	200	-	-	-	-
-310260	-	-	-	-	US Mobile	pwg	200	-	-	-	-
+310260	-	-	-	-	US Mobile (Light Speed)	pwg	202	-	-	-	-
 310260	-	-	514C	-	Qlink	qlink	1631	-	-	-	-
 310260	-	-	6941	-	Tello	tello	1632	-	-	-	-
 310260	-	-	6957	-	iWireless	iwireless	1633	-	-	-	-
@@ -1182,7 +1190,9 @@
 310270	-	-	-	-	T-Mobile (postpaid)	internet3.voicestream.com	104	-	-	-	-
 310270	-	-	-	-	T-Mobile (prepaid)	mobilenet	105	-	-	-	-
 310270	-	-	6D	-	MetroPCS 270	fast.metropcs.com	1641	-	-	-	ipv6
+310280	-	-	-	-	US Mobile (Dark Star)	ereseller	200	-	-	-	-
 310280	-	-	-	-	AT&T	nxtgenphone	240	-	-	-	-
+310280	-	-	4201	-	RedPocket Mobile (prepaid)	ereseller	240	-	-	-	-
 310280	-	-	-	-	AT&T	enhancedphone	241	-	-	-	-
 310280	-	-	-	-	AT&T	nrphone	242	-	-	-	-
 310280	-	-	-	-	AT&T	broadband	243	-	-	-	-
@@ -1210,7 +1220,9 @@
 310380	-	-	-	GigSky	GigSky	gigsky	1669	-	-	-	-
 310410	-	-	-	-	AweSIM (prepaid)	nxtgenphone	200	-	-	-	-
 310410	-	-	-	-	Straight Talk (prepaid)	att.mvno	200	-	-	-	-
+310410	-	-	-	-	US Mobile (Dark Star)	ereseller	200	-	-	-	-
 310410	-	-	-	-	Straight Talk (prepaid)	tfdata	201	-	-	-	-
+310410	-	-	4201	-	RedPocket Mobile (prepaid)	ereseller	240	-	-	-	-
 310410	-	-	-	-	AT&T	enhancedphone	241	-	-	-	-
 310410	-	-	-	-	AT&T	nrphone	242	-	-	-	-
 310410	-	-	-	-	AT&T	broadband	243	-	-	-	-
@@ -1286,6 +1298,7 @@
 310920	-	-	-	-	Jamesvalley	vzwinternet	1760	-	-	-	ipv4v6
 310930	-	-	-	-	Copper Valley	vzwinternet	1767	-	-	-	ipv4v6
 310950	-	-	-	-	AT&T	nxtgenphone	240	-	-	-	-
+310950	-	-	4201	-	RedPocket Mobile (prepaid)	ereseller	240	-	-	-	-
 310950	-	-	-	-	AT&T	enhancedphone	241	-	-	-	-
 310950	-	-	-	-	AT&T	nrphone	242	-	-	-	-
 310950	-	-	-	-	AT&T	broadband	243	-	-	-	-
@@ -1312,6 +1325,7 @@
 311090	-	-	-	-	AT&T	reseller	244	-	-	-	-
 311140	-	-	-	sprocket	Sprocket	vzwinternet	1835	-	-	-	ipv4v6
 311180	-	-	-	-	AT&T	nxtgenphone	240	-	-	-	-
+311180	-	-	4201	-	RedPocket Mobile (prepaid)	ereseller	240	-	-	-	-
 311180	-	-	-	-	AT&T	enhancedphone	241	-	-	-	-
 311180	-	-	-	-	AT&T	nrphone	242	-	-	-	-
 311180	-	-	-	-	AT&T	broadband	243	-	-	-	-
@@ -1347,7 +1361,7 @@
 311430	-	-	-	chatmobrsa1	Chatmobrsa1	vzwinternet	1940	-	-	-	ipv4v6
 311440	-	-	-	-	Bluegrass	vzwinternet	1947	-	-	-	ipv4v6
 311450	-	-	-	-	Ptci	vzwinternet	1954	-	-	-	ipv4v6
-311480	-	-	-	-	Verizon (postpaid)	vzwinternet	201	-	-	-	-
+311480	-	-	-	-	US Mobile (Warp)	vzwinternet	200	-	-	-	-
 311480	-	-	-	-	LTE - Verizon Internet	vzwinternet	1956	-	-	-	ipv4v6
 311481	-	-	-	-	Verizon (postpaid)	vzwinternet	201	-	-	-	-
 311482	-	-	-	-	Verizon (postpaid)	vzwinternet	201	-	-	-	-
@@ -1839,6 +1853,7 @@
 40493	-	-	-	-	Airtel (postpaid)	airtelgprs.com	200	-	-	-	-
 40493	-	-	-	-	Mobile Office	airtelgprs.com	2557	-	-	-	ipv4v6
 40493	-	-	-	-	AIRTEL LIVE	airtelfun.com	2558	-	-	-	ipv4v6
+40494	-	-	-	-	Airtel (postpaid)	airtelgprs.com	200	-	-	-	-
 40494	-	-	-	-	Mobile Office	airtelgprs.com	2561	-	-	-	ipv4v6
 40494	-	-	-	-	AIRTEL LIVE	airtelfun.com	2562	-	-	-	ipv4v6
 40495	-	-	-	-	Airtel (postpaid)	airtelgprs.com	200	-	-	-	-
@@ -2370,8 +2385,10 @@
 44010	-	-	-	-	OCN モバイル ONE	ocn.ne.jp	3194	mobileid@ocn	mobile	chap	ipv4
 44010	-	-	-	-	OCN モバイル ONE (LTE)	lte-d.ocn.ne.jp	3195	mobileid@ocn	mobile	chap	ipv4
 44010	-	-	-	-	TONE mobile	tone.ne.jp	3196	tone	tone	chap	-
+44011	-	-	-	-	Rakuten Mobile	rakuten.jp	10	-	-	-	ipv4v6
+44011	-	-	-	-	NTTdocomo (postpaid)	mopera.ne.jp	100	-	-	-	-
 44011	-	-	-	-	楽天モバイル	rakuten.jp	100	-	-	-	-
-44011	-	-	-	-	楽天(rakuten.jp)	rakuten.jp	3197	-	-	-	ipv4v6
+44011	-	-	-	-	NTTdocomo (postpaid)	mopera.net	101	-	-	-	-
 44012	-	-	-	-	NTTdocomo (postpaid)	mopera.ne.jp	100	-	-	-	-
 44012	-	-	-	-	NTTdocomo (postpaid)	mopera.net	101	-	-	-	-
 44013	-	-	-	-	NTTdocomo (postpaid)	mopera.ne.jp	100	-	-	-	-

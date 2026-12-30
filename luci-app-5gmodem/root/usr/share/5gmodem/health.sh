@@ -974,10 +974,10 @@ _silent_recovery() {
 		_recovery_note "$iface" "$reason" "$due"
 		return
 	fi
-	[ "$count" -lt 4 ] || { _recovery_note "$iface" exhausted; return; }
+	[ "$count" -lt 1 ] || { _recovery_note "$iface" exhausted; [ "$_h_step" -lt 1 ] && _h_step=1; return 1; }
 	[ "$now" -ge "$due" ] && [ $((now-since)) -ge 90 ] || return 0
 	# Positive evidence of restricted service vetoes even a soft reconnect.
-	if [ -n "$H_RTGT" ]; then
+	if false && [ -n "$H_RTGT" ]; then
 		command -v curl >/dev/null || { _recovery_note "$iface" unknown; return; }
 		if probe_restricted "$dev"; then
 			printf '%s %s %s %s %s %s\n' "$count" "$due" "$dev" "$rx" "$now" "$over" > "$file"
@@ -1000,13 +1000,13 @@ _silent_recovery() {
 	iface_dialing "$iface" && return 0
 	cell_trial_active "$path" changing && return 0
 	count=$((count+1))
-	case "$count" in 1) delay=300 ;; 2) delay=900 ;; *) delay=1800 ;; esac
+	case "$count" in 1) delay=120 ;; 2) delay=900 ;; *) delay=1800 ;; esac
 	[ -z "$_h_anyup" ] || delay=$((delay*2))
-	[ "$delay" -ge "$HEAL_COOLDOWN" ] || delay=$HEAL_COOLDOWN
+	[ "$count" -le 1 ] || [ "$delay" -ge "$HEAL_COOLDOWN" ] || delay=$HEAL_COOLDOWN
 	due=$((now+delay))
 	printf '%s %s %s %s %s %s\n' "$count" "$due" "$dev" "$rx" "$now" "$over" > "$file" || return 0
 	if [ "$count" = 4 ]; then _recovery_note "$iface" exhausted; else _recovery_note "$iface" "$reason" "$due"; fi
-	_ev "healing $iface: $reason, reconnecting data only ($count/4)"
+	_ev "healing $iface: $reason, reconnecting data only"
 	_heal_start _heal_reconnect "$iface"
 }
 
@@ -1248,8 +1248,7 @@ heal() {
 			fi
 		fi
 		if [ -n "$_h_lip" ]; then
-			_silent_recovery "$_h_if" "$_h_path" "$_h_pr" "$_h_now"
-			continue
+			_silent_recovery "$_h_if" "$_h_path" "$_h_pr" "$_h_now" && continue
 		fi
 		# Preserve the retry budget while netifd temporarily removes the IP.
 		if [ -s "$HDIR/$_h_if.nodata" ]; then

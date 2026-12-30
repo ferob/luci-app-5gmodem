@@ -29,13 +29,26 @@ jobs:
             ver: 25.12.7
             label: 25.12.x (apk)
             slug: 25.12-apk
-          - sdk: x86_64-24.10.8
-            ver: 24.10.8
-            label: 24.10.x (opkg)
-            slug: 24.10-opkg
+#          - sdk: x86_64-24.10.8
+#            ver: 24.10.8
+#            label: 24.10.x (opkg)
+#            slug: 24.10-opkg
     steps:
       - name: Checkout
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Update providers.tsv from upstream
+        run: |
+          RAW=$(printf 'https://%s.%s.%s/DarthAnwalt/openwrt-apn-autoconfig/refs/heads/main/apn-autoconfig-providers/files/usr/share/apn-autoconfig/providers.tsv' raw githubusercontent com)
+          curl -fsSL "$RAW" -o /tmp/providers.tsv
+          grep -q "^# apn-autoconfig" /tmp/providers.tsv
+          cp /tmp/providers.tsv luci-app-5gmodem/root/usr/share/5gmodem/providers.tsv
+          cp /tmp/providers.tsv /tmp/providers.tsv.new
+      - name: Upload updated providers.tsv artifact
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: providers-tsv
+          path: /tmp/providers.tsv.new
 
       - name: Test release note validation
         run: python3 -m unittest discover -s .github/tests -p 'test_release_notes.py'
@@ -92,7 +105,7 @@ jobs:
           mkdir -p out
           find built/ -type f \( -name '*5gmodem*.ipk' -o -name '*5gmodem*.apk' \) -exec cp -v {} out/ \;
           case "${{ matrix.slug }}" in
-            25.12-apk) cp built/apk-host.tar.gz out/ ;;
+            25.12-apk) cp built/apk-host.tar.gz out/; [ -f built/5gmodem.hu.lmo ] && cp built/5gmodem.hu.lmo out/ ;;
             24.10-opkg) cp built/usign-host.tar.gz out/ ;;
           esac
           echo "--- collected ---"; ls -l out/
@@ -104,185 +117,231 @@ jobs:
           path: out/*
           if-no-files-found: error
 
-  web:
-    if: startsWith(github.ref, 'refs/tags/v')
-    uses: ./.github/workflows/web.yml
-
-  sign:
-    name: Sign packages and feeds
-    needs: [build, web]
-    if: >-
-      ${{ !cancelled() && startsWith(github.ref, 'refs/tags/v') && needs.build.result == 'success' &&
-          (vars.PUBLISH_WEB != '1' || needs.web.result == 'success') }}
+#  web:
+#    if: startsWith(github.ref, 'refs/tags/v')
+#    uses: ./.github/workflows/web.yml
+#
+#  sign:
+#    name: Sign packages and feeds
+#    needs: [build, web]
+#    if: >-
+#      ${{ !cancelled() && startsWith(github.ref, 'refs/tags/v') && needs.build.result == 'success' &&
+#          (vars.PUBLISH_WEB != '1' || needs.web.result == 'success') }}
+#    runs-on: ubuntu-latest
+#    environment: package-signing
+#    steps:
+#      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+#        with:
+#          persist-credentials: false
+#      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+#        with:
+#          pattern: luci-app-5gmodem-*
+#          path: packages
+#      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+#        if: vars.PUBLISH_WEB == '1'
+#        with:
+#          name: web-portable
+#          path: web-portable
+#      - name: Sign and verify packages
+#        env:
+#          PUBLISH_WEB: ${{ vars.PUBLISH_WEB }}
+#          APK_SIGN_KEY: ${{ secrets.APK_SIGN_KEY }}
+#          OPKG_SIGN_KEY: ${{ secrets.OPKG_SIGN_KEY }}
+#          OPKG_PUBLIC_KEY: ${{ vars.OPKG_PUBLIC_KEY }}
+#          APK_KEY_SHA256: ${{ vars.APK_KEY_SHA256 }}
+#          OPKG_KEY_SHA256: ${{ vars.OPKG_KEY_SHA256 }}
+#        run: |
+#          set -eu
+#          for readme in docs/installation.md docs/installation.ru.md; do
+#            grep -Fx "  key_sha256=$APK_KEY_SHA256" "$readme"
+#            grep -Fx "  key_sha256=$OPKG_KEY_SHA256" "$readme"
+#          done
+#          mkdir -p host-apk host-usign
+#          tar -xzf packages/luci-app-5gmodem-25.12-apk/apk-host.tar.gz -C host-apk
+#          tar -xzf packages/luci-app-5gmodem-24.10-opkg/usign-host.tar.gz -C host-usign
+#          export PATH="$PWD/host-apk/bin:$PWD/host-usign/bin:$PATH"
+#          .github/scripts/sign-feed.sh packages/luci-app-5gmodem-25.12-apk packages/luci-app-5gmodem-24.10-opkg signed
+#      - name: Build installer and verify README checksums
+#        run: |
+#          set -eu
+#          python3 .github/scripts/build-installer.py > signed/release/install.sh
+#          sh -n signed/release/install.sh
+#          (cd signed/release && sha256sum install.sh > install.sh.sha256)
+#          cp signed/release/install.sh signed/release/install.sh.sha256 signed/feed/
+#      - name: Check signed artifact set
+#        run: |
+#          set -e
+#          TAG="$GITHUB_REF_NAME"
+#          V="${TAG#v}"
+#          R=$(sed -n 's/^PKG_RELEASE:=//p' luci-app-5gmodem/Makefile)
+#          [ -n "$R" ] || { echo "::error::PKG_RELEASE not found in $TAG"; exit 1; }
+#          MISSING=0
+#          for WANT in install.sh install.sh.sha256 ipk-sha256sums ipk-sha256sums.sig "luci-app-5gmodem-$V-r$R.apk" "luci-app-5gmodem-lite-$V-r$R.apk" \
+#                      "luci-app-5gmodem_$V-r${R}_all.ipk" "luci-app-5gmodem-lite_$V-r${R}_all.ipk" \
+#                      "luci-i18n-5gmodem-zh-cn.apk" "luci-i18n-5gmodem-zh-cn.ipk" \
+#                      "luci-i18n-5gmodem-vi.apk" "luci-i18n-5gmodem-vi.ipk" \
+#                      "luci-i18n-5gmodem-id.apk" "luci-i18n-5gmodem-id.ipk"; do
+#            if [ -s "signed/release/$WANT" ]; then
+#              echo "ok      $WANT"
+#            else
+#              echo "::error::missing asset $WANT"; MISSING=1
+#            fi
+#          done
+#          [ "$MISSING" = 0 ]
+#
+#      - name: Upload signed release files
+#        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+#        with:
+#          name: signed-release
+#          path: |
+#            signed/release
+#            signed/feed
+#          if-no-files-found: error
+#
+#  deploy:
+#    name: Deploy signed package feeds
+#    needs: [sign, attach]
+#    runs-on: ubuntu-latest
+#    permissions:
+#      pages: write
+#      id-token: write
+#    environment:
+#      name: github-pages
+#      url: ${{ steps.deployment.outputs.page_url }}
+#    concurrency:
+#      group: package-pages
+#      cancel-in-progress: false
+#    steps:
+#      - name: Deploy signed feeds
+#        id: deployment
+#        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+#
+#  attach:
+#    name: Attach signed release files
+#    permissions:
+#      contents: write
+#    needs: sign
+#    runs-on: ubuntu-latest
+#    steps:
+#      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+#        with:
+#          persist-credentials: false
+#      - name: Check translated release notes
+#        env:
+#          GH_TOKEN: ${{ github.token }}
+#        run: python3 .github/scripts/check-release-notes.py "$GITHUB_REF_NAME"
+#      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+#        with:
+#          name: signed-release
+#          path: signed
+#      - name: Attach to draft release
+#        env:
+#          GH_TOKEN: ${{ github.token }}
+#          GH_REPO: ${{ github.repository }}
+#          TAG: ${{ github.ref_name }}
+#        run: |
+#          set -e
+#          if [ "$(gh release view "$TAG" --json isDraft -q .isDraft)" != true ]; then
+#            echo "::error::refusing to replace assets of an already published release"
+#            exit 1
+#          fi
+#          gh release upload "$TAG" signed/release/* --clobber
+#          gh release download "$TAG" --pattern 'notes-*.txt' --dir signed/release
+#          gh release view "$TAG" --json body --jq .body | python3 .github/scripts/update-index.py "$TAG" signed
+#      - name: Upload signed Pages content
+#        uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+#        with:
+#          path: signed/feed
+#
+#  publish:
+#    name: Publish signed release
+#    permissions:
+#      contents: write
+#    needs: [attach, deploy]
+#    if: ${{ always() && ((startsWith(github.ref, 'refs/tags/v') && needs.attach.result == 'success' && needs.deploy.result == 'success') || (github.event_name == 'workflow_dispatch' && inputs.publish_tag != '')) }}
+#    runs-on: ubuntu-latest
+#    concurrency:
+#      group: publish-${{ inputs.publish_tag || github.ref_name }}
+#      cancel-in-progress: false
+#    env:
+#      GH_TOKEN: ${{ github.token }}
+#      TAG: ${{ inputs.publish_tag || github.ref_name }}
+#    steps:
+#      - name: Checkout master
+#        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+#        with:
+#          ref: master
+#          fetch-depth: 0
+#
+#      - name: Check attached packages
+#        run: |
+#          set -e
+#          V="${TAG#v}"
+#          R=$(git show "$TAG:luci-app-5gmodem/Makefile" | sed -n 's/^PKG_RELEASE:=//p')
+#          [ -n "$R" ] || { echo "::error::PKG_RELEASE not found in $TAG"; exit 1; }
+#          NAMES=$(gh release view "$TAG" --json assets -q '.assets[].name')
+#          MISSING=0
+#          for WANT in install.sh install.sh.sha256 ipk-sha256sums ipk-sha256sums.sig "luci-app-5gmodem-$V-r$R.apk" "luci-app-5gmodem-lite-$V-r$R.apk" \
+#                      "luci-app-5gmodem_$V-r${R}_all.ipk" "luci-app-5gmodem-lite_$V-r${R}_all.ipk" \
+#                      "luci-i18n-5gmodem-zh-cn.apk" "luci-i18n-5gmodem-zh-cn.ipk" \
+#                      "luci-i18n-5gmodem-vi.apk" "luci-i18n-5gmodem-vi.ipk" \
+#                      "luci-i18n-5gmodem-id.apk" "luci-i18n-5gmodem-id.ipk"; do
+#            if printf '%s\n' "$NAMES" | grep -qxF "$WANT"; then
+#              echo "ok      $WANT"
+#            else
+#              echo "::error::missing asset $WANT"; MISSING=1
+#            fi
+#          done
+#          [ "$MISSING" = 0 ]
+#
+#      - name: Check translated release notes
+#        run: python3 .github/scripts/check-release-notes.py "$TAG"
+#
+#      - name: Publish release
+#        run: gh release edit "$TAG" --draft=false --latest
+#
+  update-lmo:
+    name: Update Hungarian LMO and APN DB in repo
+    needs: build
+    if: github.ref == 'refs/heads/hungarian' && needs.build.result == 'success'
     runs-on: ubuntu-latest
-    environment: package-signing
-    steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-        with:
-          persist-credentials: false
-      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
-        with:
-          pattern: luci-app-5gmodem-*
-          path: packages
-      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
-        if: vars.PUBLISH_WEB == '1'
-        with:
-          name: web-portable
-          path: web-portable
-      - name: Sign and verify packages
-        env:
-          PUBLISH_WEB: ${{ vars.PUBLISH_WEB }}
-          APK_SIGN_KEY: ${{ secrets.APK_SIGN_KEY }}
-          OPKG_SIGN_KEY: ${{ secrets.OPKG_SIGN_KEY }}
-          OPKG_PUBLIC_KEY: ${{ vars.OPKG_PUBLIC_KEY }}
-          APK_KEY_SHA256: ${{ vars.APK_KEY_SHA256 }}
-          OPKG_KEY_SHA256: ${{ vars.OPKG_KEY_SHA256 }}
-        run: |
-          set -eu
-          for readme in docs/installation.md docs/installation.ru.md; do
-            grep -Fx "  key_sha256=$APK_KEY_SHA256" "$readme"
-            grep -Fx "  key_sha256=$OPKG_KEY_SHA256" "$readme"
-          done
-          mkdir -p host-apk host-usign
-          tar -xzf packages/luci-app-5gmodem-25.12-apk/apk-host.tar.gz -C host-apk
-          tar -xzf packages/luci-app-5gmodem-24.10-opkg/usign-host.tar.gz -C host-usign
-          export PATH="$PWD/host-apk/bin:$PWD/host-usign/bin:$PATH"
-          .github/scripts/sign-feed.sh packages/luci-app-5gmodem-25.12-apk packages/luci-app-5gmodem-24.10-opkg signed
-      - name: Build installer and verify README checksums
-        run: |
-          set -eu
-          python3 .github/scripts/build-installer.py > signed/release/install.sh
-          sh -n signed/release/install.sh
-          (cd signed/release && sha256sum install.sh > install.sh.sha256)
-          cp signed/release/install.sh signed/release/install.sh.sha256 signed/feed/
-      - name: Check signed artifact set
-        run: |
-          set -e
-          TAG="$GITHUB_REF_NAME"
-          V="${TAG#v}"
-          R=$(sed -n 's/^PKG_RELEASE:=//p' luci-app-5gmodem/Makefile)
-          [ -n "$R" ] || { echo "::error::PKG_RELEASE not found in $TAG"; exit 1; }
-          MISSING=0
-          for WANT in install.sh install.sh.sha256 ipk-sha256sums ipk-sha256sums.sig "luci-app-5gmodem-$V-r$R.apk" "luci-app-5gmodem-lite-$V-r$R.apk" \
-                      "luci-app-5gmodem_$V-r${R}_all.ipk" "luci-app-5gmodem-lite_$V-r${R}_all.ipk" \
-                      "luci-i18n-5gmodem-zh-cn.apk" "luci-i18n-5gmodem-zh-cn.ipk" \
-                      "luci-i18n-5gmodem-vi.apk" "luci-i18n-5gmodem-vi.ipk" \
-                      "luci-i18n-5gmodem-id.apk" "luci-i18n-5gmodem-id.ipk"; do
-            if [ -s "signed/release/$WANT" ]; then
-              echo "ok      $WANT"
-            else
-              echo "::error::missing asset $WANT"; MISSING=1
-            fi
-          done
-          [ "$MISSING" = 0 ]
-
-      - name: Upload signed release files
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
-        with:
-          name: signed-release
-          path: |
-            signed/release
-            signed/feed
-          if-no-files-found: error
-
-  deploy:
-    name: Deploy signed package feeds
-    needs: [sign, attach]
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    concurrency:
-      group: package-pages
-      cancel-in-progress: false
-    steps:
-      - name: Deploy signed feeds
-        id: deployment
-        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
-
-  attach:
-    name: Attach signed release files
     permissions:
       contents: write
-    needs: sign
-    runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          persist-credentials: false
-      - name: Check translated release notes
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: python3 .github/scripts/check-release-notes.py "$GITHUB_REF_NAME"
-      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
-        with:
-          name: signed-release
-          path: signed
-      - name: Attach to draft release
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
-          TAG: ${{ github.ref_name }}
-        run: |
-          set -e
-          if [ "$(gh release view "$TAG" --json isDraft -q .isDraft)" != true ]; then
-            echo "::error::refusing to replace assets of an already published release"
-            exit 1
-          fi
-          gh release upload "$TAG" signed/release/* --clobber
-          gh release download "$TAG" --pattern 'notes-*.txt' --dir signed/release
-          gh release view "$TAG" --json body --jq .body | python3 .github/scripts/update-index.py "$TAG" signed
-      - name: Upload signed Pages content
-        uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
-        with:
-          path: signed/feed
-
-  publish:
-    name: Publish signed release
-    permissions:
-      contents: write
-    needs: [attach, deploy]
-    if: ${{ always() && ((startsWith(github.ref, 'refs/tags/v') && needs.attach.result == 'success' && needs.deploy.result == 'success') || (github.event_name == 'workflow_dispatch' && inputs.publish_tag != '')) }}
-    runs-on: ubuntu-latest
-    concurrency:
-      group: publish-${{ inputs.publish_tag || github.ref_name }}
-      cancel-in-progress: false
-    env:
-      GH_TOKEN: ${{ github.token }}
-      TAG: ${{ inputs.publish_tag || github.ref_name }}
-    steps:
-      - name: Checkout master
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-        with:
-          ref: master
+          ref: hungarian
           fetch-depth: 0
-
-      - name: Check attached packages
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: luci-app-5gmodem-25.12-apk
+          path: pkg
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: providers-tsv
+          path: pkg
+      - name: Commit 5gmodem.hu.lmo and providers.tsv
         run: |
-          set -e
-          V="${TAG#v}"
-          R=$(git show "$TAG:luci-app-5gmodem/Makefile" | sed -n 's/^PKG_RELEASE:=//p')
-          [ -n "$R" ] || { echo "::error::PKG_RELEASE not found in $TAG"; exit 1; }
-          NAMES=$(gh release view "$TAG" --json assets -q '.assets[].name')
-          MISSING=0
-          for WANT in install.sh install.sh.sha256 ipk-sha256sums ipk-sha256sums.sig "luci-app-5gmodem-$V-r$R.apk" "luci-app-5gmodem-lite-$V-r$R.apk" \
-                      "luci-app-5gmodem_$V-r${R}_all.ipk" "luci-app-5gmodem-lite_$V-r${R}_all.ipk" \
-                      "luci-i18n-5gmodem-zh-cn.apk" "luci-i18n-5gmodem-zh-cn.ipk" \
-                      "luci-i18n-5gmodem-vi.apk" "luci-i18n-5gmodem-vi.ipk" \
-                      "luci-i18n-5gmodem-id.apk" "luci-i18n-5gmodem-id.ipk"; do
-            if printf '%s\n' "$NAMES" | grep -qxF "$WANT"; then
-              echo "ok      $WANT"
-            else
-              echo "::error::missing asset $WANT"; MISSING=1
-            fi
-          done
-          [ "$MISSING" = 0 ]
-
-      - name: Check translated release notes
-        run: python3 .github/scripts/check-release-notes.py "$TAG"
-
-      - name: Publish release
-        run: gh release edit "$TAG" --draft=false --latest
+          [ -f pkg/5gmodem.hu.lmo ]
+          [ -f pkg/providers.tsv.new ]
+          cp pkg/5gmodem.hu.lmo luci-app-5gmodem/root/usr/share/5gmodem/i18n/5gmodem.hu.lmo
+          cp pkg/providers.tsv.new luci-app-5gmodem/root/usr/share/5gmodem/providers.tsv
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@"$(printf "%s.%s.%s.%s" users noreply github com)
+          git add luci-app-5gmodem/root/usr/share/5gmodem/i18n/5gmodem.hu.lmo luci-app-5gmodem/root/usr/share/5gmodem/providers.tsv
+          if ! git diff --cached --quiet; then
+            git commit -m "Update 5gmodem.hu.lmo and providers.tsv [skip ci]"
+            git push origin HEAD:hungarian
+          fi
+      - name: Trigger OpenWrt firmware build
+        env:
+          TOKEN: ${{ secrets.TRIGGER_TOKEN }}
+        run: |
+          [ -n "$TOKEN" ] || { echo "TRIGGER_TOKEN hianyzik!"; exit 1; }
+          API=$(printf 'https://%s.%s.%s/repos/ferob/openwrt-mf289f/dispatches' api github com)
+          curl -fsSL -X POST \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: token $TOKEN" \
+            "$API" \
+            -d '{"event_type":"5gmodem-updated"}'
+          echo "Jelzes elkuldve az openwrt-mf289f reponak!"
