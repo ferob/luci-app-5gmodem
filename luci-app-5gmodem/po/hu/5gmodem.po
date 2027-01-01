@@ -8529,3 +8529,282 @@ msgstr "Nem sikerült betölteni az elrendezést. Töltse újra az oldalt, és p
 
 msgid "Layout changed on another device. Cancel to load the latest version."
 msgstr "Az elrendezés megváltozott egy másik eszközön. Nyomja meg a Mégse gombot a legújabb verzió betöltéséhez."
+
+msgid "Copy command"
+msgstr "Parancs másolása"
+
+msgid "Copied"
+msgstr "Másolva"
+
+msgid "Missing modem drivers"
+msgstr "Hiányzó modem-illesztőprogramok"
+
+msgid "Modem drivers did not bind"
+msgstr "Az illesztőprogramok nem ismerték fel a modemet"
+
+msgid "Run this command on the router over SSH."
+msgstr "Futtassa ezt a parancsot a routeren SSH-n keresztül."
+
+msgid "Reconnect the USB modem after installation."
+msgstr "Telepítés után csatlakoztassa újra az USB-modemet."
+
+msgid "Drivers are present but did not bind. Check the kernel log (dmesg)."
+msgstr "Az illesztőprogramok telepítve vannak, de nem kapcsolódtak az interfészhez. Ellenőrizze a rendszermagnaplót (dmesg)."
+
+msgid "Modem card background"
+msgstr "Modemkártya háttere"
+
+msgid "No color"
+msgstr "Szín nélkül"
+
+msgid "Soft"
+msgstr "Halvány"
+
+msgid "Vivid"
+msgstr "Élénk"
+
+msgid "Meter style"
+msgstr "Mérőskálák stílusa"
+
+msgid "Smooth"
+msgstr "Folyamatos"
+
+msgid "Could not save appearance settings"
+msgstr "Nem sikerült menteni a megjelenési beállításokat"
+
+msgid "Could not load appearance settings"
+msgstr "Nem sikerült betölteni a megjelenési beállításokat"
+
+msgid "Auto-rotate"
+msgstr "Automatikus váltás"
+
+msgid "Compact"
+msgstr "Kompakt"
+
+msgid "Compare readings"
+msgstr "Mért értékek összehasonlítása"
+
+msgid "Connected"
+msgstr "Csatlakoztatva"
+
+msgid "Discard unsaved layout changes?"
+msgstr "Elveti az elrendezés nem mentett módosításait?"
+
+msgid "Display"
+msgstr "Megjelenítés"
+
+msgid "Events"
+msgstr "Események"
+
+msgid "Export"
+msgstr "Exportálás"
+
+msgid "Fixed scale"
+msgstr "Rögzített skála"
+
+msgid "Height"
+msgstr "Magasság"
+
+msgid "Hide when unavailable"
+msgstr "Elrejtés, ha nincs adat"
+
+msgid "Import"
+msgstr "Importálás"
+
+msgid "Invalid or incompatible layout"
+msgstr "Érvénytelen vagy nem kompatibilis elrendezés"
+
+msgid "Layout"
+msgstr "Elrendezés"
+
+msgid "Main layout"
+msgstr "Fő elrendezés"
+
+msgid "Monitoring"
+msgstr "Megfigyelés"
+
+msgid "Multiple modems"
+msgstr "Több modem"
+
+msgid "Phone layout"
+msgstr "Telefonos elrendezés"
+
+msgid "RSRP by antenna"
+msgstr "RSRP antennánként"
+
+msgid "RSRP by carrier"
+msgstr "RSRP vivőnként"
+
+msgid "Radio engineering"
+msgstr "Rádiómérnöki"
+
+msgid "Resize widget"
+msgstr "Widget átméretezése"
+
+msgid "Smart stack"
+msgstr "Intelligens pakli"
+
+msgid "Standard"
+msgstr "Normál"
+
+msgid "Tall"
+msgstr "Magas"
+
+msgid "Temperatures"
+msgstr "Hőmérsékletek"
+
+msgid "Templates"
+msgstr "Sablonok"
+
+msgid "Unread SMS"
+msgstr "Olvasatlan SMS"
+
+msgid "Use main layout"
+msgstr "Fő elrendezés használata"
+
+msgid "Chart"
+msgstr "Grafikon"
+
+msgid "Current speed"
+msgstr "Aktuális sebesség"
+
+msgid "Day"
+msgstr "Nap"
+
+msgid "Histogram"
+msgstr "Oszlopdiagram"
+
+msgid "Keep the scale at 10 Mbps or higher"
+msgstr "Skála legalább 10 Mbit/s-tól"
+
+msgid "Reference"
+msgstr "Viszonyítási alap"
+
+msgid "Rings"
+msgstr "Gyűrűk"
+
+msgid "Scale"
+msgstr "Skála"
+
+msgid "Scales"
+msgstr "Skálák"
+
+msgid "Set reference"
+msgstr "Rögzítés"
+
+msgid "Band"
+msgstr "Frekvenciasáv"
+
+msgid "Fields"
+msgstr "Mezők"
+
+msgid "Selected bands"
+msgstr "Kiválasztott sávok"
+
+msgid "Blue"
+msgstr "Kék"
+
+msgid "Purple"
+msgstr "Lila"
+
+msgid "Green"
+msgstr "Zöld"
+
+msgid "Rose"
+msgstr "Rózsaszín"
+
+msgid "Distance"
+msgstr "Távolság"
+
+msgid "Operator logo"
+msgstr "Szolgáltató logója"
+
+msgid "Options"
+msgstr "Beállítások"
+
+msgid "Expanded to fill the row"
+msgstr "Kiterjesztve a teljes sor kitöltésére"
+
+msgid "Expanded into free space"
+msgstr "Kiterjesztve a sor szabad helyére"
+
+msgid "Full row on this screen"
+msgstr "Ezen a képernyőn teljes sort foglal el"
+
+msgid "Filter bands by network generation"
+msgstr "Frekvenciasávok szűrése hálózati generáció szerint"
+
+msgid "Reset restrictions"
+msgstr "Korlátozások visszaállítása"
+
+msgid "Meter style for Auto widgets"
+msgstr "Mérőskálák stílusa az „Automatikus” widgeteknél"
+
+msgid "By status"
+msgstr "Állapot szerint"
+
+msgid "Connection timeline"
+msgstr "Kapcsolati idővonal"
+
+msgid "Create group"
+msgstr "Csoport létrehozása"
+
+msgid "Delete saved set?"
+msgstr "Törli a mentett készletet?"
+
+msgid "Field"
+msgstr "Mező"
+
+msgid "Focus"
+msgstr "Kiemelés"
+
+msgid "Gallery"
+msgstr "Galéria"
+
+msgid "Grid"
+msgstr "Rács"
+
+msgid "Group"
+msgstr "Csoport"
+
+msgid "Latency"
+msgstr "Késleltetés"
+
+msgid "Limit"
+msgstr "Korlát"
+
+msgid "Min–max · 10 min"
+msgstr "Min.–max. · 10 perc"
+
+msgid "My sets"
+msgstr "Saját készletek"
+
+msgid "No reply"
+msgstr "Nincs válasz"
+
+msgid "No sample"
+msgstr "Nincs mérés"
+
+msgid "Now"
+msgstr "Most"
+
+msgid "Pair"
+msgstr "Pár"
+
+msgid "Ping history"
+msgstr "Pingelőzmények"
+
+msgid "Range"
+msgstr "Tartomány"
+
+msgid "Replace saved set?"
+msgstr "Lecseréli a mentett készletet?"
+
+msgid "Replies"
+msgstr "Válaszok"
+
+msgid "Row"
+msgstr "Sor"
+
+msgid "Set name"
+msgstr "Készlet neve"
