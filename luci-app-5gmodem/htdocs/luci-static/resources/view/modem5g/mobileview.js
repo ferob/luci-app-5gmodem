@@ -221,7 +221,7 @@ function clearSig() {
 }
 
 return baseclass.extend({
-	API: 40303,
+	API: 40304,
 
 	prepare: function(root, unmeasured, initialLayout) {
 		st = null;
@@ -277,14 +277,15 @@ return baseclass.extend({
 
 	reset: function() {
 		dashboard.reset();
-		if (st) { st.validUntil = 0; }
+		if (st) { st.validUntil = 0; st.json = null; }
 		if (st && st.host.isConnected) { clearSig(); tagChildren(); }
 	},
 
 	// Switching back from Classic should not wait for a poll or count the
 	// same sample twice in the mobile history.
 	redraw: function(json) {
-		if (!st || !st.host.isConnected || !json || json.error || Date.now() >= st.validUntil) { return; }
+		// A confirmed absence also has a New layout for the network widgets.
+		if (!st || !st.host.isConnected || !json || json.error === 'busy' || Date.now() >= st.validUntil) { return; }
 		try { dashboard.tick(json, st.traces); } catch (e) { dashboard.reset(); }
 	},
 
