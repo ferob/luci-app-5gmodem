@@ -8808,3 +8808,90 @@ msgstr "Sor"
 
 msgid "Set name"
 msgstr "Készlet neve"
+
+msgid "All modems"
+msgstr "Összes modem"
+
+msgid "Based on available connection history"
+msgstr "Az elérhető kapcsolati előzmények alapján"
+
+msgid "Connection stable"
+msgstr "A kapcsolat stabil"
+
+msgid "Data session lost"
+msgstr "Az adatkapcsolati munkamenet megszakadt"
+
+msgid "Incoming traffic detected"
+msgstr "Bejövő adatforgalom észlelve"
+
+msgid "Last action"
+msgstr "Utolsó művelet"
+
+msgid "Last recovery"
+msgstr "Utolsó helyreállítás"
+
+msgid "Modem restart"
+msgstr "Modem újraindítása"
+
+msgid "Next check in %s s"
+msgstr "Következő ellenőrzés %s mp múlva"
+
+msgid "No incoming traffic"
+msgstr "Nincs bejövő adatforgalom"
+
+msgid "Radio restart"
+msgstr "Rádió újraindítása"
+
+msgid "Reason"
+msgstr "Ok"
+
+msgid "Receive errors"
+msgstr "Vételi hibák"
+
+msgid "Reconnection attempt"
+msgstr "Újracsatlakozási kísérlet"
+
+msgid "Recoveries in 24 h"
+msgstr "Helyreállítások 24 óra alatt"
+
+msgid "Retry limit reached"
+msgstr "Próbálkozási korlát elérve"
+
+msgid "Selected modem"
+msgstr "Kiválasztott modem"
+
+msgid "Watchdog and dialer"
+msgstr "Internetfigyelő és tárcsázó"
+
+msgid "Internet quality"
+msgstr "Internet minősége"
+
+msgid "Cell changes"
+msgstr "Cellaváltások"
+
+msgid "Jitter"
+msgstr "Jitter"
+
+msgid "Under load"
+msgstr "Terhelés alatt"
+
+msgid "Under load uses pings during a speed test."
+msgstr "A terhelés alatti érték a sebességteszt közben mért pingeket használja."
+
+msgid "No changes in the last 10 minutes"
+msgstr "Nincs változás az elmúlt 10 percben"
+
+msgid "No fix"
+msgstr "Nincs pozíciójel"
+
+msgid "Last fix"
+msgstr "Utolsó pozíció"
+
+msgid "Position fix"
+msgstr "Pozíciójel rögzítve"
+
+msgid "Load map"
+msgstr "Térkép betöltése"
+
+msgid "Second modem"
+msgstr "Második modem"
